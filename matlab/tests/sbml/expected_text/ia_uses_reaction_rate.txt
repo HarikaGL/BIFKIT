@@ -1,0 +1,6 @@
+# BIFKIT model translated from SBML Level 3 file ia_uses_reaction_rate.xml (model id 'm')
+v_R = k
+S' = (+v_R)/c
+P' = (-v_R)/c
+par c=1.0, k=3.0
+init S=3.0, P=0.0

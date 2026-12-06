@@ -1,0 +1,59 @@
+# BIFKIT model translated from SBML Level 2 file BIOMD0000000021.xml (model id 'Leloup1999_CircClock_periodic')
+# species P0: PER Protein (unphosphorylated)
+# species T0: TIM Protein (unphosphorylated)
+# species P1: PER Protein (mono-phosphorylated)
+# species T1: TIM Protein (mono-phosphorylated)
+# species P2: PER Protein (bi-phosphorylated)
+# species T2: TIM Protein (bi-phosphorylated)
+# species CC: Cytosolic PER-TIM Complex
+# species Cn: Nuclear PER-TIM Complex
+# species Mp: PER mRNA
+# species Mt: TIM mRNA
+v_P0_to_P1 = ((Cell*P0_to_P1_V_1P*P0)/(P0_to_P1_K1_P + P0))
+v_T0_to_T1 = ((Cell*T0_to_T1_V_1T*T0)/(T0_to_T1_K_1T + T0))
+v_P1_to_P0 = ((Cell*P1_to_P0_V_2P*P1)/(P1_to_P0_K_2P + P1))
+v_T1_to_T0 = ((Cell*T1_to_T0_V_2T*T1)/(T1_to_T0_K_2T + T1))
+v_P1_to_P2 = ((Cell*P1_to_P2_V_3P*P1)/(P1_to_P2_K_3P + P1))
+v_T1_to_T2 = ((Cell*T1_to_T2_V_3T*T1)/(T1_to_T2_K_3T + T1))
+v_P2_to_P1 = ((Cell*P2_to_P1_V_4P*P2)/(P2_to_P1_K_4P + P2))
+v_T2_to_T1 = ((Cell*T2_to_T1_V_4T*T2)/(T2_to_T1_K_4T + T2))
+v_P0_degradation = (Cell*P0_degradation_k_d*P0)
+v_T0_degradation = (Cell*T0_degradation_k_d*T0)
+v_P1_degradation = (Cell*P1_degradation_k_d*P1)
+v_T1_degradation = (Cell*T1_degradation_k_d*T1)
+v_P2_degradation = ((Cell*P2_degradation_k_d*P2) + ((Cell*P2_degradation_V_dP*P2)/(P2_degradation_K_dP + P2)))
+v_T2_degradation = ((Cell*T2_degradation_k_d*T2) + ((Cell*V_dT*T2)/(T2_degradation_K_dT + T2)))
+v_PT_complex_formation = ((Cell*PT_complex_formation_k3*P2*T2) - (Cell*PT_complex_formation_k4*CC))
+v_PT_complex_nucleation = ((Cell*PT_complex_nucleation_k1*CC) - (compartment_0000002*PT_complex_nucleation_k2*Cn))
+v_PT_complex_degradation = (Cell*PT_complex_degradation_k_dC*CC)
+v_PTnucl_complex_degradation = (compartment_0000002*PTnucl_complex_degradation_k_dN*Cn)
+v_Mp_production = ((Cell*Mp_production_v_sP*(Mp_production_K_IP^Mp_production_n))/((Mp_production_K_IP^Mp_production_n) + (Cn^Mp_production_n)))
+v_Mt_production = ((Cell*Mt_production_V_sT*(Mt_production_K_IT^Mt_production_n))/((Mt_production_K_IT^Mt_production_n) + (Cn^Mt_production_n)))
+v_P0_production = (Cell*P0_production_k_sP*Mp)
+v_T0_production = (Cell*T0_production_k_sT*Mt)
+v_Mp_degradation = ((Cell*Mp_degradation_k_d*Mp) + ((Cell*Mp_degradation_V_mP*Mp)/(Mp_degradation_K_mP + Mp)))
+v_Mt_degradation = ((Cell*Mt_degradation_k_d*Mt) + ((Cell*V_mT*Mt)/(Mt_degradation_K_mT + Mt)))
+Pt = (CC + Cn + P0 + P1 + P2)
+Tt = (CC + Cn + T0 + T1 + T2)
+P0' = (-v_P0_to_P1 +v_P1_to_P0 -v_P0_degradation +v_P0_production)/Cell
+T0' = (-v_T0_to_T1 +v_T1_to_T0 -v_T0_degradation +v_T0_production)/Cell
+P1' = (+v_P0_to_P1 -v_P1_to_P0 -v_P1_to_P2 +v_P2_to_P1 -v_P1_degradation)/Cell
+T1' = (+v_T0_to_T1 -v_T1_to_T0 -v_T1_to_T2 +v_T2_to_T1 -v_T1_degradation)/Cell
+P2' = (+v_P1_to_P2 -v_P2_to_P1 -v_P2_degradation -v_PT_complex_formation)/Cell
+T2' = (+v_T1_to_T2 -v_T2_to_T1 -v_T2_degradation -v_PT_complex_formation)/Cell
+CC' = (+v_PT_complex_formation -v_PT_complex_nucleation -v_PT_complex_degradation)/Cell
+Cn' = (+v_PT_complex_nucleation -v_PTnucl_complex_degradation)/compartment_0000002
+Mp' = (+v_Mp_production -v_Mp_degradation)/Cell
+Mt' = (+v_Mt_production -v_Mt_degradation)/Cell
+par Cell=1.0, compartment_0000002=1.0, V_mT=0.7, V_dT=2.0, P0_to_P1_K1_P=2.0
+par P0_to_P1_V_1P=8.0, T0_to_T1_K_1T=2.0, T0_to_T1_V_1T=8.0, P1_to_P0_K_2P=2.0, P1_to_P0_V_2P=1.0
+par T1_to_T0_K_2T=2.0, T1_to_T0_V_2T=1.0, P1_to_P2_K_3P=2.0, P1_to_P2_V_3P=8.0, T1_to_T2_K_3T=2.0
+par T1_to_T2_V_3T=8.0, P2_to_P1_K_4P=2.0, P2_to_P1_V_4P=1.0, T2_to_T1_K_4T=2.0, T2_to_T1_V_4T=1.0
+par P0_degradation_k_d=0.01, T0_degradation_k_d=0.01, P1_degradation_k_d=0.01, T1_degradation_k_d=0.01, P2_degradation_k_d=0.01
+par P2_degradation_V_dP=2.0, P2_degradation_K_dP=0.2, T2_degradation_k_d=0.01, T2_degradation_K_dT=0.2, PT_complex_formation_k3=1.2
+par PT_complex_formation_k4=0.6, PT_complex_nucleation_k1=0.6, PT_complex_nucleation_k2=0.2, PT_complex_degradation_k_dC=0.01, PTnucl_complex_degradation_k_dN=0.01
+par Mp_production_v_sP=1.0, Mp_production_K_IP=1.0, Mp_production_n=4.0, Mt_production_V_sT=1.0, Mt_production_K_IT=1.0
+par Mt_production_n=4.0, P0_production_k_sP=0.9, T0_production_k_sT=0.9, Mp_degradation_k_d=0.01, Mp_degradation_V_mP=0.7
+par Mp_degradation_K_mP=0.2, Mt_degradation_k_d=0.01, Mt_degradation_K_mT=0.2
+init P0=0.0, T0=0.0, P1=0.0, T1=0.0, P2=0.0
+init T2=0.0, CC=0.0, Cn=0.0, Mp=0.0, Mt=0.0

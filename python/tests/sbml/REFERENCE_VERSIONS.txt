@@ -1,0 +1,37 @@
+How the expected numbers in this folder were made (make_sbml_reference.py)
+
+Programs
+  libroadrunner 2.11.0   (pip install libroadrunner==2.11.0)
+  python-libsbml 5.21.2  (pip install python-libsbml==5.21.2; used only to read the files and
+                          to change V1 / remove the events)
+  Python 3.13.18, NumPy 2.5.5, SymPy 1.14.0, SciPy 1.18.1
+Settings (in make_sbml_reference.py)
+  second state: x1 = x0 * exp(N(0, 0.3)), random seed 7 (NumPy default_rng); a variable that
+                is 0 at the start uses 0.1 * median of the non-zero starting values instead
+  variables:    found from the SBML file with libSBML; the script stops if bifkit's list differs
+  third state:  x1 with the first suitable global parameter times 1.3, the first one (in file
+                order) whose change changes dx/dt at x1 by more than 1e-6 of the term size
+  Jacobian:     central differences of libRoadRunner's rates, step 1e-5 * |x1_j|
+  Hopf point:   bisection on V1 in [0.30, 0.45] until the interval is below 1e-9; at each V1:
+                simulate 0-2000 s, steadyState(), largest real part of the eigenvalues of
+                getReducedJacobian() (conservedMoietyAnalysis on); at both ends the script checks
+                that the rates at the steady state are below 1e-10 of the largest concentration and
+                that the crossing eigenvalues are a complex pair (|imaginary part| 0.009852)
+Source of the BIOMD files
+  BioModels, curated branch, as in the GitHub mirror sys-bio/temp-biomodels,
+  commit 6a09daf46af1bb89e4857436b623a7b8720863ad (the files here are byte-identical to it).
+  SHA-256 of each file:
+    f550cd60963d60bf4345d1a5ff4cc43ebb54c6dc451bfc35caa16edefdacd47b  BIOMD0000000001.xml
+    8ce596f4c03df05c186b18ee93696b6487ed4b47fc5175dd74b9a435d87e0dfe  BIOMD0000000005.xml
+    11825e2f0a7aa173e13c936548284d354e84be390e837d93cf1a6c577c1ea98a  BIOMD0000000006.xml
+    69f4aa18f2ec02e2e3acf24f2cc6863a9b04e79699a4d828e4050015031d4c00  BIOMD0000000010.xml
+    d0b42d03a855566a434b218a5c9e575677a255e627fda63e7908f8207b02c323  BIOMD0000000012.xml
+    2ae11f5315b7c0a3d7173e787f04477862db1e2e0b5b8ea27f97be880b9c2ef8  BIOMD0000000021.xml
+    a2d5f4f59a48101663f1679a35d311571ffba0de64d8d4ac413ed0e3a0b7b4f5  BIOMD0000000040.xml
+    dafc30f93329bbc46b9344023d14b3e4e22b50ea4b3ec8f28f057c3c357492bc  BIOMD0000000079.xml
+    a31af30c193ebef3f867b0f1f93600747ada99fbeb96206dc0a3f038fb9f4032  BIOMD0000000220.xml
+    34b824766a15bf5e05e2029366063981e41467b3cfd1a0ca959a7595b9b635bb  BIOMD0000000266.xml
+    8f03fa28ac15b8b0cb264b0a4387f0cdef45ecf3ad839c1143308563b5f15389  BIOMD0000000279.xml
+    754d2c516e3f87e822a10a53fcf8c2799625b160665758e66f78c96619ad3c01  BIOMD0000000320.xml
+    aa73fdf89781db37b94252d4fa427290bffaf82779ed7a6ebb402bf97d1a912b  BIOMD0000000336.xml
+    68c18cd85ec6abde6a46e8a5e078862f9b0cc0986333feb3ec7ed620c77c52a1  BIOMD0000000353.xml

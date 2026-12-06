@@ -1,0 +1,2976 @@
+nohup: ignoring input
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 20 workers.
+
+=== 10. autophagy LHS study (long)
+Command Window output of lhs_A_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_A/lhs_A_run_lhs_model.txt
+Model A: 25 sampled rate constants, stress in [0.01, 50]
+LHS: 120 samples of 25 parameters; bifurcation parameter stress in [0.01, 50]; workers: 20
+  sample 14 of 120: LP                               45.0 s
+  sample 17 of 120: LP                               58.0 s
+  sample 13 of 120: LP                               59.0 s
+  sample 16 of 120: non-singular                     63.6 s
+  sample 11 of 120: LP                               65.1 s
+  sample 2 of 120: LP                               68.6 s
+  sample 15 of 120: non-singular                     68.6 s
+  sample 20 of 120: non-singular                     68.9 s
+  sample 1 of 120: LP                               69.0 s
+  sample 9 of 120: LP                               69.2 s
+  sample 3 of 120: LP                               70.2 s
+  sample 18 of 120: non-singular                     71.4 s
+  sample 5 of 120: LP                               72.4 s
+  sample 10 of 120: non-singular                     73.6 s
+  sample 19 of 120: non-singular                     74.6 s
+  sample 8 of 120: LP                               74.9 s
+  sample 7 of 120: non-singular                     75.8 s
+  sample 6 of 120: LP                               76.7 s
+  sample 4 of 120: non-singular                     80.6 s
+  sample 71 of 120: non-singular                     27.2 s
+  sample 23 of 120: LP                               36.1 s
+  sample 12 of 120: LP+HB_sub                       120.6 s
+  sample 62 of 120: LP+HB_super                      77.7 s
+  sample 29 of 120: LP                               56.5 s
+  sample 68 of 120: LP                               63.5 s
+  sample 53 of 120: non-singular                     66.8 s
+  sample 80 of 120: LP                               64.3 s
+  sample 65 of 120: LP                               66.3 s
+  sample 26 of 120: LP                               68.2 s
+  sample 74 of 120: non-singular                     65.5 s
+  sample 47 of 120: LP                               67.9 s
+  sample 38 of 120: non-singular                     62.9 s
+  sample 50 of 120: LP                               66.4 s
+  sample 44 of 120: LP                               67.0 s
+  sample 77 of 120: LP                               67.7 s
+  sample 41 of 120: non-singular                     68.3 s
+  sample 32 of 120: LP                               66.3 s
+  sample 70 of 120: LP                               66.8 s
+  sample 59 of 120: HB_super                         95.8 s
+  sample 40 of 120: LP                               13.4 s
+  sample 22 of 120: LP                               69.0 s
+  sample 67 of 120: LP                               49.4 s
+  sample 61 of 120: LP                               58.3 s
+  sample 35 of 120: LP+HB_sub+LPC+PD                112.6 s
+  sample 60 of 120: LP                               12.4 s
+  sample 39 of 120: LP                               36.9 s
+  sample 52 of 120: LP                               66.7 s
+  sample 64 of 120: LP                               65.7 s
+  sample 25 of 120: LP                               68.3 s
+  sample 37 of 120: non-singular                     66.3 s
+  sample 76 of 120: LP                               64.1 s
+  sample 49 of 120: non-singular                     66.6 s
+  sample 43 of 120: non-singular                     65.4 s
+  sample 28 of 120: LP                               80.6 s
+  sample 73 of 120: LP                               71.2 s
+  sample 56 of 120: LP+HB_super                      89.7 s
+  sample 46 of 120: non-singular                     74.4 s
+  sample 31 of 120: LP                               69.5 s
+  sample 79 of 120: LP+HB_super+LPC                  85.9 s
+  sample 69 of 120: non-singular                     68.2 s
+  sample 21 of 120: LP                               63.1 s
+  sample 66 of 120: LP                               67.5 s
+  sample 78 of 120: HB_super                         25.7 s
+  sample 34 of 120: LP                               67.0 s
+  sample 81 of 120: LP                               64.5 s
+  sample 51 of 120: LP                               62.2 s
+  sample 97 of 120: non-singular                     68.3 s
+  sample 24 of 120: LP                               58.4 s
+  sample 63 of 120: non-singular                     65.7 s
+  sample 48 of 120: LP                               68.0 s
+  sample 55 of 120: LP                               64.8 s
+  sample 72 of 120: LP                               67.0 s
+  sample 45 of 120: non-singular                     65.6 s
+  sample 27 of 120: non-singular                     75.6 s
+  sample 75 of 120: LP                               77.3 s
+  sample 82 of 120: LP                               69.5 s
+  sample 42 of 120: LP+HB_sub+LPC                    86.1 s
+  sample 89 of 120: LP                               64.7 s
+  sample 84 of 120: LP                               65.6 s
+  sample 88 of 120: LP                               71.7 s
+  sample 85 of 120: non-singular                     65.4 s
+  sample 33 of 120: non-singular                     74.4 s
+  sample 101 of 120: non-singular                     74.6 s
+  sample 102 of 120: LP                               70.7 s
+  sample 87 of 120: LP                               70.4 s
+  sample 108 of 120: LP                               11.6 s
+  sample 86 of 120: non-singular                     75.4 s
+  sample 94 of 120: non-singular                     65.2 s
+  sample 54 of 120: LP                               68.1 s
+  sample 92 of 120: non-singular                     72.5 s
+  sample 109 of 120: LP                               21.0 s
+  sample 103 of 120: LP                               65.4 s
+  sample 95 of 120: non-singular                     73.9 s
+  sample 91 of 120: non-singular                     75.6 s
+  sample 96 of 120: non-singular                     65.6 s
+  sample 36 of 120: LP+HB_super+LPC                 159.7 s
+  sample 104 of 120: HB_super                         69.1 s
+  sample 106 of 120: LP                               65.3 s
+  sample 105 of 120: LP                               73.3 s
+  sample 111 of 120: LP                               62.6 s
+  sample 107 of 120: LP                               67.8 s
+  sample 110 of 120: non-singular                     63.1 s
+  sample 112 of 120: non-singular                     63.2 s
+  sample 100 of 120: non-singular                     69.4 s
+  sample 113 of 120: LP                               65.0 s
+  sample 93 of 120: LP+HB_super+HB_sub+LPC           86.3 s
+  sample 90 of 120: LP+HB_super+LPC                 138.3 s
+  sample 30 of 120: LP+HB_super                     206.2 s
+  sample 118 of 120: non-singular                     64.0 s
+  sample 116 of 120: LP                               65.8 s
+  sample 117 of 120: LP                               70.4 s
+  sample 115 of 120: non-singular                     70.6 s
+  sample 98 of 120: LP                               73.3 s
+  sample 58 of 120: LP                              284.6 s
+  sample 119 of 120: non-singular                     73.2 s
+  sample 120 of 120: non-singular                     66.6 s
+  sample 57 of 120: LP                               65.9 s
+  sample 99 of 120: LP+HB_super+HB_sub+LPC          138.0 s
+  sample 83 of 120: LP                               65.7 s
+  sample 114 of 120: LP+HB_sub+LPC                   180.3 s
+done in 595.9 s (4.97 s per sample, wall clock; summed sample time 8677.7 s, speed-up 14.56)
+class                                            count  percent
+LP                                                  67    55.8%
+non-singular                                        38    31.7%
+HB_super                                             3     2.5%
+LP+HB_super                                          3     2.5%
+LP+HB_super+LPC                                      3     2.5%
+LP+HB_sub+LPC                                        2     1.7%
+LP+HB_super+HB_sub+LPC                               2     1.7%
+LP+HB_sub                                            1     0.8%
+LP+HB_sub+LPC+PD                                     1     0.8%
+
+samples showing each codimension-1 bifurcation:
+  LP                     79
+  HB_super               11
+  HB_sub                  6
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                     8
+  PD                      1
+  NS                      0
+  SNIPER                  0
+  HOM                     0
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_A/lhs_A_features.csv
+
+Model A: 120 samples (0 failed)
+Cleaned classes:
+    67  LP
+    38  non-singular
+     3  HB_super
+     3  LP+HB_super
+     3  LP+HB_super+LPC
+     2  LP+HB_sub+LPC
+     2  LP+HB_super+HB_sub+LPC
+     1  LP+HB_sub
+     1  LP+HB_sub+LPC+PD
+Biological regimes:
+    37  reversible switch (hysteresis)
+    27  survival only (no death state)
+    23  irreversible switch
+    17  graded / monostable death threshold
+    16  dead or oscillating at baseline
+multistable            n= 76: kiau2 0.69  
+tristable              n= 22: kide 0.28  
+two_survival_states    n= 19: kide 0.27  
+two_death_states       n= 24: kimr1 0.30  kimtor1 0.31  
+coexist                n= 68: kiau2 0.72  
+death0                 n= 35: kanrf 0.77  kimtor2 0.71  kinrf1 0.34  kiak 0.35  
+HB_super               n= 11: kimtor2 0.19  
+figure lhs_A_influence: Model A: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_A_report, panel (a): classes (120 samples)
+figure lhs_A_report, panel (b): codimension-1 bifurcations found
+figure lhs_A_report, panel (c): samples by class
+figure lhs_A_report, panel (d): limit-cycle amplitude (29 branches; solid stable, dotted unstable)
+figure lhs_A_gallery, panel (a): Published-like: reversible | S-switch  (22/120) | #14  LP
+figure lhs_A_gallery, panel (b): Irreversible switch (death at | baseline coexists)  (21/120) | #1  LP
+figure lhs_A_gallery, panel (c): Graded, monostable death | threshold  (13/120) | #4  non-singular
+figure lhs_A_gallery, panel (d): Survival only: death never | reached  (27/120) | #10  non-singular
+figure lhs_A_gallery, panel (e): Detached bistable branch  (21/120) | #3  LP
+figure lhs_A_gallery, panel (f): Isola (closed branch)  (7/120) | #9  LP
+figure lhs_A_gallery, panel (g): Mushroom  (3/120) | #30  LP+HB_super
+figure lhs_A_gallery, panel (h): Tristability  (22/120) | #12  LP+HB_sub
+figure lhs_A_gallery, panel (i): Two survival states | (autophagy-low / -high)  (5/120) | #21  LP
+figure lhs_A_gallery, panel (j): Supercritical Hopf: stable | oscillation  (10/120) | #36  LP+HB_super+LPC
+figure lhs_A_gallery, panel (k): Subcritical Hopf with fold of | cycles  (5/120) | #35  LP+HB_sub+LPC+PD
+figure lhs_A_gallery, panel (l): Subcritical Hopf (hard onset)  | (1/120) | #12  LP+HB_sub
+figure lhs_A_gallery, panel (m): Period doubling  (1/120) | #35  LP+HB_sub+LPC+PD
+figure lhs_A_gallery, panel (n): No stable steady state | (oscillation only)  (12/120) | #58  LP
+figure lhs_A_gallery: Model A: classes of bifurcation diagram across 120 LHS samples (rate constants 0.1-10x)
+[cost] lhs_A_run_lhs_model: 618.5 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 2.417 core-hours (serial 22.5 s + parallel tasks 8677.7 s)
+OK   examples/autophagy/run_lhs_modelA.m                           619.7 s
+Command Window output of lhs_B_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_B/lhs_B_run_lhs_model.txt
+Model B: 29 sampled rate constants, stress in [0.01, 100]
+LHS: 80 samples of 29 parameters; bifurcation parameter stress in [0.01, 100]; workers: 20
+  sample 12 of 80: LP                               11.6 s
+  sample 11 of 80: non-singular                     11.9 s
+  sample 6 of 80: non-singular                     12.1 s
+  sample 9 of 80: LP                               12.2 s
+  sample 16 of 80: non-singular                     12.2 s
+  sample 10 of 80: LP                               12.4 s
+  sample 7 of 80: LP                               12.4 s
+  sample 8 of 80: LP                               12.5 s
+  sample 5 of 80: non-singular                     12.6 s
+  sample 13 of 80: LP                               12.6 s
+  sample 14 of 80: LP                               12.7 s
+  sample 1 of 80: non-singular                     12.6 s
+  sample 15 of 80: non-singular                     12.8 s
+  sample 2 of 80: LP                               13.3 s
+  sample 19 of 80: LP                               15.3 s
+  sample 4 of 80: LP                               15.5 s
+  sample 20 of 80: LP                               21.5 s
+  sample 38 of 80: LP                               12.0 s
+  sample 40 of 80: LP                               12.1 s
+  sample 36 of 80: LP                               12.3 s
+  sample 48 of 80: LP                               12.4 s
+  sample 24 of 80: LP                               12.9 s
+  sample 58 of 80: LP                               11.6 s
+  sample 28 of 80: LP                               11.8 s
+  sample 30 of 80: non-singular                     15.4 s
+  sample 32 of 80: LP+HB_super                      17.1 s
+  sample 22 of 80: LP                               16.6 s
+  sample 60 of 80: LP                               11.8 s
+  sample 44 of 80: non-singular                     23.4 s
+  sample 39 of 80: LP                               12.3 s
+  sample 27 of 80: LP                               12.4 s
+  sample 29 of 80: non-singular                     11.8 s
+  sample 37 of 80: LP                               16.4 s
+  sample 21 of 80: LP                               12.1 s
+  sample 31 of 80: LP                               12.2 s
+  sample 46 of 80: non-singular                     29.9 s
+  sample 59 of 80: LP                               12.2 s
+  sample 43 of 80: LP                               11.2 s
+  sample 76 of 80: LP                               11.4 s
+  sample 64 of 80: non-singular                     12.5 s
+  sample 69 of 80: LP                               13.7 s
+  sample 18 of 80: non-singular                     53.5 s
+  sample 45 of 80: non-singular                     12.4 s
+  sample 77 of 80: LP                               11.6 s
+  sample 61 of 80: LP                               12.3 s
+  sample 80 of 80: LP                               11.7 s
+  sample 56 of 80: non-singular                     11.9 s
+  sample 70 of 80: non-singular                     11.8 s
+  sample 34 of 80: LP+HB_super+HB_sub+HOM           59.8 s
+  sample 79 of 80: non-singular                     22.4 s
+  sample 72 of 80: LP+HB_super                      41.7 s
+  sample 33 of 80: LP                               12.4 s
+  sample 42 of 80: LP+HB_super                      74.3 s
+  sample 47 of 80: LP+HB_super                      63.0 s
+  sample 23 of 80: LP+HB_super+HB_sub+LPC+HOM       63.1 s
+  sample 66 of 80: LP+HB_super+HOM                  54.7 s
+  sample 17 of 80: LP+HB_super+HOM                  94.0 s
+  sample 3 of 80: HB_super+HB_sub+LPC              94.2 s
+  sample 57 of 80: LP                               68.8 s
+  sample 41 of 80: non-singular                     11.7 s
+  sample 71 of 80: non-singular                     12.3 s
+  sample 54 of 80: LP                               11.6 s
+  sample 35 of 80: LP+HB_super+SNIPER               81.9 s
+  sample 75 of 80: LP                               12.0 s
+  sample 62 of 80: LP                               11.9 s
+  sample 63 of 80: LP+HB_super+HOM                  70.4 s
+  sample 52 of 80: LP+HB_sub+LPC                   101.0 s
+  sample 78 of 80: LP+HB_super+HOM                  23.2 s
+  sample 50 of 80: HB_super+HB_sub+LPC+PD          102.5 s
+  sample 67 of 80: LP+HB_sub+LPC                    30.8 s
+  sample 74 of 80: LP+HB_super+HOM                  30.7 s
+  sample 49 of 80: LP                               12.3 s
+  sample 68 of 80: LP                               24.0 s
+  sample 51 of 80: LP                               35.4 s
+  sample 53 of 80: LP                               46.9 s
+  sample 65 of 80: LP                               17.4 s
+  sample 55 of 80: LP                              106.9 s
+  sample 73 of 80: LP+HB_super+SNIPER              105.0 s
+  sample 26 of 80: LP+HB_sub+LPC                   258.8 s
+  sample 25 of 80: LP                               12.0 s
+done in 365.1 s (4.56 s per sample, wall clock; summed sample time 2456.1 s, speed-up 6.73)
+class                                            count  percent
+LP                                                  44    55.0%
+non-singular                                        18    22.5%
+LP+HB_super+HOM                                      5     6.2%
+LP+HB_super                                          4     5.0%
+LP+HB_sub+LPC                                        3     3.8%
+LP+HB_super+SNIPER                                   2     2.5%
+HB_super+HB_sub+LPC                                  1     1.2%
+HB_super+HB_sub+LPC+PD                               1     1.2%
+LP+HB_super+HB_sub+HOM                               1     1.2%
+LP+HB_super+HB_sub+LPC+HOM                           1     1.2%
+
+samples showing each codimension-1 bifurcation:
+  LP                     60
+  HB_super               15
+  HB_sub                  7
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                     6
+  PD                      1
+  NS                      0
+  SNIPER                  2
+  HOM                     7
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_B/lhs_B_features.csv
+
+Model B: 80 samples (0 failed)
+Cleaned classes:
+    44  LP
+    18  non-singular
+     5  LP+HB_super+HOM
+     4  LP+HB_super
+     3  LP+HB_sub+LPC
+     2  LP+HB_super+SNIPER
+     1  HB_super+HB_sub+LPC
+     1  HB_super+HB_sub+LPC+PD
+     1  LP+HB_super+HB_sub+HOM
+     1  LP+HB_super+HB_sub+LPC+HOM
+Biological regimes:
+    43  reversible switch (hysteresis)
+    14  dead or oscillating at baseline
+    10  graded / monostable death threshold
+     7  irreversible switch
+     6  survival only (no death state)
+multistable            n= 61: kiax1 0.23  
+two_survival_states    n= 21: kipai 0.74  
+coexist                n= 56: kiax1 0.26  
+death0                 n= 18: kiax1 0.76  
+isola                  n=  5: kipai3 0.95  kaai 0.91  
+figure lhs_B_influence: Model B: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_B_report, panel (a): classes (80 samples)
+figure lhs_B_report, panel (b): codimension-1 bifurcations found
+figure lhs_B_report, panel (c): samples by class
+figure lhs_B_report, panel (d): limit-cycle amplitude (35 branches; solid stable, dotted unstable)
+figure lhs_B_gallery, panel (a): Published-like: reversible | S-switch  (19/80) | #2  LP
+figure lhs_B_gallery, panel (b): Irreversible switch (death at | baseline coexists)  (5/80) | #21  LP
+figure lhs_B_gallery, panel (c): Graded, monostable death | threshold  (8/80) | #1  non-singular
+figure lhs_B_gallery, panel (d): Survival only: death never | reached  (6/80) | #15  non-singular
+figure lhs_B_gallery, panel (e): Detached bistable branch  (8/80) | #4  LP
+figure lhs_B_gallery, panel (f): Isola (closed branch)  (5/80) | #31  LP
+figure lhs_B_gallery, panel (g): Mushroom  (2/80) | #52  LP+HB_sub+LPC
+figure lhs_B_gallery, panel (h): Tristability  (11/80) | #7  LP
+figure lhs_B_gallery, panel (i): Two survival states | (autophagy-low / -high)  (12/80) | #5  non-singular
+figure lhs_B_gallery, panel (j): Supercritical Hopf: stable | oscillation  (6/80) | #3  HB_super+HB_sub+LPC
+figure lhs_B_gallery, panel (k): Subcritical Hopf with fold of | cycles  (6/80) | #23  LP+HB_super+HB_sub+LPC+HOM
+figure lhs_B_gallery, panel (l): Subcritical Hopf (hard onset)  | (1/80) | #34  LP+HB_super+HB_sub+HOM
+figure lhs_B_gallery, panel (m): Homoclinic end of cycles  (7/80) | #17  LP+HB_super+HOM
+figure lhs_B_gallery, panel (n): SNIPER (infinite-period onset)  | (2/80) | #35  LP+HB_super+SNIPER
+figure lhs_B_gallery, panel (o): Period doubling  (1/80) | #50  HB_super+HB_sub+LPC+PD
+figure lhs_B_gallery, panel (p): No stable steady state | (oscillation only)  (10/80) | #26  LP+HB_sub+LPC
+figure lhs_B_gallery: Model B: classes of bifurcation diagram across 80 LHS samples (rate constants 0.1-10x)
+[cost] lhs_B_run_lhs_model: 382.0 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 0.687 core-hours (serial 17.0 s + parallel tasks 2456.1 s)
+OK   examples/autophagy/run_lhs_modelB.m                           382.4 s
+Command Window output of lhs_C_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_C/lhs_C_run_lhs_model.txt
+Model C: 18 sampled rate constants, stress in [0.01, 300]
+LHS: 300 samples of 18 parameters; bifurcation parameter stress in [0.01, 300]; workers: 20
+  sample 15 of 300: non-singular                      5.1 s
+  sample 10 of 300: non-singular                      5.1 s
+  sample 2 of 300: non-singular                      5.1 s
+  sample 9 of 300: non-singular                      5.2 s
+  sample 8 of 300: non-singular                      5.3 s
+  sample 7 of 300: non-singular                      5.6 s
+  sample 4 of 300: non-singular                      5.7 s
+  sample 5 of 300: non-singular                      5.9 s
+  sample 19 of 300: LP                                6.1 s
+  sample 1 of 300: non-singular                      6.2 s
+  sample 3 of 300: non-singular                      6.3 s
+  sample 16 of 300: non-singular                      6.3 s
+  sample 18 of 300: LP                                6.5 s
+  sample 17 of 300: non-singular                      7.0 s
+  sample 11 of 300: non-singular                      7.0 s
+  sample 6 of 300: non-singular                      7.1 s
+  sample 20 of 300: non-singular                      7.4 s
+  sample 12 of 300: non-singular                      7.5 s
+  sample 14 of 300: non-singular                      7.7 s
+  sample 13 of 300: LP+HB_sub                         9.5 s
+  sample 83 of 300: non-singular                      5.0 s
+  sample 90 of 300: non-singular                      5.6 s
+  sample 69 of 300: non-singular                      5.1 s
+  sample 34 of 300: non-singular                      5.7 s
+  sample 55 of 300: non-singular                      5.0 s
+  sample 125 of 300: non-singular                      5.9 s
+  sample 76 of 300: non-singular                      5.9 s
+  sample 48 of 300: non-singular                      5.7 s
+  sample 41 of 300: non-singular                      5.2 s
+  sample 146 of 300: non-singular                      5.0 s
+  sample 153 of 300: LP                                5.4 s
+  sample 27 of 300: non-singular                      5.7 s
+  sample 139 of 300: non-singular                      5.1 s
+  sample 97 of 300: LP                                5.1 s
+  sample 160 of 300: non-singular                      5.0 s
+  sample 118 of 300: non-singular                      5.0 s
+  sample 132 of 300: LP                                6.4 s
+  sample 104 of 300: LP                                6.3 s
+  sample 111 of 300: non-singular                      5.2 s
+  sample 82 of 300: LP                                5.5 s
+  sample 89 of 300: LP+HB_sub                         5.1 s
+  sample 124 of 300: non-singular                      4.9 s
+  sample 54 of 300: non-singular                      5.1 s
+  sample 68 of 300: non-singular                      5.5 s
+  sample 33 of 300: non-singular                      5.6 s
+  sample 47 of 300: non-singular                      5.1 s
+  sample 152 of 300: non-singular                      4.9 s
+  sample 75 of 300: LP                                5.3 s
+  sample 26 of 300: non-singular                      5.1 s
+  sample 40 of 300: non-singular                      5.9 s
+  sample 96 of 300: non-singular                      5.7 s
+  sample 117 of 300: LP                                5.4 s
+  sample 145 of 300: non-singular                      6.9 s
+  sample 138 of 300: non-singular                      6.4 s
+  sample 62 of 300: LP+HB_super                      11.9 s
+  sample 159 of 300: LP                                7.0 s
+  sample 110 of 300: non-singular                      4.9 s
+  sample 103 of 300: non-singular                      5.8 s
+  sample 131 of 300: non-singular                      7.0 s
+  sample 123 of 300: non-singular                      4.8 s
+  sample 67 of 300: non-singular                      4.9 s
+  sample 151 of 300: non-singular                      4.8 s
+  sample 88 of 300: non-singular                      5.6 s
+  sample 32 of 300: non-singular                      5.1 s
+  sample 46 of 300: non-singular                      5.1 s
+  sample 81 of 300: non-singular                      6.2 s
+  sample 53 of 300: non-singular                      6.3 s
+  sample 74 of 300: non-singular                      6.0 s
+  sample 95 of 300: non-singular                      5.1 s
+  sample 39 of 300: non-singular                      5.6 s
+  sample 25 of 300: non-singular                      5.9 s
+  sample 116 of 300: non-singular                      5.0 s
+  sample 137 of 300: non-singular                      5.1 s
+  sample 61 of 300: non-singular                      4.8 s
+  sample 144 of 300: non-singular                      5.9 s
+  sample 158 of 300: LP                                5.0 s
+  sample 109 of 300: non-singular                      5.2 s
+  sample 102 of 300: non-singular                      5.2 s
+  sample 130 of 300: non-singular                      5.7 s
+  sample 150 of 300: non-singular                      4.8 s
+  sample 66 of 300: non-singular                      5.0 s
+  sample 87 of 300: non-singular                      5.0 s
+  sample 122 of 300: non-singular                      5.7 s
+  sample 45 of 300: LP                                5.0 s
+  sample 80 of 300: non-singular                      5.4 s
+  sample 52 of 300: LP                                5.0 s
+  sample 115 of 300: non-singular                      4.9 s
+  sample 31 of 300: non-singular                      6.6 s
+  sample 24 of 300: non-singular                      5.6 s
+  sample 73 of 300: LP                                6.1 s
+  sample 60 of 300: non-singular                      5.0 s
+  sample 94 of 300: LP                                6.5 s
+  sample 143 of 300: non-singular                      5.1 s
+  sample 157 of 300: non-singular                      5.1 s
+  sample 101 of 300: non-singular                      5.0 s
+  sample 38 of 300: non-singular                      7.0 s
+  sample 129 of 300: non-singular                      4.7 s
+  sample 136 of 300: non-singular                      6.7 s
+  sample 108 of 300: non-singular                      6.6 s
+  sample 44 of 300: non-singular                      5.0 s
+  sample 149 of 300: LP                                5.5 s
+  sample 121 of 300: non-singular                      5.3 s
+  sample 65 of 300: LP                                6.0 s
+  sample 79 of 300: non-singular                      5.1 s
+  sample 51 of 300: non-singular                      5.8 s
+  sample 86 of 300: non-singular                      6.9 s
+  sample 30 of 300: non-singular                      5.5 s
+  sample 23 of 300: non-singular                      5.2 s
+  sample 114 of 300: LP                                6.1 s
+  sample 59 of 300: LP                                5.3 s
+  sample 156 of 300: non-singular                      4.8 s
+  sample 142 of 300: LP+HB_sub                         4.9 s
+  sample 93 of 300: non-singular                      5.0 s
+  sample 135 of 300: non-singular                      5.3 s
+  sample 72 of 300: LP                                7.0 s
+  sample 37 of 300: non-singular                      6.1 s
+  sample 128 of 300: non-singular                      6.2 s
+  sample 43 of 300: non-singular                      4.8 s
+  sample 107 of 300: non-singular                      5.8 s
+  sample 100 of 300: non-singular                      7.4 s
+  sample 64 of 300: non-singular                      5.2 s
+  sample 120 of 300: non-singular                      6.2 s
+  sample 50 of 300: non-singular                      4.8 s
+  sample 78 of 300: LP                                5.7 s
+  sample 29 of 300: non-singular                      5.0 s
+  sample 148 of 300: non-singular                      7.0 s
+  sample 22 of 300: non-singular                      5.0 s
+  sample 58 of 300: non-singular                      4.8 s
+  sample 85 of 300: non-singular                      5.7 s
+  sample 92 of 300: non-singular                      4.9 s
+  sample 113 of 300: non-singular                      5.8 s
+  sample 155 of 300: non-singular                      5.7 s
+  sample 134 of 300: non-singular                      5.1 s
+  sample 42 of 300: non-singular                      4.9 s
+  sample 36 of 300: non-singular                      5.4 s
+  sample 71 of 300: non-singular                      6.4 s
+  sample 141 of 300: non-singular                      7.9 s
+  sample 63 of 300: non-singular                      5.0 s
+  sample 119 of 300: non-singular                      5.0 s
+  sample 106 of 300: non-singular                      6.0 s
+  sample 147 of 300: non-singular                      4.7 s
+  sample 127 of 300: non-singular                      7.1 s
+  sample 49 of 300: non-singular                      5.4 s
+  sample 99 of 300: non-singular                      6.3 s
+  sample 21 of 300: LP                                4.9 s
+  sample 57 of 300: LP                                4.9 s
+  sample 28 of 300: non-singular                      5.4 s
+  sample 77 of 300: LP                                6.5 s
+  sample 154 of 300: non-singular                      4.7 s
+  sample 112 of 300: non-singular                      5.1 s
+  sample 84 of 300: non-singular                      5.9 s
+  sample 91 of 300: non-singular                      6.1 s
+  sample 188 of 300: non-singular                      4.8 s
+  sample 133 of 300: non-singular                      5.6 s
+  sample 70 of 300: non-singular                      4.7 s
+  sample 35 of 300: LP                                6.2 s
+  sample 140 of 300: non-singular                      5.7 s
+  sample 105 of 300: non-singular                      4.9 s
+  sample 184 of 300: LP                                5.9 s
+  sample 98 of 300: non-singular                      5.0 s
+  sample 200 of 300: non-singular                      5.0 s
+  sample 126 of 300: non-singular                      5.6 s
+  sample 192 of 300: non-singular                      5.8 s
+  sample 176 of 300: non-singular                      4.8 s
+  sample 196 of 300: non-singular                      6.1 s
+  sample 228 of 300: non-singular                      4.8 s
+  sample 168 of 300: non-singular                      5.6 s
+  sample 220 of 300: non-singular                      5.0 s
+  sample 164 of 300: LP+HB_super                       7.6 s
+  sample 187 of 300: non-singular                      4.8 s
+  sample 216 of 300: non-singular                      5.1 s
+  sample 180 of 300: non-singular                      4.8 s
+  sample 236 of 300: non-singular                      6.7 s
+  sample 56 of 300: non-singular                      8.1 s
+  sample 172 of 300: LP                                8.0 s
+  sample 212 of 300: non-singular                      4.6 s
+  sample 204 of 300: LP                                5.1 s
+  sample 240 of 300: non-singular                      4.8 s
+  sample 183 of 300: non-singular                      5.1 s
+  sample 199 of 300: non-singular                      4.9 s
+  sample 232 of 300: non-singular                      5.0 s
+  sample 191 of 300: non-singular                      4.9 s
+  sample 208 of 300: LP                                5.4 s
+  sample 227 of 300: LP                                5.0 s
+  sample 175 of 300: LP                                6.1 s
+  sample 167 of 300: non-singular                      5.7 s
+  sample 163 of 300: non-singular                      5.7 s
+  sample 179 of 300: non-singular                      4.8 s
+  sample 215 of 300: non-singular                      5.1 s
+  sample 219 of 300: non-singular                      6.2 s
+  sample 195 of 300: non-singular                      7.3 s
+  sample 224 of 300: LP                                4.9 s
+  sample 171 of 300: non-singular                      4.9 s
+  sample 211 of 300: non-singular                      5.0 s
+  sample 239 of 300: non-singular                      4.8 s
+  sample 235 of 300: LP                                6.6 s
+  sample 182 of 300: non-singular                      4.9 s
+  sample 198 of 300: non-singular                      5.0 s
+  sample 231 of 300: non-singular                      5.2 s
+  sample 203 of 300: non-singular                      5.9 s
+  sample 186 of 300: non-singular                      8.3 s
+  sample 226 of 300: non-singular                      4.9 s
+  sample 190 of 300: non-singular                      5.5 s
+  sample 174 of 300: non-singular                      5.0 s
+  sample 207 of 300: non-singular                      6.4 s
+  sample 194 of 300: non-singular                      4.8 s
+  sample 223 of 300: non-singular                      5.0 s
+  sample 210 of 300: non-singular                      4.8 s
+  sample 166 of 300: LP                                6.6 s
+  sample 218 of 300: non-singular                      6.3 s
+  sample 238 of 300: non-singular                      5.4 s
+  sample 178 of 300: non-singular                      6.9 s
+  sample 234 of 300: non-singular                      5.2 s
+  sample 214 of 300: non-singular                      7.0 s
+  sample 230 of 300: non-singular                      4.8 s
+  sample 162 of 300: non-singular                      7.5 s
+  sample 202 of 300: LP                                5.1 s
+  sample 197 of 300: non-singular                      5.7 s
+  sample 181 of 300: LP                                5.9 s
+  sample 225 of 300: non-singular                      4.8 s
+  sample 185 of 300: non-singular                      5.4 s
+  sample 170 of 300: non-singular                      8.4 s
+  sample 173 of 300: LP                                5.0 s
+  sample 189 of 300: non-singular                      6.2 s
+  sample 206 of 300: non-singular                      5.1 s
+  sample 193 of 300: non-singular                      5.5 s
+  sample 209 of 300: non-singular                      5.3 s
+  sample 217 of 300: non-singular                      4.9 s
+  sample 237 of 300: non-singular                      4.8 s
+  sample 177 of 300: non-singular                      4.8 s
+  sample 233 of 300: LP                                5.1 s
+  sample 222 of 300: LP                                6.8 s
+  sample 201 of 300: LP                                5.0 s
+  sample 252 of 300: non-singular                      4.9 s
+  sample 165 of 300: non-singular                      6.4 s
+  sample 161 of 300: non-singular                      5.7 s
+  sample 242 of 300: non-singular                      5.0 s
+  sample 258 of 300: non-singular                      5.4 s
+  sample 213 of 300: non-singular                      6.4 s
+  sample 244 of 300: non-singular                      5.8 s
+  sample 256 of 300: non-singular                      4.8 s
+  sample 229 of 300: non-singular                      7.0 s
+  sample 169 of 300: LP+HB_sub                         6.5 s
+  sample 205 of 300: non-singular                      6.0 s
+  sample 250 of 300: non-singular                      7.0 s
+  sample 248 of 300: LP                                5.9 s
+  sample 260 of 300: LP                                4.8 s
+  sample 264 of 300: non-singular                      5.6 s
+  sample 270 of 300: non-singular                      4.9 s
+  sample 221 of 300: non-singular                      5.3 s
+  sample 274 of 300: LP                                5.9 s
+  sample 251 of 300: non-singular                      5.0 s
+  sample 246 of 300: non-singular                      4.7 s
+  sample 257 of 300: non-singular                      4.7 s
+  sample 241 of 300: non-singular                      4.9 s
+  sample 272 of 300: non-singular                      6.8 s
+  sample 262 of 300: non-singular                      5.5 s
+  sample 255 of 300: non-singular                      5.1 s
+  sample 268 of 300: non-singular                      7.3 s
+  sample 266 of 300: non-singular                      5.6 s
+  sample 243 of 300: LP                                5.9 s
+  sample 276 of 300: non-singular                      5.5 s
+  sample 278 of 300: non-singular                      4.7 s
+  sample 254 of 300: non-singular                      5.2 s
+  sample 259 of 300: LP                                5.0 s
+  sample 249 of 300: non-singular                      5.6 s
+  sample 247 of 300: LP                                5.3 s
+  sample 281 of 300: non-singular                      4.7 s
+  sample 269 of 300: non-singular                      5.2 s
+  sample 263 of 300: non-singular                      5.4 s
+  sample 284 of 300: non-singular                      4.7 s
+  sample 245 of 300: non-singular                      4.9 s
+  sample 280 of 300: non-singular                      5.6 s
+  sample 275 of 300: non-singular                      4.7 s
+  sample 277 of 300: non-singular                      4.6 s
+  sample 271 of 300: non-singular                      6.9 s
+  sample 283 of 300: non-singular                      7.2 s
+  sample 285 of 300: non-singular                      6.2 s
+  sample 265 of 300: non-singular                      6.1 s
+  sample 253 of 300: non-singular                      5.0 s
+  sample 282 of 300: non-singular                      6.0 s
+  sample 286 of 300: non-singular                      5.0 s
+  sample 292 of 300: non-singular                      5.4 s
+  sample 293 of 300: non-singular                      5.0 s
+  sample 287 of 300: non-singular                      5.9 s
+  sample 261 of 300: LP                                9.7 s
+  sample 279 of 300: non-singular                      5.5 s
+  sample 297 of 300: non-singular                      4.9 s
+  sample 289 of 300: non-singular                      7.0 s
+  sample 295 of 300: LP                                6.9 s
+  sample 273 of 300: HB_sub                           12.4 s
+  sample 288 of 300: non-singular                      5.1 s
+  sample 267 of 300: non-singular                     11.1 s
+  sample 296 of 300: non-singular                      5.2 s
+  sample 299 of 300: LP                                5.9 s
+  sample 298 of 300: non-singular                      5.6 s
+  sample 290 of 300: non-singular                      4.7 s
+  sample 300 of 300: LP                                7.2 s
+  sample 294 of 300: non-singular                      9.1 s
+  sample 291 of 300: non-singular                      7.5 s
+done in 94.0 s (0.31 s per sample, wall clock; summed sample time 1713.0 s, speed-up 18.22)
+class                                            count  percent
+non-singular                                       243    81.0%
+LP                                                  50    16.7%
+LP+HB_sub                                            4     1.3%
+LP+HB_super                                          2     0.7%
+HB_sub                                               1     0.3%
+
+samples showing each codimension-1 bifurcation:
+  LP                     56
+  HB_super                2
+  HB_sub                  5
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                     0
+  PD                      0
+  NS                      0
+  SNIPER                  0
+  HOM                     0
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_C/lhs_C_features.csv
+
+Model C: 300 samples (0 failed)
+Cleaned classes:
+   243  non-singular
+    50  LP
+     4  LP+HB_sub
+     2  LP+HB_super
+     1  HB_sub
+Biological regimes:
+   128  survival only (no death state)
+   100  dead or oscillating at baseline
+    49  irreversible switch
+    17  reversible switch (hysteresis)
+     6  graded / monostable death threshold
+multistable            n= 78: kapi 0.28  kbai1 0.64  kapi1 0.62  kbcs 0.61  
+coexist                n= 76: kapi 0.27  kbai1 0.64  kbcs 0.61  kapi1 0.61  
+death0                 n=146: kapi 0.22  kapa2 0.77  kbaa 0.64  
+detached               n= 14: kapi 0.22  
+figure lhs_C_influence: Model C: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_C_report, panel (a): classes (300 samples)
+figure lhs_C_report, panel (b): codimension-1 bifurcations found
+figure lhs_C_report, panel (c): samples by class
+figure lhs_C_gallery, panel (a): Published-like: reversible | S-switch  (13/300) | #19  LP
+figure lhs_C_gallery, panel (b): Irreversible switch (death at | baseline coexists)  (49/300) | #11  non-singular
+figure lhs_C_gallery, panel (c): Graded, monostable death | threshold  (6/300) | #2  non-singular
+figure lhs_C_gallery, panel (d): Survival only: death never | reached  (128/300) | #1  non-singular
+figure lhs_C_gallery, panel (e): Detached bistable branch  (14/300) | #13  LP+HB_sub
+figure lhs_C_gallery, panel (f): Isola (closed branch)  (2/300) | #94  LP
+figure lhs_C_gallery, panel (g): Two survival states | (autophagy-low / -high)  (3/300) | #77  LP
+figure lhs_C_gallery, panel (h): Subcritical Hopf (hard onset)  | (5/300) | #89  LP+HB_sub
+figure lhs_C_gallery, panel (i): No stable steady state | (oscillation only)  (3/300) | #62  LP+HB_super
+figure lhs_C_gallery: Model C: classes of bifurcation diagram across 300 LHS samples (rate constants 0.1-10x)
+[cost] lhs_C_run_lhs_model: 106.7 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 0.4794 core-hours (serial 12.7 s + parallel tasks 1713.0 s)
+OK   examples/autophagy/run_lhs_modelC.m                           107.1 s
+Command Window output of lhs_D_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_D/lhs_D_run_lhs_model.txt
+Model D: 15 sampled rate constants, stress in [0.001, 100]
+LHS: 300 samples of 15 parameters; bifurcation parameter stress in [0.001, 100]; workers: 20
+  sample 11 of 300: non-singular                      5.2 s
+  sample 16 of 300: non-singular                      5.3 s
+  sample 20 of 300: LP                                5.4 s
+  sample 7 of 300: non-singular                      5.4 s
+  sample 12 of 300: non-singular                      5.4 s
+  sample 8 of 300: non-singular                      5.5 s
+  sample 1 of 300: non-singular                      5.5 s
+  sample 14 of 300: non-singular                      5.6 s
+  sample 13 of 300: non-singular                      5.7 s
+  sample 17 of 300: non-singular                      5.8 s
+  sample 9 of 300: non-singular                      5.8 s
+  sample 18 of 300: LP                                5.9 s
+  sample 3 of 300: LP                                5.9 s
+  sample 19 of 300: LP                                6.4 s
+  sample 10 of 300: non-singular                      6.5 s
+  sample 6 of 300: non-singular                      6.8 s
+  sample 4 of 300: LP                                6.9 s
+  sample 2 of 300: LP                                6.9 s
+  sample 5 of 300: LP                                7.8 s
+  sample 15 of 300: LP                                8.1 s
+  sample 132 of 300: non-singular                      5.3 s
+  sample 104 of 300: LP                                5.3 s
+  sample 69 of 300: non-singular                      5.4 s
+  sample 76 of 300: LP                                5.5 s
+  sample 118 of 300: LP                                5.4 s
+  sample 111 of 300: non-singular                      5.4 s
+  sample 146 of 300: non-singular                      5.4 s
+  sample 139 of 300: LP                                5.7 s
+  sample 160 of 300: non-singular                      6.3 s
+  sample 153 of 300: non-singular                      5.3 s
+  sample 62 of 300: non-singular                      5.2 s
+  sample 48 of 300: non-singular                      5.2 s
+  sample 41 of 300: LP                                6.3 s
+  sample 90 of 300: non-singular                      5.9 s
+  sample 27 of 300: non-singular                      7.0 s
+  sample 97 of 300: non-singular                      7.4 s
+  sample 83 of 300: non-singular                      6.9 s
+  sample 34 of 300: LP                                5.8 s
+  sample 55 of 300: non-singular                      5.0 s
+  sample 125 of 300: non-singular                      5.3 s
+  sample 131 of 300: LP                                5.2 s
+  sample 103 of 300: LP                                5.1 s
+  sample 110 of 300: non-singular                      5.3 s
+  sample 68 of 300: LP                                6.1 s
+  sample 75 of 300: LP                                6.0 s
+  sample 138 of 300: LP                                5.8 s
+  sample 152 of 300: non-singular                      5.7 s
+  sample 61 of 300: LP                                5.5 s
+  sample 47 of 300: non-singular                      5.7 s
+  sample 26 of 300: non-singular                      5.3 s
+  sample 89 of 300: non-singular                      5.6 s
+  sample 33 of 300: non-singular                      5.3 s
+  sample 117 of 300: LP                                7.6 s
+  sample 145 of 300: LP                                7.4 s
+  sample 54 of 300: LP                                6.1 s
+  sample 82 of 300: non-singular                      6.3 s
+  sample 40 of 300: LP                                7.0 s
+  sample 124 of 300: LP                                5.8 s
+  sample 96 of 300: LP                                7.2 s
+  sample 159 of 300: LP                                8.2 s
+  sample 109 of 300: non-singular                      5.4 s
+  sample 102 of 300: LP                                6.1 s
+  sample 130 of 300: non-singular                      6.3 s
+  sample 74 of 300: LP                                5.4 s
+  sample 67 of 300: LP                                5.8 s
+  sample 60 of 300: non-singular                      5.1 s
+  sample 137 of 300: non-singular                      5.6 s
+  sample 25 of 300: non-singular                      5.1 s
+  sample 88 of 300: non-singular                      5.2 s
+  sample 151 of 300: LP                                6.2 s
+  sample 144 of 300: non-singular                      5.1 s
+  sample 32 of 300: non-singular                      5.8 s
+  sample 116 of 300: non-singular                      5.4 s
+  sample 39 of 300: non-singular                      5.3 s
+  sample 81 of 300: LP                                5.6 s
+  sample 158 of 300: LP                                5.2 s
+  sample 95 of 300: LP                                5.3 s
+  sample 46 of 300: LP                                7.4 s
+  sample 123 of 300: non-singular                      6.2 s
+  sample 53 of 300: LP                                6.8 s
+  sample 108 of 300: LP                                5.3 s
+  sample 101 of 300: LP                                5.8 s
+  sample 73 of 300: LP                                5.4 s
+  sample 136 of 300: non-singular                      5.0 s
+  sample 24 of 300: non-singular                      4.9 s
+  sample 66 of 300: LP                                5.3 s
+  sample 87 of 300: non-singular                      5.0 s
+  sample 59 of 300: non-singular                      5.6 s
+  sample 143 of 300: non-singular                      5.1 s
+  sample 150 of 300: non-singular                      5.3 s
+  sample 129 of 300: LP                                7.1 s
+  sample 115 of 300: non-singular                      5.4 s
+  sample 38 of 300: non-singular                      5.5 s
+  sample 157 of 300: non-singular                      5.0 s
+  sample 31 of 300: LP                                6.2 s
+  sample 80 of 300: non-singular                      5.4 s
+  sample 45 of 300: non-singular                      5.6 s
+  sample 52 of 300: non-singular                      5.0 s
+  sample 122 of 300: LP                                5.5 s
+  sample 107 of 300: LP                                5.4 s
+  sample 94 of 300: LP                                7.7 s
+  sample 23 of 300: non-singular                      5.3 s
+  sample 72 of 300: non-singular                      5.5 s
+  sample 58 of 300: LP                                5.0 s
+  sample 65 of 300: non-singular                      5.5 s
+  sample 100 of 300: LP                                6.1 s
+  sample 86 of 300: non-singular                      5.7 s
+  sample 135 of 300: LP                                6.6 s
+  sample 149 of 300: non-singular                      5.4 s
+  sample 114 of 300: non-singular                      5.1 s
+  sample 142 of 300: LP                                6.1 s
+  sample 128 of 300: non-singular                      6.0 s
+  sample 30 of 300: non-singular                      5.1 s
+  sample 156 of 300: non-singular                      5.2 s
+  sample 79 of 300: non-singular                      5.5 s
+  sample 37 of 300: LP                                6.0 s
+  sample 44 of 300: LP                                5.3 s
+  sample 121 of 300: LP                                6.7 s
+  sample 106 of 300: non-singular                      5.5 s
+  sample 51 of 300: non-singular                      7.1 s
+  sample 93 of 300: LP                                5.2 s
+  sample 22 of 300: non-singular                      5.2 s
+  sample 57 of 300: LP                                5.1 s
+  sample 64 of 300: non-singular                      5.1 s
+  sample 99 of 300: non-singular                      5.2 s
+  sample 85 of 300: non-singular                      5.3 s
+  sample 71 of 300: LP                                6.1 s
+  sample 148 of 300: non-singular                      5.1 s
+  sample 134 of 300: non-singular                      5.3 s
+  sample 127 of 300: non-singular                      4.8 s
+  sample 29 of 300: non-singular                      5.3 s
+  sample 155 of 300: non-singular                      5.2 s
+  sample 113 of 300: LP                                6.3 s
+  sample 141 of 300: LP                                6.2 s
+  sample 78 of 300: non-singular                      5.7 s
+  sample 43 of 300: LP                                6.1 s
+  sample 36 of 300: LP                                6.8 s
+  sample 105 of 300: LP                                5.2 s
+  sample 92 of 300: LP                                5.2 s
+  sample 50 of 300: non-singular                      5.8 s
+  sample 21 of 300: LP                                5.5 s
+  sample 63 of 300: non-singular                      5.3 s
+  sample 56 of 300: LP                                5.7 s
+  sample 98 of 300: LP                                5.5 s
+  sample 147 of 300: LP                                5.1 s
+  sample 84 of 300: non-singular                      5.4 s
+  sample 70 of 300: non-singular                      5.3 s
+  sample 120 of 300: LP                                7.2 s
+  sample 126 of 300: LP                                5.3 s
+  sample 28 of 300: non-singular                      5.1 s
+  sample 154 of 300: non-singular                      5.4 s
+  sample 133 of 300: LP                                6.3 s
+  sample 140 of 300: non-singular                      5.2 s
+  sample 112 of 300: LP                                6.5 s
+  sample 77 of 300: LP                                6.1 s
+  sample 42 of 300: LP                                5.3 s
+  sample 196 of 300: non-singular                      5.6 s
+  sample 35 of 300: non-singular                      6.1 s
+  sample 91 of 300: LP                                5.7 s
+  sample 49 of 300: non-singular                      5.4 s
+  sample 180 of 300: non-singular                      5.1 s
+  sample 216 of 300: non-singular                      5.1 s
+  sample 188 of 300: non-singular                      6.2 s
+  sample 168 of 300: non-singular                      5.3 s
+  sample 119 of 300: non-singular                      5.6 s
+  sample 220 of 300: LP                                6.0 s
+  sample 176 of 300: non-singular                      6.9 s
+  sample 224 of 300: LP                                6.6 s
+  sample 172 of 300: LP                                5.2 s
+  sample 232 of 300: non-singular                      5.5 s
+  sample 184 of 300: LP                                7.0 s
+  sample 208 of 300: non-singular                      5.6 s
+  sample 200 of 300: non-singular                      5.9 s
+  sample 204 of 300: non-singular                      5.2 s
+  sample 228 of 300: LP                                6.0 s
+  sample 192 of 300: LP                                6.3 s
+  sample 195 of 300: non-singular                      5.3 s
+  sample 164 of 300: non-singular                      5.1 s
+  sample 236 of 300: non-singular                      5.2 s
+  sample 179 of 300: non-singular                      5.4 s
+  sample 215 of 300: non-singular                      5.6 s
+  sample 212 of 300: LP                                6.5 s
+  sample 187 of 300: LP                                5.5 s
+  sample 167 of 300: LP                                5.3 s
+  sample 240 of 300: non-singular                      5.5 s
+  sample 171 of 300: non-singular                      5.2 s
+  sample 231 of 300: non-singular                      5.2 s
+  sample 223 of 300: non-singular                      6.3 s
+  sample 207 of 300: non-singular                      5.9 s
+  sample 175 of 300: LP                                7.1 s
+  sample 219 of 300: LP                                7.4 s
+  sample 203 of 300: LP                                5.7 s
+  sample 194 of 300: non-singular                      5.1 s
+  sample 235 of 300: non-singular                      5.1 s
+  sample 163 of 300: non-singular                      5.4 s
+  sample 227 of 300: LP                                6.0 s
+  sample 199 of 300: LP                                7.5 s
+  sample 183 of 300: LP                                8.1 s
+  sample 178 of 300: non-singular                      5.3 s
+  sample 211 of 300: non-singular                      4.9 s
+  sample 191 of 300: LP                                7.0 s
+  sample 166 of 300: LP                                5.0 s
+  sample 214 of 300: LP                                5.8 s
+  sample 170 of 300: non-singular                      5.3 s
+  sample 239 of 300: non-singular                      5.4 s
+  sample 230 of 300: non-singular                      5.3 s
+  sample 186 of 300: LP                                6.9 s
+  sample 218 of 300: non-singular                      5.1 s
+  sample 222 of 300: non-singular                      6.1 s
+  sample 174 of 300: non-singular                      5.7 s
+  sample 193 of 300: LP                                5.2 s
+  sample 234 of 300: LP                                5.1 s
+  sample 198 of 300: non-singular                      5.3 s
+  sample 202 of 300: LP                                6.6 s
+  sample 182 of 300: LP                                5.1 s
+  sample 226 of 300: non-singular                      6.0 s
+  sample 162 of 300: LP                                6.3 s
+  sample 210 of 300: LP                                6.0 s
+  sample 206 of 300: LP                                8.8 s
+  sample 238 of 300: LP                                5.1 s
+  sample 169 of 300: non-singular                      5.2 s
+  sample 165 of 300: LP                                6.1 s
+  sample 213 of 300: non-singular                      6.0 s
+  sample 177 of 300: non-singular                      7.1 s
+  sample 190 of 300: non-singular                      6.8 s
+  sample 229 of 300: non-singular                      6.2 s
+  sample 185 of 300: LP                                5.9 s
+  sample 221 of 300: non-singular                      5.7 s
+  sample 217 of 300: LP                                5.9 s
+  sample 173 of 300: LP                                5.6 s
+  sample 197 of 300: LP                                5.0 s
+  sample 233 of 300: LP                                5.6 s
+  sample 242 of 300: non-singular                      6.0 s
+  sample 181 of 300: non-singular                      5.4 s
+  sample 225 of 300: non-singular                      5.4 s
+  sample 201 of 300: LP                                6.3 s
+  sample 161 of 300: LP                                6.1 s
+  sample 205 of 300: LP                                5.3 s
+  sample 262 of 300: non-singular                      5.2 s
+  sample 209 of 300: non-singular                      5.6 s
+  sample 258 of 300: non-singular                      5.1 s
+  sample 237 of 300: non-singular                      5.7 s
+  sample 250 of 300: non-singular                      5.2 s
+  sample 252 of 300: LP                                5.4 s
+  sample 244 of 300: non-singular                      5.0 s
+  sample 189 of 300: LP                                6.3 s
+  sample 260 of 300: non-singular                      6.0 s
+  sample 254 of 300: non-singular                      5.1 s
+  sample 248 of 300: LP                                5.8 s
+  sample 264 of 300: LP                                5.3 s
+  sample 278 of 300: non-singular                      5.3 s
+  sample 241 of 300: non-singular                      5.3 s
+  sample 270 of 300: non-singular                      5.1 s
+  sample 256 of 300: LP                                6.0 s
+  sample 246 of 300: LP                                7.1 s
+  sample 272 of 300: non-singular                      5.8 s
+  sample 266 of 300: non-singular                      5.2 s
+  sample 280 of 300: non-singular                      5.0 s
+  sample 276 of 300: LP                                5.7 s
+  sample 261 of 300: non-singular                      5.8 s
+  sample 257 of 300: non-singular                      6.0 s
+  sample 249 of 300: LP                                5.6 s
+  sample 274 of 300: LP                                6.5 s
+  sample 259 of 300: non-singular                      5.1 s
+  sample 251 of 300: non-singular                      6.8 s
+  sample 247 of 300: non-singular                      5.3 s
+  sample 253 of 300: non-singular                      5.9 s
+  sample 268 of 300: LP                                6.5 s
+  sample 263 of 300: non-singular                      5.3 s
+  sample 281 of 300: non-singular                      5.0 s
+  sample 277 of 300: LP                                5.4 s
+  sample 243 of 300: non-singular                      7.5 s
+  sample 255 of 300: non-singular                      5.2 s
+  sample 269 of 300: LP                                5.3 s
+  sample 245 of 300: non-singular                      5.2 s
+  sample 265 of 300: non-singular                      5.2 s
+  sample 279 of 300: non-singular                      5.0 s
+  sample 271 of 300: LP                                5.8 s
+  sample 275 of 300: non-singular                      5.0 s
+  sample 282 of 300: LP                                5.0 s
+  sample 283 of 300: non-singular                      5.6 s
+  sample 285 of 300: non-singular                      6.2 s
+  sample 273 of 300: LP                                6.3 s
+  sample 286 of 300: LP                                6.3 s
+  sample 267 of 300: non-singular                      5.2 s
+  sample 291 of 300: non-singular                      5.3 s
+  sample 284 of 300: non-singular                      6.6 s
+  sample 288 of 300: non-singular                      6.1 s
+  sample 287 of 300: non-singular                      5.2 s
+  sample 289 of 300: LP                                6.2 s
+  sample 295 of 300: non-singular                      5.2 s
+  sample 292 of 300: LP                                6.5 s
+  sample 297 of 300: non-singular                      5.2 s
+  sample 293 of 300: LP                                6.1 s
+  sample 290 of 300: non-singular                      6.1 s
+  sample 296 of 300: LP                                5.2 s
+  sample 294 of 300: LP                                5.4 s
+  sample 299 of 300: LP                                6.9 s
+  sample 298 of 300: non-singular                      5.2 s
+  sample 300 of 300: non-singular                      5.2 s
+done in 90.7 s (0.30 s per sample, wall clock; summed sample time 1728.2 s, speed-up 19.05)
+class                                            count  percent
+non-singular                                       170    56.7%
+LP                                                 130    43.3%
+
+samples showing each codimension-1 bifurcation:
+  LP                    130
+  HB_super                0
+  HB_sub                  0
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                     0
+  PD                      0
+  NS                      0
+  SNIPER                  0
+  HOM                     0
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_D/lhs_D_features.csv
+
+Model D: 300 samples (0 failed)
+Cleaned classes:
+   170  non-singular
+   130  LP
+Biological regimes:
+   124  survival only (no death state)
+    77  irreversible switch
+    68  reversible switch (hysteresis)
+    27  dead or oscillating at baseline
+     4  graded / monostable death threshold
+multistable            n=145: kacp2 0.72  kdb2 0.38  kicp1 0.38  kabc 0.39  kicp 0.41  ksb2 0.58  
+coexist                n=145: kacp2 0.72  kdb2 0.38  kicp1 0.38  kabc 0.39  kicp 0.41  ksb2 0.58  
+death0                 n=104: kacp2 0.72  ksb2 0.33  kdb22 0.66  kabc 0.37  kicp 0.39  kibc1 0.61  
+figure lhs_D_influence: Model D: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_D_report, panel (a): classes (300 samples)
+figure lhs_D_report, panel (b): codimension-1 bifurcations found
+figure lhs_D_report, panel (c): samples by class
+figure lhs_D_gallery, panel (a): Published-like: reversible | S-switch  (56/300) | #19  LP
+figure lhs_D_gallery, panel (b): Irreversible switch (death at | baseline coexists)  (77/300) | #2  LP
+figure lhs_D_gallery, panel (c): Graded, monostable death | threshold  (4/300) | #17  non-singular
+figure lhs_D_gallery, panel (d): Survival only: death never | reached  (124/300) | #1  non-singular
+figure lhs_D_gallery, panel (e): Detached bistable branch  (12/300) | #4  LP
+figure lhs_D_gallery, panel (f): Two survival states | (autophagy-low / -high)  (1/300) | #296  LP
+figure lhs_D_gallery: Model D: classes of bifurcation diagram across 300 LHS samples (rate constants 0.1-10x)
+[cost] lhs_D_run_lhs_model: 101.8 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 0.4831 core-hours (serial 11.0 s + parallel tasks 1728.2 s)
+OK   examples/autophagy/run_lhs_modelD.m                           102.1 s
+Command Window output of lhs_E_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_E/lhs_E_run_lhs_model.txt
+Model E: 19 sampled rate constants, stress in [0.01, 1000]
+LHS: 300 samples of 19 parameters; bifurcation parameter stress in [0.01, 1000]; workers: 20
+  sample 13 of 300: non-singular                      2.8 s
+  sample 15 of 300: non-singular                      2.9 s
+  sample 11 of 300: LP                                2.9 s
+  sample 18 of 300: LP                                3.0 s
+  sample 20 of 300: non-singular                      3.0 s
+  sample 3 of 300: non-singular                      3.0 s
+  sample 9 of 300: non-singular                      3.1 s
+  sample 17 of 300: non-singular                      3.1 s
+  sample 19 of 300: LP                                3.2 s
+  sample 2 of 300: non-singular                      3.2 s
+  sample 12 of 300: non-singular                      3.2 s
+  sample 1 of 300: non-singular                      3.3 s
+  sample 97 of 300: non-singular                      2.9 s
+  sample 41 of 300: non-singular                      2.9 s
+  sample 104 of 300: non-singular                      2.8 s
+  sample 27 of 300: non-singular                      2.9 s
+  sample 34 of 300: non-singular                      3.1 s
+  sample 139 of 300: LP                                5.3 s
+  sample 96 of 300: LP                                2.8 s
+  sample 40 of 300: non-singular                      2.8 s
+  sample 103 of 300: non-singular                      2.8 s
+  sample 33 of 300: non-singular                      2.9 s
+  sample 138 of 300: non-singular                      3.1 s
+  sample 102 of 300: non-singular                      2.8 s
+  sample 32 of 300: non-singular                      2.9 s
+  sample 14 of 300: non-singular                     13.1 s
+  sample 5 of 300: non-singular                     13.8 s
+  sample 101 of 300: LP                                2.9 s
+  sample 10 of 300: non-singular                     14.6 s
+  sample 31 of 300: non-singular                      2.7 s
+  sample 118 of 300: non-singular                      2.7 s
+  sample 55 of 300: non-singular                      2.9 s
+  sample 146 of 300: non-singular                     14.4 s
+  sample 8 of 300: non-singular                     17.9 s
+  sample 160 of 300: non-singular                     15.1 s
+  sample 153 of 300: LP                               15.0 s
+  sample 4 of 300: LP                               18.7 s
+  sample 7 of 300: non-singular                     19.5 s
+  sample 16 of 300: non-singular                     19.5 s
+  sample 83 of 300: non-singular                     16.4 s
+  sample 26 of 300: non-singular                     14.1 s
+  sample 76 of 300: non-singular                      2.9 s
+  sample 152 of 300: non-singular                      2.8 s
+  sample 48 of 300: non-singular                      2.8 s
+  sample 132 of 300: non-singular                      2.7 s
+  sample 125 of 300: non-singular                     19.7 s
+  sample 6 of 300: non-singular                     23.6 s
+  sample 75 of 300: non-singular                      2.9 s
+  sample 151 of 300: non-singular                      2.8 s
+  sample 30 of 300: non-singular                      9.1 s
+  sample 39 of 300: non-singular                     15.2 s
+  sample 95 of 300: non-singular                     17.4 s
+  sample 74 of 300: non-singular                      2.8 s
+  sample 124 of 300: LP                                3.9 s
+  sample 29 of 300: non-singular                      2.9 s
+  sample 82 of 300: non-singular                      7.8 s
+  sample 69 of 300: LP                                9.0 s
+  sample 94 of 300: non-singular                      3.0 s
+  sample 123 of 300: non-singular                      2.7 s
+  sample 73 of 300: non-singular                      2.8 s
+  sample 28 of 300: non-singular                      3.0 s
+  sample 68 of 300: LP                                2.9 s
+  sample 93 of 300: non-singular                      2.7 s
+  sample 100 of 300: non-singular                     17.2 s
+  sample 122 of 300: LP                                2.7 s
+  sample 200 of 300: non-singular                      2.9 s
+  sample 54 of 300: non-singular                     16.7 s
+  sample 137 of 300: non-singular                     21.9 s
+  sample 90 of 300: non-singular                     19.5 s
+  sample 25 of 300: non-singular                     14.1 s
+  sample 92 of 300: non-singular                      2.8 s
+  sample 145 of 300: LP                               17.4 s
+  sample 117 of 300: non-singular                     19.1 s
+  sample 81 of 300: non-singular                      7.8 s
+  sample 199 of 300: LP                                2.8 s
+  sample 136 of 300: non-singular                      2.7 s
+  sample 53 of 300: non-singular                      2.8 s
+  sample 159 of 300: non-singular                     18.8 s
+  sample 91 of 300: non-singular                      2.7 s
+  sample 198 of 300: LP                                2.8 s
+  sample 150 of 300: non-singular                     15.0 s
+  sample 135 of 300: non-singular                      2.8 s
+  sample 131 of 300: non-singular                     17.0 s
+  sample 158 of 300: LP                                2.8 s
+  sample 62 of 300: non-singular                     16.7 s
+  sample 197 of 300: non-singular                      2.9 s
+  sample 130 of 300: non-singular                      2.8 s
+  sample 157 of 300: non-singular                      2.9 s
+  sample 67 of 300: non-singular                     11.5 s
+  sample 38 of 300: non-singular                     19.9 s
+  sample 134 of 300: non-singular                      5.1 s
+  sample 99 of 300: non-singular                     13.8 s
+  sample 156 of 300: LP                                2.9 s
+  sample 66 of 300: non-singular                      2.8 s
+  sample 149 of 300: non-singular                      7.4 s
+  sample 121 of 300: non-singular                     14.6 s
+  sample 37 of 300: LP                                3.0 s
+  sample 133 of 300: non-singular                      2.9 s
+  sample 144 of 300: LP                               12.2 s
+  sample 98 of 300: LP                                2.8 s
+  sample 72 of 300: non-singular                     19.0 s
+  sample 111 of 300: non-singular                     45.7 s
+  sample 24 of 300: non-singular                     14.5 s
+  sample 148 of 300: non-singular                      3.0 s
+  sample 36 of 300: non-singular                      2.9 s
+  sample 143 of 300: non-singular                      2.9 s
+  sample 80 of 300: LP                               16.0 s
+  sample 71 of 300: non-singular                      2.9 s
+  sample 110 of 300: LP                                2.9 s
+  sample 35 of 300: non-singular                      2.9 s
+  sample 52 of 300: non-singular                     16.4 s
+  sample 142 of 300: LP                                2.8 s
+  sample 89 of 300: non-singular                     19.4 s
+  sample 116 of 300: non-singular                     19.2 s
+  sample 70 of 300: non-singular                      2.9 s
+  sample 23 of 300: non-singular                      5.3 s
+  sample 61 of 300: non-singular                     14.3 s
+  sample 79 of 300: non-singular                      4.2 s
+  sample 172 of 300: non-singular                     18.1 s
+  sample 51 of 300: non-singular                      2.9 s
+  sample 141 of 300: non-singular                      2.8 s
+  sample 129 of 300: LP                               14.3 s
+  sample 88 of 300: non-singular                      2.8 s
+  sample 242 of 300: non-singular                     15.8 s
+  sample 224 of 300: non-singular                      2.9 s
+  sample 22 of 300: non-singular                      2.8 s
+  sample 78 of 300: non-singular                      3.0 s
+  sample 241 of 300: non-singular                      2.8 s
+  sample 120 of 300: non-singular                     13.2 s
+  sample 21 of 300: non-singular                      2.9 s
+  sample 87 of 300: LP                                4.0 s
+  sample 47 of 300: non-singular                     39.1 s
+  sample 128 of 300: non-singular                      5.0 s
+  sample 192 of 300: non-singular                     14.8 s
+  sample 119 of 300: non-singular                      2.7 s
+  sample 246 of 300: non-singular                      2.7 s
+  sample 184 of 300: non-singular                     10.1 s
+  sample 46 of 300: non-singular                      2.8 s
+  sample 127 of 300: LP                                2.7 s
+  sample 65 of 300: non-singular                     18.6 s
+  sample 115 of 300: non-singular                     10.5 s
+  sample 77 of 300: LP                                6.4 s
+  sample 204 of 300: non-singular                     16.5 s
+  sample 245 of 300: non-singular                      3.0 s
+  sample 45 of 300: LP                                2.7 s
+  sample 126 of 300: non-singular                      2.8 s
+  sample 188 of 300: non-singular                      2.8 s
+  sample 114 of 300: LP                                2.9 s
+  sample 171 of 300: non-singular                     12.4 s
+  sample 223 of 300: LP                               11.5 s
+  sample 256 of 300: non-singular                      3.0 s
+  sample 236 of 300: non-singular                      2.8 s
+  sample 168 of 300: non-singular                      7.4 s
+  sample 113 of 300: non-singular                      2.7 s
+  sample 187 of 300: non-singular                      2.9 s
+  sample 170 of 300: non-singular                      2.8 s
+  sample 255 of 300: non-singular                      2.8 s
+  sample 191 of 300: non-singular                      9.9 s
+  sample 235 of 300: non-singular                      2.9 s
+  sample 167 of 300: non-singular                      2.8 s
+  sample 50 of 300: non-singular                     17.2 s
+  sample 208 of 300: non-singular                     12.8 s
+  sample 147 of 300: LP                               24.1 s
+  sample 186 of 300: non-singular                      3.0 s
+  sample 169 of 300: non-singular                      3.0 s
+  sample 222 of 300: LP                                5.3 s
+  sample 86 of 300: non-singular                     13.8 s
+  sample 60 of 300: non-singular                     20.0 s
+  sample 140 of 300: non-singular                     19.3 s
+  sample 166 of 300: non-singular                      2.7 s
+  sample 234 of 300: non-singular                      2.8 s
+  sample 112 of 300: non-singular                      5.2 s
+  sample 207 of 300: non-singular                      2.7 s
+  sample 49 of 300: non-singular                      2.9 s
+  sample 196 of 300: non-singular                      2.9 s
+  sample 244 of 300: non-singular                      2.8 s
+  sample 109 of 300: non-singular                     25.4 s
+  sample 221 of 300: non-singular                      3.0 s
+  sample 59 of 300: LP                                2.6 s
+  sample 185 of 300: non-singular                      4.1 s
+  sample 216 of 300: LP                                2.6 s
+  sample 165 of 300: non-singular                      2.8 s
+  sample 195 of 300: non-singular                      3.0 s
+  sample 108 of 300: non-singular                      2.7 s
+  sample 254 of 300: non-singular                      2.7 s
+  sample 58 of 300: non-singular                      2.8 s
+  sample 262 of 300: non-singular                      2.8 s
+  sample 215 of 300: non-singular                      2.8 s
+  sample 260 of 300: non-singular                      2.8 s
+  sample 194 of 300: non-singular                      2.8 s
+  sample 203 of 300: non-singular                     17.2 s
+  sample 107 of 300: non-singular                      2.8 s
+  sample 253 of 300: non-singular                      2.9 s
+  sample 214 of 300: LP                                2.8 s
+  sample 259 of 300: non-singular                      2.8 s
+  sample 44 of 300: non-singular                     18.4 s
+  sample 202 of 300: non-singular                      2.8 s
+  sample 106 of 300: non-singular                      2.8 s
+  sample 264 of 300: non-singular                     15.1 s
+  sample 213 of 300: LP                                2.7 s
+  sample 282 of 300: non-singular                      2.7 s
+  sample 190 of 300: non-singular                     15.6 s
+  sample 201 of 300: non-singular                      2.8 s
+  sample 280 of 300: LP                                5.3 s
+  sample 105 of 300: non-singular                      2.9 s
+  sample 278 of 300: non-singular                      2.8 s
+  sample 284 of 300: non-singular                      2.9 s
+  sample 189 of 300: non-singular                      2.8 s
+  sample 155 of 300: non-singular                     44.8 s
+  sample 164 of 300: non-singular                      2.9 s
+  sample 57 of 300: non-singular                     10.9 s
+  sample 277 of 300: non-singular                      2.8 s
+  sample 286 of 300: non-singular                      2.7 s
+  sample 85 of 300: non-singular                     18.8 s
+  sample 248 of 300: non-singular                      2.8 s
+  sample 163 of 300: non-singular                      2.9 s
+  sample 250 of 300: LP                                6.6 s
+  sample 233 of 300: non-singular                     19.4 s
+  sample 285 of 300: non-singular                      2.8 s
+  sample 206 of 300: non-singular                     19.6 s
+  sample 84 of 300: non-singular                      2.8 s
+  sample 289 of 300: non-singular                      3.9 s
+  sample 56 of 300: non-singular                      5.1 s
+  sample 243 of 300: non-singular                     19.8 s
+  sample 162 of 300: non-singular                      3.0 s
+  sample 249 of 300: non-singular                      2.8 s
+  sample 261 of 300: non-singular                     16.8 s
+  sample 43 of 300: non-singular                     13.1 s
+  sample 291 of 300: LP                                2.9 s
+  sample 205 of 300: non-singular                      2.9 s
+  sample 220 of 300: non-singular                      2.8 s
+  sample 272 of 300: LP                                2.7 s
+  sample 292 of 300: non-singular                      2.9 s
+  sample 193 of 300: non-singular                     17.7 s
+  sample 281 of 300: non-singular                      2.8 s
+  sample 258 of 300: LP                                3.0 s
+  sample 287 of 300: non-singular                      4.1 s
+  sample 296 of 300: non-singular                      2.8 s
+  sample 270 of 300: LP                                3.0 s
+  sample 257 of 300: non-singular                      2.9 s
+  sample 300 of 300: non-singular                      3.9 s
+  sample 279 of 300: non-singular                     16.9 s
+  sample 263 of 300: non-singular                     19.6 s
+  sample 219 of 300: non-singular                      7.6 s
+  sample 266 of 300: non-singular                     12.4 s
+  sample 240 of 300: non-singular                     11.1 s
+  sample 247 of 300: non-singular                     14.7 s
+  sample 161 of 300: non-singular                     11.4 s
+  sample 154 of 300: non-singular                     18.8 s
+  sample 64 of 300: non-singular                     44.9 s
+  sample 265 of 300: non-singular                      2.8 s
+  sample 176 of 300: non-singular                     35.1 s
+  sample 268 of 300: non-singular                      4.3 s
+  sample 283 of 300: non-singular                      5.9 s
+  sample 290 of 300: non-singular                      3.0 s
+  sample 288 of 300: non-singular                      3.0 s
+  sample 299 of 300: non-singular                     10.5 s
+  sample 175 of 300: LP                                2.9 s
+  sample 63 of 300: LP                                3.8 s
+  sample 267 of 300: non-singular                      2.8 s
+  sample 294 of 300: non-singular                     16.9 s
+  sample 174 of 300: non-singular                      2.7 s
+  sample 232 of 300: non-singular                      2.7 s
+  sample 231 of 300: LP                                2.8 s
+  sample 271 of 300: LP                               19.8 s
+  sample 212 of 300: non-singular                     46.0 s
+  sample 298 of 300: LP                                3.0 s
+  sample 269 of 300: non-singular                     21.0 s
+  sample 239 of 300: non-singular                     16.8 s
+  sample 211 of 300: non-singular                      2.8 s
+  sample 210 of 300: non-singular                      2.8 s
+  sample 180 of 300: non-singular                     19.5 s
+  sample 209 of 300: non-singular                      2.7 s
+  sample 179 of 300: LP                                2.7 s
+  sample 173 of 300: non-singular                     16.9 s
+  sample 274 of 300: LP                                4.5 s
+  sample 293 of 300: LP                               27.1 s
+  sample 230 of 300: non-singular                     19.1 s
+  sample 178 of 300: non-singular                      7.0 s
+  sample 276 of 300: non-singular                      9.7 s
+  sample 229 of 300: LP                                2.8 s
+  sample 177 of 300: LP                                2.7 s
+  sample 275 of 300: non-singular                      2.8 s
+  sample 42 of 300: non-singular                     47.6 s
+  sample 218 of 300: non-singular                     41.3 s
+  sample 273 of 300: non-singular                     22.0 s
+  sample 217 of 300: LP                               12.6 s
+  sample 183 of 300: LP+HB_super+SNIPER              108.8 s
+  sample 295 of 300: non-singular                     13.4 s
+  sample 182 of 300: LP                               23.2 s
+  sample 181 of 300: non-singular                      2.7 s
+  sample 252 of 300: non-singular                     15.2 s
+  sample 251 of 300: non-singular                     12.6 s
+  sample 228 of 300: LP+HB_super+HB_sub               98.5 s
+  sample 227 of 300: non-singular                      2.8 s
+  sample 226 of 300: non-singular                      2.9 s
+  sample 225 of 300: LP                                8.5 s
+  sample 238 of 300: LP+HB_sub                       206.6 s
+  sample 237 of 300: non-singular                     16.6 s
+  sample 297 of 300: LP                                3.0 s
+done in 350.3 s (1.17 s per sample, wall clock; summed sample time 2952.0 s, speed-up 8.43)
+class                                            count  percent
+non-singular                                       241    80.3%
+LP                                                  56    18.7%
+LP+HB_sub                                            1     0.3%
+LP+HB_super+HB_sub                                   1     0.3%
+LP+HB_super+SNIPER                                   1     0.3%
+
+samples showing each codimension-1 bifurcation:
+  LP                     59
+  HB_super                2
+  HB_sub                  2
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                     0
+  PD                      0
+  NS                      0
+  SNIPER                  1
+  HOM                     0
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_E/lhs_E_features.csv
+
+Model E: 300 samples (0 failed)
+Cleaned classes:
+   241  non-singular
+    56  LP
+     1  LP+HB_sub
+     1  LP+HB_super+HB_sub
+     1  LP+HB_super+SNIPER
+Biological regimes:
+   179  dead or oscillating at baseline
+    88  graded / monostable death threshold
+    24  reversible switch (hysteresis)
+     5  irreversible switch
+     4  survival only (no death state)
+multistable            n= 58: ka 0.65  kra 0.62  
+two_survival_states    n=  8: wHS 0.17  
+two_death_states       n= 43: wHCa 0.66  cH 0.64  
+coexist                n= 30: ka 0.68  wHS 0.33  
+death0                 n=184: kin 0.23  kout 0.70  ksb 0.68  krb 0.34  ka 0.39  wHS 0.61  
+figure lhs_E_influence: Model E: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_E_report, panel (a): classes (300 samples)
+figure lhs_E_report, panel (b): codimension-1 bifurcations found
+figure lhs_E_report, panel (c): samples by class
+figure lhs_E_report, panel (d): limit-cycle amplitude (8 branches; solid stable, dotted unstable)
+figure lhs_E_gallery, panel (a): Published-like: reversible | S-switch  (23/300) | #45  LP
+figure lhs_E_gallery, panel (b): Irreversible switch (death at | baseline coexists)  (4/300) | #19  LP
+figure lhs_E_gallery, panel (c): Graded, monostable death | threshold  (67/300) | #3  non-singular
+figure lhs_E_gallery, panel (d): Survival only: death never | reached  (4/300) | #1  non-singular
+figure lhs_E_gallery, panel (e): Detached bistable branch  (1/300) | #153  LP
+figure lhs_E_gallery, panel (f): Two survival states  (8/300) | #4  LP
+figure lhs_E_gallery, panel (g): Supercritical Hopf: stable | oscillation  (1/300) | #228  LP+HB_super+HB_sub
+figure lhs_E_gallery, panel (h): Subcritical Hopf (hard onset)  | (2/300) | #238  LP+HB_sub
+figure lhs_E_gallery, panel (i): SNIPER (infinite-period onset)  | (1/300) | #183  LP+HB_super+SNIPER
+figure lhs_E_gallery, panel (j): No stable steady state | (oscillation only)  (2/300) | #183  LP+HB_super+SNIPER
+figure lhs_E_gallery: Model E: classes of bifurcation diagram across 300 LHS samples (rate constants 0.1-10x)
+[cost] lhs_E_run_lhs_model: 362.4 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 0.8234 core-hours (serial 12.1 s + parallel tasks 2952.0 s)
+OK   examples/autophagy/run_lhs_modelE.m                           362.8 s
+Command Window output of lhs_F_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_F/lhs_F_run_lhs_model.txt
+Model F: 17 sampled rate constants, stress in [0.001, 100]
+LHS: 300 samples of 17 parameters; bifurcation parameter stress in [0.001, 100]; workers: 20
+  sample 13 of 300: non-singular                      3.1 s
+  sample 15 of 300: LP                                3.2 s
+  sample 10 of 300: non-singular                      3.2 s
+  sample 4 of 300: non-singular                      3.3 s
+  sample 9 of 300: LP                                3.3 s
+  sample 19 of 300: LP                                3.3 s
+  sample 1 of 300: non-singular                      3.4 s
+  sample 16 of 300: LP                                4.0 s
+  sample 3 of 300: non-singular                      4.2 s
+  sample 6 of 300: LP                                4.6 s
+  sample 8 of 300: LP                                4.7 s
+  sample 18 of 300: LP                                5.2 s
+  sample 111 of 300: LP                                3.0 s
+  sample 153 of 300: LP                                3.1 s
+  sample 90 of 300: LP                                3.5 s
+  sample 41 of 300: LP                                3.3 s
+  sample 62 of 300: LP                                3.2 s
+  sample 76 of 300: non-singular                      3.1 s
+  sample 27 of 300: LP                                4.5 s
+  sample 5 of 300: non-singular                      9.0 s
+  sample 11 of 300: LP+HB_super                       9.9 s
+  sample 40 of 300: LP                                3.1 s
+  sample 26 of 300: LP                                3.2 s
+  sample 61 of 300: LP                                3.5 s
+  sample 20 of 300: LP+HB_super+HB_sub+LPC           11.8 s
+  sample 97 of 300: LP                                3.1 s
+  sample 39 of 300: non-singular                      3.3 s
+  sample 60 of 300: non-singular                      3.0 s
+  sample 25 of 300: LP                                3.1 s
+  sample 146 of 300: non-singular                      9.3 s
+  sample 160 of 300: LP                                3.2 s
+  sample 59 of 300: non-singular                      3.2 s
+  sample 24 of 300: LP                                4.5 s
+  sample 58 of 300: non-singular                      3.3 s
+  sample 145 of 300: LP                                6.7 s
+  sample 14 of 300: HB_super                         21.5 s
+  sample 83 of 300: HB_sub+LPC                       19.5 s
+  sample 75 of 300: LP+HB_super+HOM                  15.5 s
+  sample 55 of 300: LP+HB_super+HOM                  14.8 s
+  sample 23 of 300: LP                                5.9 s
+  sample 110 of 300: LP+HB_super                      19.3 s
+  sample 2 of 300: HB_super+HB_sub+LPC              25.5 s
+  sample 38 of 300: LP                               11.8 s
+  sample 54 of 300: LP                                2.9 s
+  sample 132 of 300: LP+HB_super+SNIPER               23.1 s
+  sample 22 of 300: non-singular                      3.5 s
+  sample 109 of 300: LP                                2.8 s
+  sample 37 of 300: LP                                3.0 s
+  sample 74 of 300: LP                                5.7 s
+  sample 57 of 300: non-singular                      9.1 s
+  sample 89 of 300: LP+HB_super                      24.5 s
+  sample 48 of 300: LP+HB_super                      28.2 s
+  sample 96 of 300: HB_super                         19.9 s
+  sample 118 of 300: non-singular                     12.5 s
+  sample 34 of 300: LP                                8.8 s
+  sample 17 of 300: LP+HB_super                      34.7 s
+  sample 95 of 300: LP                                3.6 s
+  sample 33 of 300: non-singular                      3.2 s
+  sample 53 of 300: LP+HB_super+HB_sub+LPC           11.2 s
+  sample 56 of 300: HB_super                          9.0 s
+  sample 47 of 300: non-singular                      8.2 s
+  sample 159 of 300: LP+HB_super+HB_sub+LPC           25.7 s
+  sample 52 of 300: LP                                3.2 s
+  sample 200 of 300: LP                                3.6 s
+  sample 125 of 300: HB_sub+LPC                       39.5 s
+  sample 158 of 300: LP                                3.0 s
+  sample 51 of 300: LP                                2.9 s
+  sample 88 of 300: LP+HB_super                      13.6 s
+  sample 73 of 300: LP+HB_super                      16.7 s
+  sample 21 of 300: LP+HB_super                      18.0 s
+  sample 157 of 300: non-singular                      3.8 s
+  sample 152 of 300: LP+HB_super+HOM                  41.2 s
+  sample 124 of 300: LP                                6.5 s
+  sample 7 of 300: LP+HB_super                      50.3 s
+  sample 36 of 300: HB_super                         21.7 s
+  sample 156 of 300: non-singular                      3.3 s
+  sample 82 of 300: LP+HB_super                      29.2 s
+  sample 12 of 300: LP+HB_super                      54.0 s
+  sample 81 of 300: LP                                3.0 s
+  sample 104 of 300: non-singular                      4.1 s
+  sample 32 of 300: LP+HB_super                      22.7 s
+  sample 199 of 300: LP+HB_super                      18.6 s
+  sample 103 of 300: LP                                3.1 s
+  sample 117 of 300: LP+HB_super+HB_sub+LPC           27.7 s
+  sample 144 of 300: LP+HB_super+HB_sub+LPC           42.0 s
+  sample 155 of 300: LP+HB_super+SNIPER               12.9 s
+  sample 102 of 300: LP                                3.6 s
+  sample 143 of 300: LP                                3.7 s
+  sample 151 of 300: LP+HB_super                      19.2 s
+  sample 154 of 300: LP                                4.6 s
+  sample 101 of 300: non-singular                      3.7 s
+  sample 31 of 300: LP+HB_super                       9.2 s
+  sample 142 of 300: non-singular                      2.8 s
+  sample 100 of 300: non-singular                      3.2 s
+  sample 108 of 300: LP+HB_super+HB_sub+LPC           43.7 s
+  sample 30 of 300: LP                                3.1 s
+  sample 141 of 300: non-singular                      3.0 s
+  sample 188 of 300: LP+HB_super+HB_sub+LPC+HOM       29.0 s
+  sample 107 of 300: non-singular                      6.1 s
+  sample 187 of 300: non-singular                      4.1 s
+  sample 35 of 300: LP+HB_super                      29.7 s
+  sample 106 of 300: LP                                3.4 s
+  sample 196 of 300: LP                                3.1 s
+  sample 94 of 300: LP+HB_super+HOM                  47.5 s
+  sample 69 of 300: LP+HB_super                      33.9 s
+  sample 29 of 300: HB_super+HB_sub+LPC              13.9 s
+  sample 105 of 300: non-singular                      5.2 s
+  sample 50 of 300: LP+HB_super+HOM                  42.7 s
+  sample 93 of 300: LP                                3.5 s
+  sample 68 of 300: non-singular                      3.6 s
+  sample 80 of 300: HB_super                         33.4 s
+  sample 140 of 300: non-singular                     17.2 s
+  sample 67 of 300: non-singular                      3.1 s
+  sample 116 of 300: LP+HB_super                      32.3 s
+  sample 131 of 300: LP+HB_super                      67.3 s
+  sample 123 of 300: LP+HB_super                      46.1 s
+  sample 208 of 300: non-singular                      6.6 s
+  sample 139 of 300: LP+HB_super+HOM                  61.9 s
+  sample 66 of 300: non-singular                      6.4 s
+  sample 28 of 300: HB_super                         11.1 s
+  sample 130 of 300: non-singular                      3.3 s
+  sample 122 of 300: non-singular                      3.1 s
+  sample 99 of 300: LP+HB_super+HOM                  27.4 s
+  sample 195 of 300: LP+HB_super+LPC+PD+HOM           16.9 s
+  sample 65 of 300: LP                                3.3 s
+  sample 129 of 300: LP                                3.4 s
+  sample 121 of 300: LP                                3.1 s
+  sample 194 of 300: LP                                3.2 s
+  sample 64 of 300: LP                                3.3 s
+  sample 72 of 300: LP+HB_super                      59.8 s
+  sample 71 of 300: non-singular                      3.0 s
+  sample 115 of 300: LP+HB_super                      15.2 s
+  sample 207 of 300: LP+HB_super                      13.0 s
+  sample 220 of 300: LP+HB_super+HB_sub+LPC           41.9 s
+  sample 49 of 300: LP+HB_super+HOM                  24.6 s
+  sample 63 of 300: LP                                8.0 s
+  sample 193 of 300: LP+HB_super                       8.8 s
+  sample 198 of 300: LP+HB_super                      51.5 s
+  sample 206 of 300: LP                                3.1 s
+  sample 70 of 300: LP                                4.5 s
+  sample 219 of 300: non-singular                      2.9 s
+  sample 164 of 300: LP+HB_super                      27.2 s
+  sample 212 of 300: non-singular                      3.0 s
+  sample 248 of 300: non-singular                      3.1 s
+  sample 87 of 300: LP+HB_super+HOM                  70.4 s
+  sample 218 of 300: LP                                3.1 s
+  sample 163 of 300: LP                                4.0 s
+  sample 150 of 300: LP+HB_super+HOM                  51.4 s
+  sample 98 of 300: LP+HB_sub+LPC                    19.4 s
+  sample 217 of 300: non-singular                      3.5 s
+  sample 46 of 300: LP+HB_super+HOM                  79.9 s
+  sample 86 of 300: LP                                5.0 s
+  sample 114 of 300: LP+HB_super                      12.2 s
+  sample 204 of 300: HB_super                          9.2 s
+  sample 246 of 300: non-singular                      3.4 s
+  sample 205 of 300: non-singular                     11.2 s
+  sample 85 of 300: LP                                4.1 s
+  sample 120 of 300: LP+HB_super+HOM                  22.9 s
+  sample 113 of 300: non-singular                      3.8 s
+  sample 203 of 300: non-singular                      3.5 s
+  sample 92 of 300: LP+HB_super+HOM                  38.5 s
+  sample 186 of 300: LP+HB_super                      48.6 s
+  sample 112 of 300: LP                                4.1 s
+  sample 119 of 300: LP                                4.8 s
+  sample 197 of 300: LP+HB_super                      17.7 s
+  sample 247 of 300: non-singular                     15.2 s
+  sample 211 of 300: HB_super                         17.5 s
+  sample 168 of 300: non-singular                      3.0 s
+  sample 224 of 300: LP                                4.0 s
+  sample 260 of 300: non-singular                      3.1 s
+  sample 202 of 300: LP+HB_super                       8.5 s
+  sample 210 of 300: LP                                3.0 s
+  sample 223 of 300: non-singular                      3.6 s
+  sample 228 of 300: LP+HB_super+HOM                  39.7 s
+  sample 242 of 300: HB_super                         25.8 s
+  sample 45 of 300: LP+HB_super                      19.0 s
+  sample 259 of 300: LP                                5.3 s
+  sample 245 of 300: HB_super                         16.1 s
+  sample 209 of 300: LP                                4.8 s
+  sample 201 of 300: non-singular                      7.1 s
+  sample 266 of 300: LP                                3.0 s
+  sample 276 of 300: non-singular                      3.4 s
+  sample 256 of 300: non-singular                      5.1 s
+  sample 265 of 300: LP                                3.4 s
+  sample 128 of 300: LP+HB_super+PD+HOM               44.7 s
+  sample 79 of 300: LP+HB_super                      57.6 s
+  sample 91 of 300: LP+HB_super                      21.9 s
+  sample 241 of 300: LP+HB_super                      10.6 s
+  sample 280 of 300: LP                                3.0 s
+  sample 84 of 300: LP+HB_super                      24.1 s
+  sample 78 of 300: non-singular                      3.1 s
+  sample 162 of 300: LP+HB_super+HOM                  31.9 s
+  sample 138 of 300: LP+HB_super                      55.9 s
+  sample 127 of 300: LP                                7.2 s
+  sample 172 of 300: LP                                5.0 s
+  sample 255 of 300: LP                                9.4 s
+  sample 252 of 300: HB_super                         30.5 s
+  sample 227 of 300: non-singular                     18.4 s
+  sample 77 of 300: LP                                6.9 s
+  sample 126 of 300: LP                                3.1 s
+  sample 275 of 300: non-singular                     14.2 s
+  sample 281 of 300: non-singular                      3.1 s
+  sample 226 of 300: non-singular                      3.1 s
+  sample 180 of 300: non-singular                      3.3 s
+  sample 185 of 300: LP+HB_super                      31.5 s
+  sample 222 of 300: LP+HB_super                      23.8 s
+  sample 287 of 300: non-singular                      3.7 s
+  sample 278 of 300: LP                                5.1 s
+  sample 225 of 300: LP                                3.3 s
+  sample 262 of 300: LP+HB_super                      21.4 s
+  sample 236 of 300: LP+HB_super                      32.6 s
+  sample 240 of 300: LP                                3.7 s
+  sample 291 of 300: LP                                3.0 s
+  sample 149 of 300: LP+HB_super                      46.6 s
+  sample 277 of 300: LP                                3.7 s
+  sample 235 of 300: LP                                3.7 s
+  sample 239 of 300: LP                                4.1 s
+  sample 293 of 300: LP                                4.1 s
+  sample 148 of 300: non-singular                      3.4 s
+  sample 234 of 300: non-singular                      3.1 s
+  sample 251 of 300: HB_super                         16.5 s
+  sample 179 of 300: LP+HB_super                      11.9 s
+  sample 295 of 300: non-singular                      3.4 s
+  sample 192 of 300: LP+HB_super+HOM                  15.4 s
+  sample 233 of 300: non-singular                      4.1 s
+  sample 161 of 300: LP+HB_sub+LPC+PD+NS+HOM          24.5 s
+  sample 178 of 300: LP                                3.6 s
+  sample 167 of 300: LP+HB_super                      44.4 s
+  sample 290 of 300: LP+HB_super                      12.5 s
+  sample 177 of 300: non-singular                      3.3 s
+  sample 250 of 300: LP                                4.6 s
+  sample 166 of 300: non-singular                      3.9 s
+  sample 288 of 300: LP                                3.1 s
+  sample 171 of 300: LP+HB_super+HOM                  28.4 s
+  sample 44 of 300: LP+HB_sub+LPC+HOM                44.3 s
+  sample 165 of 300: LP                                4.8 s
+  sample 43 of 300: LP                                3.1 s
+  sample 279 of 300: LP+HB_super                      38.2 s
+  sample 216 of 300: LP+HB_super                      38.8 s
+  sample 137 of 300: LP+HB_super                      34.2 s
+  sample 147 of 300: LP                               20.1 s
+  sample 258 of 300: LP+HB_super                      40.3 s
+  sample 283 of 300: non-singular                      3.1 s
+  sample 215 of 300: LP                                3.0 s
+  sample 136 of 300: LP                                3.0 s
+  sample 254 of 300: LP+HB_super+HOM                  28.6 s
+  sample 221 of 300: non-singular                     30.1 s
+  sample 184 of 300: LP                                3.0 s
+  sample 135 of 300: LP                                3.0 s
+  sample 268 of 300: HB_super+HB_sub+LPC              22.7 s
+  sample 270 of 300: non-singular                      3.0 s
+  sample 191 of 300: LP+HB_super                      22.5 s
+  sample 183 of 300: LP                                3.2 s
+  sample 244 of 300: LP+HB_super                      76.3 s
+  sample 257 of 300: LP+HB_super                       6.3 s
+  sample 274 of 300: LP+HB_super+HOM                  21.7 s
+  sample 134 of 300: non-singular                      3.3 s
+  sample 267 of 300: non-singular                      3.0 s
+  sample 214 of 300: non-singular                      7.2 s
+  sample 190 of 300: LP                                3.0 s
+  sample 182 of 300: LP                                3.4 s
+  sample 243 of 300: non-singular                      3.2 s
+  sample 170 of 300: non-singular                     16.8 s
+  sample 213 of 300: LP                                2.9 s
+  sample 297 of 300: LP+HB_super                      28.7 s
+  sample 298 of 300: LP                                6.6 s
+  sample 284 of 300: LP                                3.6 s
+  sample 238 of 300: LP+HB_super                      36.2 s
+  sample 269 of 300: LP+HB_super                      10.8 s
+  sample 249 of 300: HB_sub+LPC                       25.9 s
+  sample 237 of 300: non-singular                      3.0 s
+  sample 285 of 300: HB_super                         12.6 s
+  sample 189 of 300: LP+HB_super+PD+HOM               13.6 s
+  sample 253 of 300: LP                               20.2 s
+  sample 296 of 300: LP+HB_super                      35.8 s
+  sample 264 of 300: LP+HB_super+HOM                  16.6 s
+  sample 294 of 300: non-singular                      3.9 s
+  sample 272 of 300: LP+HB_super+HOM                  30.0 s
+  sample 169 of 300: non-singular                     16.9 s
+  sample 273 of 300: LP+HB_super                      20.4 s
+  sample 300 of 300: LP                                3.1 s
+  sample 42 of 300: LP+HB_super                      37.5 s
+  sample 263 of 300: non-singular                      9.3 s
+  sample 176 of 300: LP                                3.6 s
+  sample 292 of 300: LP+HB_super+LPC+PD+HOM           25.0 s
+  sample 286 of 300: LP+HB_super                      16.6 s
+  sample 299 of 300: non-singular                     33.8 s
+  sample 261 of 300: LP+HB_super+PD+HOM               71.7 s
+  sample 181 of 300: HB_sub+LPC                       37.1 s
+  sample 175 of 300: LP                               16.9 s
+  sample 289 of 300: LP+LPC                           35.2 s
+  sample 174 of 300: LP                                3.0 s
+  sample 173 of 300: LP                                3.1 s
+  sample 133 of 300: LP+HB_super+HOM                  61.8 s
+  sample 282 of 300: LP+HB_super                      27.3 s
+  sample 271 of 300: LP+HB_super+SNIPER+HOM           54.8 s
+  sample 232 of 300: LP+HB_super+HB_sub+LPC           31.9 s
+  sample 231 of 300: HB_super                         14.1 s
+  sample 230 of 300: non-singular                      2.9 s
+  sample 229 of 300: LP                                3.5 s
+done in 310.3 s (1.03 s per sample, wall clock; summed sample time 4535.1 s, speed-up 14.61)
+class                                            count  percent
+LP                                                 100    33.3%
+non-singular                                        77    25.7%
+LP+HB_super                                         59    19.7%
+LP+HB_super+HOM                                     22     7.3%
+HB_super                                            14     4.7%
+LP+HB_super+HB_sub+LPC                               8     2.7%
+HB_sub+LPC                                           4     1.3%
+HB_super+HB_sub+LPC                                  3     1.0%
+LP+HB_super+PD+HOM                                   3     1.0%
+LP+HB_super+LPC+PD+HOM                               2     0.7%
+LP+HB_super+SNIPER                                   2     0.7%
+LP+HB_sub+LPC                                        1     0.3%
+LP+HB_sub+LPC+HOM                                    1     0.3%
+LP+HB_sub+LPC+PD+NS+HOM                              1     0.3%
+LP+HB_super+HB_sub+LPC+HOM                           1     0.3%
+LP+HB_super+SNIPER+HOM                               1     0.3%
+LP+LPC                                               1     0.3%
+
+samples showing each codimension-1 bifurcation:
+  LP                    202
+  HB_super              115
+  HB_sub                 19
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                    22
+  PD                      6
+  NS                      1
+  SNIPER                  3
+  HOM                    31
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_F/lhs_F_features.csv
+
+Model F: 300 samples (0 failed)
+Cleaned classes:
+   100  LP
+    77  non-singular
+    59  LP+HB_super
+    22  LP+HB_super+HOM
+    14  HB_super
+     8  LP+HB_super+HB_sub+LPC
+     4  HB_sub+LPC
+     3  HB_super+HB_sub+LPC
+     3  LP+HB_super+PD+HOM
+     2  LP+HB_sub+LPC+HOM
+     2  LP+HB_super+LPC+PD+HOM
+     2  LP+HB_super+SNIPER
+     1  LP+HB_sub+LPC
+     1  LP+HB_super+HB_sub+LPC+HOM
+     1  LP+HB_super+SNIPER+HOM
+     1  LP+LPC
+Biological regimes:
+   127  graded / monostable death threshold
+    64  survival only (no death state)
+    45  reversible switch (hysteresis)
+    44  dead or oscillating at baseline
+    20  irreversible switch
+multistable            n=184: kiak2 0.74  kimtor1 0.29  kaak 0.30  kamtor 0.67  
+tristable              n= 15: kiak2 0.77  kaulk1 0.73  kiak1 0.28  
+two_survival_states    n=133: kaak 0.31  kimtor1 0.33  kamtor 0.63  kiak2 0.61  kaulk 0.41  kiulk1 0.59  
+two_death_states       n= 23: kiak2 0.73  kiak1 0.31  
+coexist                n= 65: kiak2 0.71  kiak1 0.33  kireg 0.35  kimtor2 0.60  
+death0                 n= 50: kiulk1 0.30  kaulk 0.69  kamtor 0.31  kaak 0.69  kiak1 0.33  kiulk 0.36  
+stable_cycles          n=121: kiak 0.40  
+death_swing            n= 79: kiulk1 0.63  
+osc_with_death         n= 49: kiak2 0.66  
+no_state               n= 84: kiak1 0.67  kareg1 0.63  kiak 0.40  
+HOM                    n= 31: kiak2 0.71  kamtor 0.70  
+figure lhs_F_influence: Model F: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_F_report, panel (a): classes (300 samples)
+figure lhs_F_report, panel (b): codimension-1 bifurcations found
+figure lhs_F_report, panel (c): samples by class
+figure lhs_F_report, panel (d): limit-cycle amplitude (50 branches; solid stable, dotted unstable)
+figure lhs_F_gallery, panel (a): Published-like: reversible | S-switch  (4/300) | #202  LP+HB_super
+figure lhs_F_gallery, panel (b): Irreversible switch (ULK1 on at | baseline coexists)  (18/300) | #6  LP
+figure lhs_F_gallery, panel (c): Graded, monostable ULK1 induction |  (42/300) | #2  HB_super+HB_sub+LPC
+figure lhs_F_gallery, panel (d): Survival only: ULK1 never induced |  (64/300) | #5  non-singular
+figure lhs_F_gallery, panel (e): Detached bistable branch  (2/300) | #136  LP
+figure lhs_F_gallery, panel (f): Tristability  (15/300) | #21  LP+HB_super
+figure lhs_F_gallery, panel (g): Two ULK1-low states (rest / | primed)  (124/300) | #7  LP+HB_super
+figure lhs_F_gallery, panel (h): Supercritical Hopf: stable | oscillation  (83/300) | #11  LP+HB_super
+figure lhs_F_gallery, panel (i): Subcritical Hopf with fold of | cycles  (19/300) | #20  LP+HB_super+HB_sub+LPC
+figure lhs_F_gallery, panel (j): Homoclinic end of cycles  (31/300) | #44  LP+HB_sub+LPC+HOM
+figure lhs_F_gallery, panel (k): SNIPER (infinite-period onset)  | (3/300) | #132  LP+HB_super+SNIPER
+figure lhs_F_gallery, panel (l): Period doubling  (5/300) | #128  LP+HB_super+PD+HOM
+figure lhs_F_gallery, panel (m): No stable steady state | (oscillation only)  (84/300) | #12  LP+HB_super
+figure lhs_F_gallery: Model F: classes of bifurcation diagram across 300 LHS samples (rate constants 0.1-10x)
+[cost] lhs_F_run_lhs_model: 325.9 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 1.264 core-hours (serial 15.5 s + parallel tasks 4535.1 s)
+OK   examples/autophagy/run_lhs_modelF.m                           326.3 s
+Command Window output of lhs_H1_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_H1/lhs_H1_run_lhs_model.txt
+Model H1: 16 sampled rate constants, stress in [0.001, 100]
+LHS: 100 samples of 16 parameters; bifurcation parameter stress in [0.001, 100]; workers: 20
+  sample 6 of 100: LP                                3.0 s
+  sample 7 of 100: non-singular                      3.9 s
+  sample 17 of 100: non-singular                      4.9 s
+  sample 11 of 100: LP+HB_super                       4.9 s
+  sample 8 of 100: non-singular                      5.0 s
+  sample 9 of 100: LP+HB_super                       5.8 s
+  sample 12 of 100: HB_super                          5.8 s
+  sample 18 of 100: LP+HB_super                       6.9 s
+  sample 42 of 100: LP                                2.9 s
+  sample 54 of 100: LP                                3.0 s
+  sample 1 of 100: LP                                8.2 s
+  sample 38 of 100: non-singular                      3.4 s
+  sample 16 of 100: non-singular                      9.3 s
+  sample 56 of 100: LP                                2.9 s
+  sample 15 of 100: LP+HB_super+HOM                   9.9 s
+  sample 20 of 100: LP                               10.1 s
+  sample 41 of 100: LP                                3.1 s
+  sample 36 of 100: LP+HB_super                       6.2 s
+  sample 52 of 100: LP                                2.9 s
+  sample 19 of 100: HB_super                         12.4 s
+  sample 3 of 100: LP+HB_super+LPC                  12.3 s
+  sample 37 of 100: non-singular                      3.8 s
+  sample 60 of 100: LP                                3.3 s
+  sample 64 of 100: non-singular                      3.2 s
+  sample 35 of 100: non-singular                      3.7 s
+  sample 51 of 100: LP                                3.3 s
+  sample 10 of 100: LP+HB_super                      15.8 s
+  sample 58 of 100: non-singular                      3.5 s
+  sample 4 of 100: LP+HB_super                      16.2 s
+  sample 59 of 100: non-singular                      3.2 s
+  sample 5 of 100: HB_super                         16.6 s
+  sample 32 of 100: LP+HB_super                      13.8 s
+  sample 13 of 100: LP+HB_super+SNIPER               16.9 s
+  sample 57 of 100: LP                                3.0 s
+  sample 70 of 100: LP                                3.3 s
+  sample 72 of 100: LP                                3.0 s
+  sample 34 of 100: non-singular                     15.8 s
+  sample 46 of 100: LP                                3.1 s
+  sample 73 of 100: LP+HB_super                       6.0 s
+  sample 31 of 100: non-singular                      3.6 s
+  sample 40 of 100: LP+HB_super                       4.5 s
+  sample 74 of 100: non-singular                      3.5 s
+  sample 55 of 100: non-singular                     12.6 s
+  sample 79 of 100: LP                                3.5 s
+  sample 33 of 100: LP                                3.6 s
+  sample 77 of 100: non-singular                      3.6 s
+  sample 39 of 100: LP                                3.8 s
+  sample 68 of 100: LP                                2.9 s
+  sample 45 of 100: LP+HB_super                       6.1 s
+  sample 53 of 100: non-singular                     19.0 s
+  sample 82 of 100: LP+HB_super                       7.4 s
+  sample 88 of 100: non-singular                      3.4 s
+  sample 62 of 100: non-singular                      3.9 s
+  sample 14 of 100: LP+HB_super                      27.5 s
+  sample 80 of 100: non-singular                      4.0 s
+  sample 91 of 100: LP                                2.9 s
+  sample 66 of 100: LP                               15.3 s
+  sample 84 of 100: non-singular                      3.4 s
+  sample 94 of 100: LP                                2.8 s
+  sample 61 of 100: non-singular                      9.7 s
+  sample 63 of 100: non-singular                      3.4 s
+  sample 95 of 100: LP                                2.8 s
+  sample 93 of 100: non-singular                      4.2 s
+  sample 30 of 100: LP+HB_super                      15.2 s
+  sample 76 of 100: LP                                4.2 s
+  sample 89 of 100: non-singular                      3.5 s
+  sample 50 of 100: LP+HB_super+HOM                  24.6 s
+  sample 29 of 100: LP+HB_super                       4.6 s
+  sample 65 of 100: LP+HB_super                      22.0 s
+  sample 49 of 100: LP                                2.7 s
+  sample 2 of 100: LP+HB_super                      38.4 s
+  sample 85 of 100: LP+HB_super                      16.2 s
+  sample 98 of 100: LP+HB_super                       8.9 s
+  sample 83 of 100: LP                                3.2 s
+  sample 26 of 100: LP+HB_super                      28.8 s
+  sample 24 of 100: non-singular                      3.6 s
+  sample 96 of 100: LP+HB_super                      14.7 s
+  sample 22 of 100: LP+HB_super+SNIPER               36.1 s
+  sample 25 of 100: non-singular                      3.4 s
+  sample 86 of 100: HB_super+HB_sub+LPC              22.8 s
+  sample 23 of 100: LP                                3.3 s
+  sample 90 of 100: HB_super                          7.3 s
+  sample 78 of 100: LP                                9.0 s
+  sample 92 of 100: LP                                2.7 s
+  sample 44 of 100: LP+HB_super                      42.4 s
+  sample 48 of 100: LP+HB_super+SNIPER               23.5 s
+  sample 43 of 100: LP                                3.1 s
+  sample 28 of 100: LP+HB_super+SNIPER               38.2 s
+  sample 27 of 100: LP                                2.8 s
+  sample 71 of 100: LP+HB_super                      20.2 s
+  sample 67 of 100: LP                                6.9 s
+  sample 81 of 100: LP                                2.8 s
+  sample 100 of 100: LP+HB_super+SNIPER               31.9 s
+  sample 47 of 100: LP+HB_super                      11.7 s
+  sample 97 of 100: LP+HB_super                      36.3 s
+  sample 87 of 100: non-singular                     40.9 s
+  sample 21 of 100: LP+HB_super                      24.3 s
+  sample 99 of 100: LP                                3.2 s
+  sample 75 of 100: LP+HB_super                      28.8 s
+  sample 69 of 100: LP+HB_super                      19.2 s
+done in 88.0 s (0.88 s per sample, wall clock; summed sample time 1032.9 s, speed-up 11.74)
+class                                            count  percent
+LP                                                  33    33.0%
+LP+HB_super                                         27    27.0%
+non-singular                                        27    27.0%
+LP+HB_super+SNIPER                                   5     5.0%
+HB_super                                             4     4.0%
+LP+HB_super+HOM                                      2     2.0%
+HB_super+HB_sub+LPC                                  1     1.0%
+LP+HB_super+LPC                                      1     1.0%
+
+samples showing each codimension-1 bifurcation:
+  LP                     68
+  HB_super               40
+  HB_sub                  1
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                     2
+  PD                      0
+  NS                      0
+  SNIPER                  5
+  HOM                     2
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_H1/lhs_H1_features.csv
+
+Model H1: 100 samples (0 failed)
+Cleaned classes:
+    33  LP
+    27  LP+HB_super
+    27  non-singular
+     5  LP+HB_super+SNIPER
+     4  HB_super
+     2  LP+HB_super+HOM
+     1  HB_super+HB_sub+LPC
+     1  LP+HB_super+LPC
+Biological regimes:
+    28  dead or oscillating at baseline
+    26  graded / monostable death threshold
+    23  survival only (no death state)
+    20  reversible switch (hysteresis)
+     3  irreversible switch
+multistable            n= 54: kaak 0.26  kimtor 0.28  kiak2 0.68  
+two_survival_states    n= 30: kiau 0.71  kaulk1 0.30  kaak 0.30  
+coexist                n= 23: kimtor 0.26  
+death0                 n= 27: kaau 0.72  
+stable_cycles          n= 40: kiulk 0.31  
+HB_super               n= 40: kiulk 0.31  
+figure lhs_H1_influence: Model H1: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_H1_gallery, panel (a): Published-like: reversible | S-switch  (10/100) | #20  LP
+figure lhs_H1_gallery, panel (b): Graded, monostable ATG induction  | (7/100) | #16  non-singular
+figure lhs_H1_gallery, panel (c): Survival only: autophagy never | induced  (23/100) | #1  LP
+figure lhs_H1_gallery, panel (d): Detached bistable branch  (2/100) | #67  LP
+figure lhs_H1_gallery, panel (e): Tristability  (5/100) | #3  LP+HB_super+LPC
+figure lhs_H1_gallery, panel (f): Two ATG-low states  (29/100) | #2  LP+HB_super
+figure lhs_H1_gallery, panel (g): Supercritical Hopf: stable | oscillation  (33/100) | #4  LP+HB_super
+figure lhs_H1_gallery, panel (h): Subcritical Hopf with fold of | cycles  (1/100) | #86  HB_super+HB_sub+LPC
+figure lhs_H1_gallery, panel (i): Homoclinic end of cycles  (2/100) | #15  LP+HB_super+HOM
+figure lhs_H1_gallery, panel (j): SNIPER (infinite-period onset)  | (5/100) | #13  LP+HB_super+SNIPER
+figure lhs_H1_gallery, panel (k): No stable steady state | (oscillation only)  (27/100) | #5  HB_super
+figure lhs_H1_gallery: Model H1: classes of bifurcation diagram across 100 LHS samples (rate constants 0.1-10x)
+[cost] lhs_H1_run_lhs_model: 96.6 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 0.2893 core-hours (serial 8.6 s + parallel tasks 1032.9 s)
+Command Window output of lhs_H2_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_H2/lhs_H2_run_lhs_model.txt
+Model H2: 19 sampled rate constants, stress in [0.001, 100]
+LHS: 100 samples of 19 parameters; bifurcation parameter stress in [0.001, 100]; workers: 20
+  sample 2 of 100: LP                                1.5 s
+  sample 11 of 100: non-singular                      1.6 s
+  sample 9 of 100: LP                                1.7 s
+  sample 14 of 100: LP                                1.7 s
+  sample 13 of 100: non-singular                      1.9 s
+  sample 16 of 100: non-singular                      1.9 s
+  sample 19 of 100: non-singular                      1.9 s
+  sample 20 of 100: non-singular                      2.1 s
+  sample 10 of 100: non-singular                      2.1 s
+  sample 5 of 100: non-singular                      2.1 s
+  sample 3 of 100: non-singular                      2.1 s
+  sample 15 of 100: non-singular                      2.1 s
+  sample 1 of 100: non-singular                      2.2 s
+  sample 6 of 100: LP                                2.2 s
+  sample 4 of 100: non-singular                      3.0 s
+  sample 48 of 100: LP                                1.4 s
+  sample 52 of 100: LP                                1.6 s
+  sample 24 of 100: non-singular                      2.0 s
+  sample 38 of 100: non-singular                      1.9 s
+  sample 30 of 100: LP                                1.4 s
+  sample 50 of 100: non-singular                      1.8 s
+  sample 60 of 100: non-singular                      1.9 s
+  sample 47 of 100: LP                                1.3 s
+  sample 28 of 100: non-singular                      1.5 s
+  sample 22 of 100: LP                                3.1 s
+  sample 59 of 100: LP                                1.4 s
+  sample 27 of 100: non-singular                      1.9 s
+  sample 40 of 100: LP+HB_super                       4.7 s
+  sample 68 of 100: non-singular                      1.8 s
+  sample 75 of 100: LP                                1.5 s
+  sample 77 of 100: LP                                1.3 s
+  sample 12 of 100: LP+HB_super                       9.1 s
+  sample 21 of 100: non-singular                      4.0 s
+  sample 78 of 100: non-singular                      1.9 s
+  sample 17 of 100: LP+HB_super                      10.0 s
+  sample 79 of 100: LP                                1.5 s
+  sample 44 of 100: non-singular                      1.8 s
+  sample 39 of 100: non-singular                      4.3 s
+  sample 26 of 100: LP+HB_super                       9.1 s
+  sample 81 of 100: LP                                1.3 s
+  sample 73 of 100: non-singular                      2.1 s
+  sample 64 of 100: non-singular                      7.0 s
+  sample 80 of 100: non-singular                      1.9 s
+  sample 43 of 100: LP                                1.4 s
+  sample 69 of 100: LP                                1.5 s
+  sample 83 of 100: LP                                1.3 s
+  sample 86 of 100: LP                                1.4 s
+  sample 76 of 100: non-singular                      1.9 s
+  sample 82 of 100: LP                                1.5 s
+  sample 23 of 100: LP+HB_super                      10.5 s
+  sample 88 of 100: LP                                1.4 s
+  sample 25 of 100: non-singular                      3.8 s
+  sample 61 of 100: LP                                1.5 s
+  sample 95 of 100: non-singular                      1.9 s
+  sample 42 of 100: HB_super                         14.7 s
+  sample 98 of 100: non-singular                      1.4 s
+  sample 8 of 100: LP+HB_super                      17.1 s
+  sample 41 of 100: LP                                1.4 s
+  sample 99 of 100: non-singular                      2.0 s
+  sample 89 of 100: LP+HB_super                       6.5 s
+  sample 36 of 100: non-singular                      2.2 s
+  sample 94 of 100: LP                                1.4 s
+  sample 29 of 100: LP+HB_super                      18.8 s
+  sample 62 of 100: non-singular                      5.4 s
+  sample 84 of 100: non-singular                     11.9 s
+  sample 32 of 100: LP+HB_super                      21.6 s
+  sample 70 of 100: non-singular                      1.9 s
+  sample 51 of 100: HB_super                         21.1 s
+  sample 54 of 100: LP+HB_super                      14.7 s
+  sample 31 of 100: LP                                1.5 s
+  sample 91 of 100: non-singular                      1.8 s
+  sample 53 of 100: LP                                1.5 s
+  sample 71 of 100: LP+HB_super                      11.9 s
+  sample 74 of 100: non-singular                      2.0 s
+  sample 85 of 100: non-singular                      1.8 s
+  sample 35 of 100: non-singular                      8.7 s
+  sample 100 of 100: non-singular                      3.0 s
+  sample 58 of 100: LP+HB_super                      29.3 s
+  sample 49 of 100: LP+HB_super                      32.0 s
+  sample 57 of 100: LP                                4.7 s
+  sample 72 of 100: LP                                1.2 s
+  sample 67 of 100: LP                                2.3 s
+  sample 90 of 100: LP+HB_super+SNIPER               25.6 s
+  sample 87 of 100: non-singular                     27.9 s
+  sample 96 of 100: LP                                1.4 s
+  sample 93 of 100: non-singular                      1.5 s
+  sample 92 of 100: LP+HB_super                      29.5 s
+  sample 97 of 100: LP                                1.5 s
+  sample 7 of 100: LP+HB_super                      47.3 s
+  sample 18 of 100: LP+HB_super                      49.0 s
+  sample 66 of 100: LP+HB_super                      25.3 s
+  sample 34 of 100: LP+HB_super                       4.6 s
+  sample 33 of 100: LP                                1.4 s
+  sample 56 of 100: HB_super                         10.1 s
+  sample 37 of 100: HB_sub+LPC                       56.7 s
+  sample 55 of 100: LP                                1.4 s
+  sample 63 of 100: non-singular                      8.0 s
+  sample 46 of 100: LP+HB_super+HB_sub+LPC           78.2 s
+  sample 45 of 100: non-singular                      1.7 s
+  sample 65 of 100: LP                                1.3 s
+done in 83.2 s (0.83 s per sample, wall clock; summed sample time 759.2 s, speed-up 9.13)
+class                                            count  percent
+non-singular                                        43    43.0%
+LP                                                  33    33.0%
+LP+HB_super                                         18    18.0%
+HB_super                                             3     3.0%
+HB_sub+LPC                                           1     1.0%
+LP+HB_super+HB_sub+LPC                               1     1.0%
+LP+HB_super+SNIPER                                   1     1.0%
+
+samples showing each codimension-1 bifurcation:
+  LP                     53
+  HB_super               23
+  HB_sub                  2
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                     2
+  PD                      0
+  NS                      0
+  SNIPER                  1
+  HOM                     0
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_H2/lhs_H2_features.csv
+
+Model H2: 100 samples (0 failed)
+Cleaned classes:
+    43  non-singular
+    33  LP
+    18  LP+HB_super
+     3  HB_super
+     1  HB_sub+LPC
+     1  LP+HB_super+HB_sub+LPC
+     1  LP+HB_super+SNIPER
+Biological regimes:
+    41  dead or oscillating at baseline
+    19  survival only (no death state)
+    18  irreversible switch
+    15  reversible switch (hysteresis)
+     7  graded / monostable death threshold
+multistable            n= 50: kiak2 0.83  kaak 0.24  kamtor 0.71  
+two_survival_states    n= 17: kaak 0.26  
+coexist                n= 34: kiak2 0.77  
+death0                 n= 52: kaak 0.72  
+stable_cycles          n= 24: kaak 0.24  
+no_state               n= 16: kaak 0.25  kiak1 0.73  
+HB_super               n= 23: kaak 0.24  
+figure lhs_H2_influence: Model H2: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_H2_gallery, panel (a): Published-like: reversible | S-switch  (1/100) | #57  LP
+figure lhs_H2_gallery, panel (b): Irreversible switch (autophagy on | at baseline coexists)  (17/100) | #2  LP
+figure lhs_H2_gallery, panel (c): Graded, monostable ATG induction  | (2/100) | #21  non-singular
+figure lhs_H2_gallery, panel (d): Survival only: autophagy never | induced  (19/100) | #5  non-singular
+figure lhs_H2_gallery, panel (e): Detached bistable branch  (1/100) | #34  LP+HB_super
+figure lhs_H2_gallery, panel (f): Tristability  (3/100) | #58  LP+HB_super
+figure lhs_H2_gallery, panel (g): Two ATG-low states  (16/100) | #9  LP
+figure lhs_H2_gallery, panel (h): Supercritical Hopf: stable | oscillation  (22/100) | #7  LP+HB_super
+figure lhs_H2_gallery, panel (i): Subcritical Hopf with fold of | cycles  (2/100) | #37  HB_sub+LPC
+figure lhs_H2_gallery, panel (j): SNIPER (infinite-period onset)  | (1/100) | #90  LP+HB_super+SNIPER
+figure lhs_H2_gallery, panel (k): No stable steady state | (oscillation only)  (16/100) | #8  LP+HB_super
+figure lhs_H2_gallery: Model H2: classes of bifurcation diagram across 100 LHS samples (rate constants 0.1-10x)
+[cost] lhs_H2_run_lhs_model: 91.9 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 0.2133 core-hours (serial 8.7 s + parallel tasks 759.2 s)
+Command Window output of lhs_H3_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_H3/lhs_H3_run_lhs_model.txt
+Model H3: 14 sampled rate constants, stress in [0.001, 100]
+LHS: 100 samples of 14 parameters; bifurcation parameter stress in [0.001, 100]; workers: 20
+  sample 16 of 100: non-singular                     16.7 s
+  sample 15 of 100: LP                               16.8 s
+  sample 19 of 100: LP                               17.0 s
+  sample 10 of 100: non-singular                     17.1 s
+  sample 7 of 100: non-singular                     17.4 s
+  sample 1 of 100: non-singular                     17.5 s
+  sample 3 of 100: LP                               17.6 s
+  sample 9 of 100: non-singular                     17.6 s
+  sample 14 of 100: non-singular                     17.7 s
+  sample 2 of 100: non-singular                     17.7 s
+  sample 12 of 100: non-singular                     18.0 s
+  sample 13 of 100: non-singular                     18.3 s
+  sample 5 of 100: LP                               18.4 s
+  sample 17 of 100: LP                               18.6 s
+  sample 20 of 100: non-singular                     18.7 s
+  sample 8 of 100: LP                               19.1 s
+  sample 18 of 100: non-singular                     30.3 s
+  sample 58 of 100: non-singular                     16.1 s
+  sample 50 of 100: non-singular                     16.5 s
+  sample 34 of 100: LP                               16.7 s
+  sample 46 of 100: non-singular                     15.9 s
+  sample 26 of 100: LP                               17.0 s
+  sample 30 of 100: non-singular                     16.8 s
+  sample 60 of 100: LP                               16.6 s
+  sample 38 of 100: non-singular                     17.9 s
+  sample 24 of 100: non-singular                     18.5 s
+  sample 52 of 100: non-singular                     20.7 s
+  sample 4 of 100: LP+HB_super+PD                   40.4 s
+  sample 6 of 100: LP+HB_sub+LPC+SNIPER             45.1 s
+  sample 49 of 100: LP                               16.4 s
+  sample 45 of 100: LP                               16.4 s
+  sample 57 of 100: non-singular                     18.0 s
+  sample 29 of 100: non-singular                     16.3 s
+  sample 11 of 100: HB_sub+LPC                       54.2 s
+  sample 51 of 100: non-singular                     18.4 s
+  sample 54 of 100: non-singular                     40.0 s
+  sample 48 of 100: LP+HB_sub                        43.2 s
+  sample 32 of 100: non-singular                     16.6 s
+  sample 56 of 100: LP+HB_sub                        35.3 s
+  sample 72 of 100: LP                               16.4 s
+  sample 62 of 100: non-singular                     18.4 s
+  sample 40 of 100: LP+HB_sub+LPC                    51.8 s
+  sample 73 of 100: non-singular                     17.4 s
+  sample 42 of 100: non-singular                     16.6 s
+  sample 22 of 100: HB_super                         53.9 s
+  sample 23 of 100: LP                               35.1 s
+  sample 61 of 100: LP                               16.5 s
+  sample 33 of 100: LP+HB_super                      38.8 s
+  sample 37 of 100: HB_super                         37.7 s
+  sample 59 of 100: LP+HB_sub                        40.3 s
+  sample 31 of 100: non-singular                     16.8 s
+  sample 53 of 100: non-singular                     21.3 s
+  sample 55 of 100: LP                               17.9 s
+  sample 63 of 100: LP+HB_super+PD+HOM               32.5 s
+  sample 80 of 100: LP                               16.8 s
+  sample 39 of 100: LP                               18.3 s
+  sample 21 of 100: non-singular                     16.3 s
+  sample 85 of 100: LP                               16.6 s
+  sample 41 of 100: non-singular                     18.2 s
+  sample 70 of 100: non-singular                     17.6 s
+  sample 65 of 100: LP                               16.9 s
+  sample 44 of 100: HB_super                         72.8 s
+  sample 75 of 100: non-singular                     16.6 s
+  sample 74 of 100: non-singular                     16.4 s
+  sample 68 of 100: non-singular                     23.3 s
+  sample 47 of 100: LP+HB_sub+LPC+SNIPER             39.3 s
+  sample 77 of 100: LP                               16.8 s
+  sample 83 of 100: LP+HB_sub+LPC+PD                 34.6 s
+  sample 66 of 100: non-singular                     16.2 s
+  sample 87 of 100: non-singular                     20.4 s
+  sample 89 of 100: LP                               18.2 s
+  sample 79 of 100: LP                               31.9 s
+  sample 95 of 100: LP                               16.8 s
+  sample 96 of 100: non-singular                     16.1 s
+  sample 92 of 100: non-singular                     20.9 s
+  sample 69 of 100: LP                               17.2 s
+  sample 90 of 100: LP                               28.7 s
+  sample 43 of 100: LP+HB_sub+LPC+SNIPER             30.5 s
+  sample 88 of 100: LP                               21.0 s
+  sample 81 of 100: LP+HB_sub+LPC+SNIPER             59.5 s
+  sample 36 of 100: HB_super+HB_sub+LPC             107.7 s
+  sample 84 of 100: HB_super                         44.1 s
+  sample 93 of 100: HB_super                         43.1 s
+  sample 82 of 100: HB_sub+LPC                       58.6 s
+  sample 98 of 100: non-singular                     37.0 s
+  sample 94 of 100: LP+HB_sub                        32.4 s
+  sample 28 of 100: LP+HB_sub+LPC                   102.5 s
+  sample 35 of 100: LP                               16.4 s
+  sample 25 of 100: LP+HB_sub                       110.6 s
+  sample 27 of 100: non-singular                     16.2 s
+  sample 76 of 100: LP                               17.3 s
+  sample 100 of 100: LP+HB_super+SNIPER               57.5 s
+  sample 67 of 100: LP                               16.8 s
+  sample 86 of 100: LP+HB_super+PD+HOM               38.3 s
+  sample 97 of 100: non-singular                     24.4 s
+  sample 78 of 100: non-singular                     16.7 s
+  sample 64 of 100: LP+HB_sub+LPC+SNIPER            101.4 s
+  sample 91 of 100: LP+HB_super+PD                  108.7 s
+  sample 99 of 100: non-singular                     17.4 s
+  sample 71 of 100: HB_super+HB_sub+LPC             112.4 s
+done in 233.8 s (2.34 s per sample, wall clock; summed sample time 2996.0 s, speed-up 12.82)
+class                                            count  percent
+non-singular                                        43    43.0%
+LP                                                  29    29.0%
+HB_super                                             5     5.0%
+LP+HB_sub                                            5     5.0%
+LP+HB_sub+LPC+SNIPER                                 5     5.0%
+HB_sub+LPC                                           2     2.0%
+HB_super+HB_sub+LPC                                  2     2.0%
+LP+HB_sub+LPC                                        2     2.0%
+LP+HB_super+PD                                       2     2.0%
+LP+HB_super+PD+HOM                                   2     2.0%
+LP+HB_sub+LPC+PD                                     1     1.0%
+LP+HB_super                                          1     1.0%
+LP+HB_super+SNIPER                                   1     1.0%
+
+samples showing each codimension-1 bifurcation:
+  LP                     48
+  HB_super               13
+  HB_sub                 17
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                    12
+  PD                      5
+  NS                      0
+  SNIPER                  6
+  HOM                     2
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_H3/lhs_H3_features.csv
+
+Model H3: 100 samples (0 failed)
+Cleaned classes:
+    43  non-singular
+    29  LP
+     5  HB_super
+     5  LP+HB_sub
+     5  LP+HB_sub+LPC+SNIPER
+     2  HB_sub+LPC
+     2  HB_super+HB_sub+LPC
+     2  LP+HB_sub+LPC
+     2  LP+HB_super+PD
+     2  LP+HB_super+PD+HOM
+     1  LP+HB_sub+LPC+PD
+     1  LP+HB_super
+     1  LP+HB_super+SNIPER
+Biological regimes:
+    35  dead or oscillating at baseline
+    27  survival only (no death state)
+    20  graded / monostable death threshold
+    15  reversible switch (hysteresis)
+     3  irreversible switch
+multistable            n= 40: kiak2 0.74  kamtor 0.73  kaak 0.29  kiak1 0.33  
+two_survival_states    n= 23: kamtor 0.75  kaak 0.31  kimtor1 0.32  
+coexist                n= 22: kiak2 0.81  
+death0                 n= 26: kaak 0.75  kiak1 0.31  kimtor1 0.67  
+stable_cycles          n= 23: kiak1 0.75  
+no_state               n= 28: kaak 0.26  kiak1 0.69  
+HB_sub                 n= 17: kiak1 0.80  
+LPC                    n= 12: kiak1 0.86  
+SNIPER                 n=  6: kaak 0.14  kiak1 0.84  
+figure lhs_H3_influence: Model H3: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_H3_gallery, panel (a): Published-like: reversible | S-switch  (8/100) | #15  LP
+figure lhs_H3_gallery, panel (b): Irreversible switch (autophagy on | at baseline coexists)  (3/100) | #26  LP
+figure lhs_H3_gallery, panel (c): Graded, monostable ATG induction  | (11/100) | #1  non-singular
+figure lhs_H3_gallery, panel (d): Survival only: autophagy never | induced  (27/100) | #8  LP
+figure lhs_H3_gallery, panel (e): Tristability  (3/100) | #23  LP
+figure lhs_H3_gallery, panel (f): Two ATG-low states  (23/100) | #3  LP
+figure lhs_H3_gallery, panel (g): Supercritical Hopf: stable | oscillation  (10/100) | #4  LP+HB_super+PD
+figure lhs_H3_gallery, panel (h): Subcritical Hopf with fold of | cycles  (12/100) | #6  LP+HB_sub+LPC+SNIPER
+figure lhs_H3_gallery, panel (i): Subcritical Hopf (hard onset)  | (5/100) | #25  LP+HB_sub
+figure lhs_H3_gallery, panel (j): Homoclinic end of cycles  (2/100) | #63  LP+HB_super+PD+HOM
+figure lhs_H3_gallery, panel (k): SNIPER (infinite-period onset)  | (6/100) | #43  LP+HB_sub+LPC+SNIPER
+figure lhs_H3_gallery, panel (l): Period doubling  (5/100) | #83  LP+HB_sub+LPC+PD
+figure lhs_H3_gallery, panel (m): No stable steady state | (oscillation only)  (28/100) | #11  HB_sub+LPC
+figure lhs_H3_gallery: Model H3: classes of bifurcation diagram across 100 LHS samples (rate constants 0.1-10x)
+[cost] lhs_H3_run_lhs_model: 242.8 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 0.8347 core-hours (serial 9.1 s + parallel tasks 2996.0 s)
+Command Window output of lhs_H2m_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_H2m/lhs_H2m_run_lhs_model.txt
+Model H2m: 19 sampled rate constants, stress in [0.01, 1]
+LHS: 80 samples of 19 parameters; bifurcation parameter stress in [0.01, 1]; workers: 20
+  sample 20 of 80: LP                                1.2 s
+  sample 16 of 80: non-singular                      1.4 s
+  sample 3 of 80: LP                                1.6 s
+  sample 12 of 80: non-singular                      2.0 s
+  sample 14 of 80: non-singular                      2.0 s
+  sample 4 of 80: non-singular                      2.1 s
+  sample 9 of 80: non-singular                      2.1 s
+  sample 11 of 80: non-singular                      2.1 s
+  sample 1 of 80: LP                                2.2 s
+  sample 10 of 80: LP                                2.2 s
+  sample 5 of 80: non-singular                      2.2 s
+  sample 2 of 80: LP                                2.2 s
+  sample 19 of 80: LP                                2.2 s
+  sample 7 of 80: LP+HB_super                       2.3 s
+  sample 6 of 80: LP                                2.7 s
+  sample 26 of 80: non-singular                      1.5 s
+  sample 28 of 80: LP                                1.3 s
+  sample 17 of 80: LP                                3.6 s
+  sample 24 of 80: non-singular                      1.7 s
+  sample 48 of 80: LP                                2.0 s
+  sample 30 of 80: non-singular                      2.0 s
+  sample 58 of 80: non-singular                      2.1 s
+  sample 40 of 80: LP                                2.2 s
+  sample 27 of 80: non-singular                      1.3 s
+  sample 32 of 80: LP                                2.4 s
+  sample 34 of 80: LP+HB_super                       2.9 s
+  sample 60 of 80: LP+HB_super                       4.0 s
+  sample 8 of 80: HB_super                          5.4 s
+  sample 47 of 80: non-singular                      1.5 s
+  sample 44 of 80: LP+HB_super                       3.6 s
+  sample 54 of 80: LP+HB_super                       2.0 s
+  sample 52 of 80: LP+HB_super                       4.4 s
+  sample 29 of 80: non-singular                      2.0 s
+  sample 42 of 80: non-singular                      4.2 s
+  sample 38 of 80: LP+HB_super                       4.2 s
+  sample 31 of 80: non-singular                      1.3 s
+  sample 39 of 80: LP                                2.0 s
+  sample 22 of 80: non-singular                      4.4 s
+  sample 65 of 80: non-singular                      1.3 s
+  sample 66 of 80: non-singular                      2.3 s
+  sample 33 of 80: LP                                2.0 s
+  sample 51 of 80: non-singular                      1.8 s
+  sample 15 of 80: LP+HB_super                       7.8 s
+  sample 75 of 80: LP                                1.5 s
+  sample 70 of 80: non-singular                      1.9 s
+  sample 21 of 80: LP                                2.0 s
+  sample 36 of 80: LP                                3.3 s
+  sample 53 of 80: LP                                3.4 s
+  sample 41 of 80: LP                                2.8 s
+  sample 62 of 80: non-singular                      1.5 s
+  sample 23 of 80: LP+HB_super                       5.4 s
+  sample 50 of 80: non-singular                      1.7 s
+  sample 74 of 80: non-singular                      2.7 s
+  sample 35 of 80: non-singular                      1.9 s
+  sample 77 of 80: LP+HB_super                       3.6 s
+  sample 13 of 80: HB_sub                           10.7 s
+  sample 18 of 80: LP                               10.8 s
+  sample 76 of 80: non-singular                      1.9 s
+  sample 49 of 80: LP                                1.6 s
+  sample 72 of 80: non-singular                      1.7 s
+  sample 68 of 80: LP                                2.2 s
+  sample 57 of 80: HB_super                          7.8 s
+  sample 56 of 80: non-singular                      1.4 s
+  sample 46 of 80: non-singular                      1.7 s
+  sample 78 of 80: non-singular                      1.8 s
+  sample 37 of 80: LP+HB_super                       7.5 s
+  sample 71 of 80: LP+HB_super                       7.7 s
+  sample 69 of 80: LP+HB_super                       5.6 s
+  sample 45 of 80: LP                                2.2 s
+  sample 55 of 80: LP                                2.8 s
+  sample 67 of 80: non-singular                      1.9 s
+  sample 80 of 80: non-singular                      2.0 s
+  sample 25 of 80: HB_super                         15.8 s
+  sample 43 of 80: HB_super                         13.5 s
+  sample 73 of 80: LP+HB_super                       7.7 s
+  sample 79 of 80: LP+HB_super                      13.4 s
+  sample 63 of 80: LP                                1.3 s
+  sample 59 of 80: LP                               16.7 s
+  sample 61 of 80: LP                                2.9 s
+  sample 64 of 80: LP+HB_sub                        14.5 s
+done in 33.6 s (0.42 s per sample, wall clock; summed sample time 296.3 s, speed-up 8.83)
+class                                            count  percent
+non-singular                                        32    40.0%
+LP                                                  27    33.8%
+LP+HB_super                                         15    18.8%
+HB_super                                             4     5.0%
+HB_sub                                               1     1.2%
+LP+HB_sub                                            1     1.2%
+
+samples showing each codimension-1 bifurcation:
+  LP                     43
+  HB_super               19
+  HB_sub                  2
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                     0
+  PD                      0
+  NS                      0
+  SNIPER                  0
+  HOM                     0
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_H2m/lhs_H2m_features.csv
+
+Model H2m: 80 samples (0 failed)
+Cleaned classes:
+    32  non-singular
+    27  LP
+    15  LP+HB_super
+     4  HB_super
+     1  HB_sub
+     1  LP+HB_sub
+Biological regimes:
+    71  dead or oscillating at baseline
+     9  survival only (no death state)
+multistable            n= 37: kaak 0.28  
+death0                 n= 69: kaau1 0.89  kiau 0.24  
+figure lhs_H2m_influence: Model H2m: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_H2m_gallery, panel (a): Survival only: autophagy never | induced  (9/80) | #3  LP
+figure lhs_H2m_gallery, panel (b): Detached bistable branch  (32/80) | #1  LP
+figure lhs_H2m_gallery, panel (c): Tristability  (1/80) | #54  LP+HB_super
+figure lhs_H2m_gallery, panel (d): Two ATG-low states  (10/80) | #10  LP
+figure lhs_H2m_gallery, panel (e): Subcritical Hopf (hard onset)  | (2/80) | #13  HB_sub
+figure lhs_H2m_gallery, panel (f): No stable steady state | (oscillation only)  (19/80) | #8  HB_super
+figure lhs_H2m_gallery: Model H2m: classes of bifurcation diagram across 80 LHS samples (rate constants 0.1-10x)
+[cost] lhs_H2m_run_lhs_model: 39.6 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 0.08398 core-hours (serial 6.0 s + parallel tasks 296.3 s)
+Command Window output of lhs_H3m_run_lhs_model is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_H3m/lhs_H3m_run_lhs_model.txt
+Model H3m: 14 sampled rate constants, stress in [0.01, 1]
+LHS: 80 samples of 14 parameters; bifurcation parameter stress in [0.01, 1]; workers: 20
+  sample 4 of 80: non-singular                     15.5 s
+  sample 1 of 80: LP                               15.9 s
+  sample 8 of 80: non-singular                     16.0 s
+  sample 17 of 80: non-singular                     16.1 s
+  sample 3 of 80: LP                               16.3 s
+  sample 13 of 80: LP                               16.3 s
+  sample 7 of 80: non-singular                     16.3 s
+  sample 16 of 80: LP+HB_super                      16.4 s
+  sample 11 of 80: non-singular                     16.5 s
+  sample 18 of 80: LP+HB_sub                        16.5 s
+  sample 2 of 80: non-singular                     16.7 s
+  sample 14 of 80: non-singular                     16.9 s
+  sample 6 of 80: HB_super                         16.9 s
+  sample 9 of 80: non-singular                     17.0 s
+  sample 12 of 80: LP+HB_super                      17.1 s
+  sample 19 of 80: LP                               17.2 s
+  sample 10 of 80: LP                               19.1 s
+  sample 5 of 80: LP+HB_super+HB_sub               19.5 s
+  sample 15 of 80: HB_super                         20.0 s
+  sample 20 of 80: non-singular                     29.9 s
+  sample 28 of 80: LP+HB_super                      16.0 s
+  sample 54 of 80: non-singular                     15.6 s
+  sample 36 of 80: LP                               16.0 s
+  sample 22 of 80: LP                               16.8 s
+  sample 38 of 80: non-singular                     15.7 s
+  sample 44 of 80: LP                               15.8 s
+  sample 56 of 80: LP                               16.5 s
+  sample 26 of 80: non-singular                     16.9 s
+  sample 58 of 80: LP+HB_super                      16.0 s
+  sample 32 of 80: HB_super                         16.3 s
+  sample 48 of 80: non-singular                     16.4 s
+  sample 24 of 80: LP+HB_super                      16.9 s
+  sample 52 of 80: LP+HB_super                      17.2 s
+  sample 34 of 80: non-singular                     17.4 s
+  sample 46 of 80: LP+HB_super                      17.5 s
+  sample 42 of 80: non-singular                     17.5 s
+  sample 40 of 80: non-singular                     16.1 s
+  sample 30 of 80: non-singular                     15.8 s
+  sample 50 of 80: non-singular                     24.5 s
+  sample 60 of 80: non-singular                     16.0 s
+  sample 35 of 80: LP+HB_super+HB_sub               15.0 s
+  sample 53 of 80: LP+HB_super+HB_sub               15.5 s
+  sample 27 of 80: non-singular                     16.2 s
+  sample 37 of 80: HB_super+HB_sub                  15.8 s
+  sample 25 of 80: non-singular                     15.5 s
+  sample 55 of 80: non-singular                     16.1 s
+  sample 47 of 80: non-singular                     15.9 s
+  sample 57 of 80: LP+HB_super                      16.1 s
+  sample 45 of 80: non-singular                     15.4 s
+  sample 31 of 80: LP                               16.3 s
+  sample 51 of 80: HB_super+HB_sub                  16.2 s
+  sample 41 of 80: LP                               16.0 s
+  sample 43 of 80: non-singular                     17.3 s
+  sample 33 of 80: HB_super                         16.9 s
+  sample 21 of 80: LP                               18.1 s
+  sample 39 of 80: non-singular                     15.7 s
+  sample 23 of 80: non-singular                     17.5 s
+  sample 29 of 80: non-singular                     17.7 s
+  sample 49 of 80: LP                               15.5 s
+  sample 59 of 80: LP                               16.2 s
+  sample 65 of 80: LP                               15.8 s
+  sample 63 of 80: non-singular                     17.6 s
+  sample 74 of 80: non-singular                     16.5 s
+  sample 73 of 80: non-singular                     15.8 s
+  sample 69 of 80: non-singular                     15.7 s
+  sample 75 of 80: LP                               15.8 s
+  sample 61 of 80: non-singular                     18.9 s
+  sample 67 of 80: LP+HB_super                      16.3 s
+  sample 71 of 80: LP+HB_super                      16.0 s
+  sample 72 of 80: LP+HB_super                      18.0 s
+  sample 68 of 80: LP+HB_super                      17.4 s
+  sample 70 of 80: LP+HB_super                      18.2 s
+  sample 76 of 80: LP                               18.3 s
+  sample 62 of 80: LP                               18.3 s
+  sample 77 of 80: non-singular                     18.5 s
+  sample 78 of 80: non-singular                     16.6 s
+  sample 64 of 80: non-singular                     25.1 s
+  sample 66 of 80: LP+HB_super                      23.2 s
+  sample 79 of 80: HB_super                         16.5 s
+  sample 80 of 80: non-singular                     15.1 s
+done in 77.3 s (0.97 s per sample, wall clock; summed sample time 1367.2 s, speed-up 17.69)
+class                                            count  percent
+non-singular                                        37    46.2%
+LP                                                  18    22.5%
+LP+HB_super                                         14    17.5%
+HB_super                                             5     6.2%
+LP+HB_super+HB_sub                                   3     3.8%
+HB_super+HB_sub                                      2     2.5%
+LP+HB_sub                                            1     1.2%
+
+samples showing each codimension-1 bifurcation:
+  LP                     36
+  HB_super               24
+  HB_sub                  6
+  BP_pitchfork            0
+  BP_transcritical        0
+  LPC                     0
+  PD                      0
+  NS                      0
+  SNIPER                  0
+  HOM                     0
+  HB_unknown              0
+  BP_unknown              0
+wrote /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/data/autophagy/lhs_H3m/lhs_H3m_features.csv
+
+Model H3m: 80 samples (0 failed)
+Cleaned classes:
+    37  non-singular
+    18  LP
+    14  LP+HB_super
+     5  HB_super
+     3  LP+HB_super+HB_sub
+     2  HB_super+HB_sub
+     1  LP+HB_sub
+Biological regimes:
+    68  dead or oscillating at baseline
+    12  survival only (no death state)
+multistable            n= 19: kiak1 0.21  kimtor1 0.27  
+two_survival_states    n= 12: kimtor1 0.22  
+coexist                n=  8: kiak1 0.08  kiak2 0.82  
+death0                 n= 68: kaau1 0.77  
+figure lhs_H3m_influence: Model H3m: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_H3m_gallery, panel (a): Survival only: autophagy never | induced  (12/80) | #4  non-singular
+figure lhs_H3m_gallery, panel (b): Detached bistable branch  (12/80) | #12  LP+HB_super
+figure lhs_H3m_gallery, panel (c): Two ATG-low states  (12/80) | #1  LP
+figure lhs_H3m_gallery, panel (d): Subcritical Hopf (hard onset)  | (6/80) | #5  LP+HB_super+HB_sub
+figure lhs_H3m_gallery, panel (e): No stable steady state | (oscillation only)  (27/80) | #6  HB_super
+figure lhs_H3m_gallery: Model H3m: classes of bifurcation diagram across 80 LHS samples (rate constants 0.1-10x)
+[cost] lhs_H3m_run_lhs_model: 82.9 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), 20 workers; 0.3813 core-hours (serial 5.6 s + parallel tasks 1367.2 s)
+OK   examples/autophagy/run_lhs_modelH.m                           554.2 s
+Command Window output of lhs_all_models_run_lhs_figures is saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/matlab/logs/autophagy/lhs_all_models/lhs_all_models_run_lhs_figures.txt
+
+Model A: 120 samples (0 failed)
+Cleaned classes:
+    67  LP
+    38  non-singular
+     3  HB_super
+     3  LP+HB_super
+     3  LP+HB_super+LPC
+     2  LP+HB_sub+LPC
+     2  LP+HB_super+HB_sub+LPC
+     1  LP+HB_sub
+     1  LP+HB_sub+LPC+PD
+Biological regimes:
+    37  reversible switch (hysteresis)
+    27  survival only (no death state)
+    23  irreversible switch
+    17  graded / monostable death threshold
+    16  dead or oscillating at baseline
+multistable            n= 76: kiau2 0.69  
+tristable              n= 22: kide 0.28  
+two_survival_states    n= 19: kide 0.27  
+two_death_states       n= 24: kimr1 0.30  kimtor1 0.31  
+coexist                n= 68: kiau2 0.72  
+death0                 n= 35: kanrf 0.77  kimtor2 0.71  kinrf1 0.34  kiak 0.35  
+HB_super               n= 11: kimtor2 0.19  
+
+Model B: 80 samples (0 failed)
+Cleaned classes:
+    44  LP
+    18  non-singular
+     5  LP+HB_super+HOM
+     4  LP+HB_super
+     3  LP+HB_sub+LPC
+     2  LP+HB_super+SNIPER
+     1  HB_super+HB_sub+LPC
+     1  HB_super+HB_sub+LPC+PD
+     1  LP+HB_super+HB_sub+HOM
+     1  LP+HB_super+HB_sub+LPC+HOM
+Biological regimes:
+    43  reversible switch (hysteresis)
+    14  dead or oscillating at baseline
+    10  graded / monostable death threshold
+     7  irreversible switch
+     6  survival only (no death state)
+multistable            n= 61: kiax1 0.23  
+two_survival_states    n= 21: kipai 0.74  
+coexist                n= 56: kiax1 0.26  
+death0                 n= 18: kiax1 0.76  
+isola                  n=  5: kipai3 0.95  kaai 0.91  
+
+Model C: 300 samples (0 failed)
+Cleaned classes:
+   243  non-singular
+    50  LP
+     4  LP+HB_sub
+     2  LP+HB_super
+     1  HB_sub
+Biological regimes:
+   128  survival only (no death state)
+   100  dead or oscillating at baseline
+    49  irreversible switch
+    17  reversible switch (hysteresis)
+     6  graded / monostable death threshold
+multistable            n= 78: kapi 0.28  kbai1 0.64  kapi1 0.62  kbcs 0.61  
+coexist                n= 76: kapi 0.27  kbai1 0.64  kbcs 0.61  kapi1 0.61  
+death0                 n=146: kapi 0.22  kapa2 0.77  kbaa 0.64  
+detached               n= 14: kapi 0.22  
+
+Model D: 300 samples (0 failed)
+Cleaned classes:
+   170  non-singular
+   130  LP
+Biological regimes:
+   124  survival only (no death state)
+    77  irreversible switch
+    68  reversible switch (hysteresis)
+    27  dead or oscillating at baseline
+     4  graded / monostable death threshold
+multistable            n=145: kacp2 0.72  kdb2 0.38  kicp1 0.38  kabc 0.39  kicp 0.41  ksb2 0.58  
+coexist                n=145: kacp2 0.72  kdb2 0.38  kicp1 0.38  kabc 0.39  kicp 0.41  ksb2 0.58  
+death0                 n=104: kacp2 0.72  ksb2 0.33  kdb22 0.66  kabc 0.37  kicp 0.39  kibc1 0.61  
+
+Model E: 300 samples (0 failed)
+Cleaned classes:
+   241  non-singular
+    56  LP
+     1  LP+HB_sub
+     1  LP+HB_super+HB_sub
+     1  LP+HB_super+SNIPER
+Biological regimes:
+   179  dead or oscillating at baseline
+    88  graded / monostable death threshold
+    24  reversible switch (hysteresis)
+     5  irreversible switch
+     4  survival only (no death state)
+multistable            n= 58: ka 0.65  kra 0.62  
+two_survival_states    n=  8: wHS 0.17  
+two_death_states       n= 43: wHCa 0.66  cH 0.64  
+coexist                n= 30: ka 0.68  wHS 0.33  
+death0                 n=184: kin 0.23  kout 0.70  ksb 0.68  krb 0.34  ka 0.39  wHS 0.61  
+
+Model F: 300 samples (0 failed)
+Cleaned classes:
+   100  LP
+    77  non-singular
+    59  LP+HB_super
+    22  LP+HB_super+HOM
+    14  HB_super
+     8  LP+HB_super+HB_sub+LPC
+     4  HB_sub+LPC
+     3  HB_super+HB_sub+LPC
+     3  LP+HB_super+PD+HOM
+     2  LP+HB_sub+LPC+HOM
+     2  LP+HB_super+LPC+PD+HOM
+     2  LP+HB_super+SNIPER
+     1  LP+HB_sub+LPC
+     1  LP+HB_super+HB_sub+LPC+HOM
+     1  LP+HB_super+SNIPER+HOM
+     1  LP+LPC
+Biological regimes:
+   127  graded / monostable death threshold
+    64  survival only (no death state)
+    45  reversible switch (hysteresis)
+    44  dead or oscillating at baseline
+    20  irreversible switch
+multistable            n=184: kiak2 0.74  kimtor1 0.29  kaak 0.30  kamtor 0.67  
+tristable              n= 15: kiak2 0.77  kaulk1 0.73  kiak1 0.28  
+two_survival_states    n=133: kaak 0.31  kimtor1 0.33  kamtor 0.63  kiak2 0.61  kaulk 0.41  kiulk1 0.59  
+two_death_states       n= 23: kiak2 0.73  kiak1 0.31  
+coexist                n= 65: kiak2 0.71  kiak1 0.33  kireg 0.35  kimtor2 0.60  
+death0                 n= 50: kiulk1 0.30  kaulk 0.69  kamtor 0.31  kaak 0.69  kiak1 0.33  kiulk 0.36  
+stable_cycles          n=121: kiak 0.40  
+death_swing            n= 79: kiulk1 0.63  
+osc_with_death         n= 49: kiak2 0.66  
+no_state               n= 84: kiak1 0.67  kareg1 0.63  kiak 0.40  
+HOM                    n= 31: kiak2 0.71  kamtor 0.70  
+
+Model H1: 100 samples (0 failed)
+Cleaned classes:
+    33  LP
+    27  LP+HB_super
+    27  non-singular
+     5  LP+HB_super+SNIPER
+     4  HB_super
+     2  LP+HB_super+HOM
+     1  HB_super+HB_sub+LPC
+     1  LP+HB_super+LPC
+Biological regimes:
+    28  dead or oscillating at baseline
+    26  graded / monostable death threshold
+    23  survival only (no death state)
+    20  reversible switch (hysteresis)
+     3  irreversible switch
+multistable            n= 54: kaak 0.26  kimtor 0.28  kiak2 0.68  
+two_survival_states    n= 30: kiau 0.71  kaulk1 0.30  kaak 0.30  
+coexist                n= 23: kimtor 0.26  
+death0                 n= 27: kaau 0.72  
+stable_cycles          n= 40: kiulk 0.31  
+HB_super               n= 40: kiulk 0.31  
+
+Model H2: 100 samples (0 failed)
+Cleaned classes:
+    43  non-singular
+    33  LP
+    18  LP+HB_super
+     3  HB_super
+     1  HB_sub+LPC
+     1  LP+HB_super+HB_sub+LPC
+     1  LP+HB_super+SNIPER
+Biological regimes:
+    41  dead or oscillating at baseline
+    19  survival only (no death state)
+    18  irreversible switch
+    15  reversible switch (hysteresis)
+     7  graded / monostable death threshold
+multistable            n= 50: kiak2 0.83  kaak 0.24  kamtor 0.71  
+two_survival_states    n= 17: kaak 0.26  
+coexist                n= 34: kiak2 0.77  
+death0                 n= 52: kaak 0.72  
+stable_cycles          n= 24: kaak 0.24  
+no_state               n= 16: kaak 0.25  kiak1 0.73  
+HB_super               n= 23: kaak 0.24  
+
+Model H3: 100 samples (0 failed)
+Cleaned classes:
+    43  non-singular
+    29  LP
+     5  HB_super
+     5  LP+HB_sub
+     5  LP+HB_sub+LPC+SNIPER
+     2  HB_sub+LPC
+     2  HB_super+HB_sub+LPC
+     2  LP+HB_sub+LPC
+     2  LP+HB_super+PD
+     2  LP+HB_super+PD+HOM
+     1  LP+HB_sub+LPC+PD
+     1  LP+HB_super
+     1  LP+HB_super+SNIPER
+Biological regimes:
+    35  dead or oscillating at baseline
+    27  survival only (no death state)
+    20  graded / monostable death threshold
+    15  reversible switch (hysteresis)
+     3  irreversible switch
+multistable            n= 40: kiak2 0.74  kamtor 0.73  kaak 0.29  kiak1 0.33  
+two_survival_states    n= 23: kamtor 0.75  kaak 0.31  kimtor1 0.32  
+coexist                n= 22: kiak2 0.81  
+death0                 n= 26: kaak 0.75  kiak1 0.31  kimtor1 0.67  
+stable_cycles          n= 23: kiak1 0.75  
+no_state               n= 28: kaak 0.26  kiak1 0.69  
+HB_sub                 n= 17: kiak1 0.80  
+LPC                    n= 12: kiak1 0.86  
+SNIPER                 n=  6: kaak 0.14  kiak1 0.84  
+figure lhs_all_models_influence_1: Model A: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_all_models_influence_2: Model B: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_all_models_influence_3: Model C: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_all_models_influence_4: Model D: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_all_models_influence_5: Model E: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_all_models_influence_6: Model F: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_all_models_influence_7: Model H1: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_all_models_influence_8: Model H2: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_all_models_influence_9: Model H3: AUC - 0.5 where BH q < 0.05 (red: larger parameter favours the feature)
+figure lhs_all_models_prevalence, panel (a): Biological regime
+figure lhs_all_models_prevalence, panel (b): Number of samples showing each feature
+figure lhs_all_models_gallery_1, panel (a): Published-like: reversible | S-switch  (22/120) | #14  LP
+figure lhs_all_models_gallery_1, panel (b): Irreversible switch (death at | baseline coexists)  (21/120) | #1  LP
+figure lhs_all_models_gallery_1, panel (c): Graded, monostable death | threshold  (13/120) | #4  non-singular
+figure lhs_all_models_gallery_1, panel (d): Survival only: death never | reached  (27/120) | #10  non-singular
+figure lhs_all_models_gallery_1, panel (e): Detached bistable branch  (21/120) | #3  LP
+figure lhs_all_models_gallery_1, panel (f): Isola (closed branch)  (7/120) | #9  LP
+figure lhs_all_models_gallery_1, panel (g): Mushroom  (3/120) | #30  LP+HB_super
+figure lhs_all_models_gallery_1, panel (h): Tristability  (22/120) | #12  LP+HB_sub
+figure lhs_all_models_gallery_1, panel (i): Two survival states | (autophagy-low / -high)  (5/120) | #21  LP
+figure lhs_all_models_gallery_1, panel (j): Supercritical Hopf: stable | oscillation  (10/120) | #36  LP+HB_super+LPC
+figure lhs_all_models_gallery_1, panel (k): Subcritical Hopf with fold of | cycles  (5/120) | #35  LP+HB_sub+LPC+PD
+figure lhs_all_models_gallery_1, panel (l): Subcritical Hopf (hard onset)  | (1/120) | #12  LP+HB_sub
+figure lhs_all_models_gallery_1, panel (m): Period doubling  (1/120) | #35  LP+HB_sub+LPC+PD
+figure lhs_all_models_gallery_1, panel (n): No stable steady state | (oscillation only)  (12/120) | #58  LP
+figure lhs_all_models_gallery_1: Model A: classes of bifurcation diagram across 120 LHS samples (rate constants 0.1-10x)
+figure lhs_all_models_gallery_2, panel (a): Published-like: reversible | S-switch  (19/80) | #2  LP
+figure lhs_all_models_gallery_2, panel (b): Irreversible switch (death at | baseline coexists)  (5/80) | #21  LP
+figure lhs_all_models_gallery_2, panel (c): Graded, monostable death | threshold  (8/80) | #1  non-singular
+figure lhs_all_models_gallery_2, panel (d): Survival only: death never | reached  (6/80) | #15  non-singular
+figure lhs_all_models_gallery_2, panel (e): Detached bistable branch  (8/80) | #4  LP
+figure lhs_all_models_gallery_2, panel (f): Isola (closed branch)  (5/80) | #31  LP
+figure lhs_all_models_gallery_2, panel (g): Mushroom  (2/80) | #52  LP+HB_sub+LPC
+figure lhs_all_models_gallery_2, panel (h): Tristability  (11/80) | #7  LP
+figure lhs_all_models_gallery_2, panel (i): Two survival states | (autophagy-low / -high)  (12/80) | #5  non-singular
+figure lhs_all_models_gallery_2, panel (j): Supercritical Hopf: stable | oscillation  (6/80) | #3  HB_super+HB_sub+LPC
+figure lhs_all_models_gallery_2, panel (k): Subcritical Hopf with fold of | cycles  (6/80) | #23  LP+HB_super+HB_sub+LPC+HOM
+figure lhs_all_models_gallery_2, panel (l): Subcritical Hopf (hard onset)  | (1/80) | #34  LP+HB_super+HB_sub+HOM
+figure lhs_all_models_gallery_2, panel (m): Homoclinic end of cycles  (7/80) | #17  LP+HB_super+HOM
+figure lhs_all_models_gallery_2, panel (n): SNIPER (infinite-period onset)  | (2/80) | #35  LP+HB_super+SNIPER
+figure lhs_all_models_gallery_2, panel (o): Period doubling  (1/80) | #50  HB_super+HB_sub+LPC+PD
+figure lhs_all_models_gallery_2, panel (p): No stable steady state | (oscillation only)  (10/80) | #26  LP+HB_sub+LPC
+figure lhs_all_models_gallery_2: Model B: classes of bifurcation diagram across 80 LHS samples (rate constants 0.1-10x)
+figure lhs_all_models_gallery_3, panel (a): Published-like: reversible | S-switch  (13/300) | #19  LP
+figure lhs_all_models_gallery_3, panel (b): Irreversible switch (death at | baseline coexists)  (49/300) | #11  non-singular
+figure lhs_all_models_gallery_3, panel (c): Graded, monostable death | threshold  (6/300) | #2  non-singular
+figure lhs_all_models_gallery_3, panel (d): Survival only: death never | reached  (128/300) | #1  non-singular
+figure lhs_all_models_gallery_3, panel (e): Detached bistable branch  (14/300) | #13  LP+HB_sub
+figure lhs_all_models_gallery_3, panel (f): Isola (closed branch)  (2/300) | #94  LP
+figure lhs_all_models_gallery_3, panel (g): Two survival states | (autophagy-low / -high)  (3/300) | #77  LP
+figure lhs_all_models_gallery_3, panel (h): Subcritical Hopf (hard onset)  | (5/300) | #89  LP+HB_sub
+figure lhs_all_models_gallery_3, panel (i): No stable steady state | (oscillation only)  (3/300) | #62  LP+HB_super
+figure lhs_all_models_gallery_3: Model C: classes of bifurcation diagram across 300 LHS samples (rate constants 0.1-10x)
+figure lhs_all_models_gallery_4, panel (a): Published-like: reversible | S-switch  (56/300) | #19  LP
+figure lhs_all_models_gallery_4, panel (b): Irreversible switch (death at | baseline coexists)  (77/300) | #2  LP
+figure lhs_all_models_gallery_4, panel (c): Graded, monostable death | threshold  (4/300) | #17  non-singular
+figure lhs_all_models_gallery_4, panel (d): Survival only: death never | reached  (124/300) | #1  non-singular
+figure lhs_all_models_gallery_4, panel (e): Detached bistable branch  (12/300) | #4  LP
+figure lhs_all_models_gallery_4, panel (f): Two survival states | (autophagy-low / -high)  (1/300) | #296  LP
+figure lhs_all_models_gallery_4: Model D: classes of bifurcation diagram across 300 LHS samples (rate constants 0.1-10x)
+figure lhs_all_models_gallery_5, panel (a): Published-like: reversible | S-switch  (23/300) | #45  LP
+figure lhs_all_models_gallery_5, panel (b): Irreversible switch (death at | baseline coexists)  (4/300) | #19  LP
+figure lhs_all_models_gallery_5, panel (c): Graded, monostable death | threshold  (67/300) | #3  non-singular
+figure lhs_all_models_gallery_5, panel (d): Survival only: death never | reached  (4/300) | #1  non-singular
+figure lhs_all_models_gallery_5, panel (e): Detached bistable branch  (1/300) | #153  LP
+figure lhs_all_models_gallery_5, panel (f): Two survival states  (8/300) | #4  LP
+figure lhs_all_models_gallery_5, panel (g): Supercritical Hopf: stable | oscillation  (1/300) | #228  LP+HB_super+HB_sub
+figure lhs_all_models_gallery_5, panel (h): Subcritical Hopf (hard onset)  | (2/300) | #238  LP+HB_sub
+figure lhs_all_models_gallery_5, panel (i): SNIPER (infinite-period onset)  | (1/300) | #183  LP+HB_super+SNIPER
+figure lhs_all_models_gallery_5, panel (j): No stable steady state | (oscillation only)  (2/300) | #183  LP+HB_super+SNIPER
+figure lhs_all_models_gallery_5: Model E: classes of bifurcation diagram across 300 LHS samples (rate constants 0.1-10x)
+figure lhs_all_models_gallery_6, panel (a): Published-like: reversible | S-switch  (4/300) | #202  LP+HB_super
+figure lhs_all_models_gallery_6, panel (b): Irreversible switch (ULK1 on at | baseline coexists)  (18/300) | #6  LP
+figure lhs_all_models_gallery_6, panel (c): Graded, monostable ULK1 induction |  (42/300) | #2  HB_super+HB_sub+LPC
+figure lhs_all_models_gallery_6, panel (d): Survival only: ULK1 never induced |  (64/300) | #5  non-singular
+figure lhs_all_models_gallery_6, panel (e): Detached bistable branch  (2/300) | #136  LP
+figure lhs_all_models_gallery_6, panel (f): Tristability  (15/300) | #21  LP+HB_super
+figure lhs_all_models_gallery_6, panel (g): Two ULK1-low states (rest / | primed)  (124/300) | #7  LP+HB_super
+figure lhs_all_models_gallery_6, panel (h): Supercritical Hopf: stable | oscillation  (83/300) | #11  LP+HB_super
+figure lhs_all_models_gallery_6, panel (i): Subcritical Hopf with fold of | cycles  (19/300) | #20  LP+HB_super+HB_sub+LPC
+figure lhs_all_models_gallery_6, panel (j): Homoclinic end of cycles  (31/300) | #44  LP+HB_sub+LPC+HOM
+figure lhs_all_models_gallery_6, panel (k): SNIPER (infinite-period onset)  | (3/300) | #132  LP+HB_super+SNIPER
+figure lhs_all_models_gallery_6, panel (l): Period doubling  (5/300) | #128  LP+HB_super+PD+HOM
+figure lhs_all_models_gallery_6, panel (m): No stable steady state | (oscillation only)  (84/300) | #12  LP+HB_super
+figure lhs_all_models_gallery_6: Model F: classes of bifurcation diagram across 300 LHS samples (rate constants 0.1-10x)
+figure lhs_all_models_gallery_7, panel (a): Published-like: reversible | S-switch  (10/100) | #20  LP
+figure lhs_all_models_gallery_7, panel (b): Graded, monostable ATG induction  | (7/100) | #16  non-singular
+figure lhs_all_models_gallery_7, panel (c): Survival only: autophagy never | induced  (23/100) | #1  LP
+figure lhs_all_models_gallery_7, panel (d): Detached bistable branch  (2/100) | #67  LP
+figure lhs_all_models_gallery_7, panel (e): Tristability  (5/100) | #3  LP+HB_super+LPC
+figure lhs_all_models_gallery_7, panel (f): Two ATG-low states  (29/100) | #2  LP+HB_super
+figure lhs_all_models_gallery_7, panel (g): Supercritical Hopf: stable | oscillation  (33/100) | #4  LP+HB_super
+figure lhs_all_models_gallery_7, panel (h): Subcritical Hopf with fold of | cycles  (1/100) | #86  HB_super+HB_sub+LPC
+figure lhs_all_models_gallery_7, panel (i): Homoclinic end of cycles  (2/100) | #15  LP+HB_super+HOM
+figure lhs_all_models_gallery_7, panel (j): SNIPER (infinite-period onset)  | (5/100) | #13  LP+HB_super+SNIPER
+figure lhs_all_models_gallery_7, panel (k): No stable steady state | (oscillation only)  (27/100) | #5  HB_super
+figure lhs_all_models_gallery_7: Model H1: classes of bifurcation diagram across 100 LHS samples (rate constants 0.1-10x)
+figure lhs_all_models_gallery_8, panel (a): Published-like: reversible | S-switch  (1/100) | #57  LP
+figure lhs_all_models_gallery_8, panel (b): Irreversible switch (autophagy on | at baseline coexists)  (17/100) | #2  LP
+figure lhs_all_models_gallery_8, panel (c): Graded, monostable ATG induction  | (2/100) | #21  non-singular
+figure lhs_all_models_gallery_8, panel (d): Survival only: autophagy never | induced  (19/100) | #5  non-singular
+figure lhs_all_models_gallery_8, panel (e): Detached bistable branch  (1/100) | #34  LP+HB_super
+figure lhs_all_models_gallery_8, panel (f): Tristability  (3/100) | #58  LP+HB_super
+figure lhs_all_models_gallery_8, panel (g): Two ATG-low states  (16/100) | #9  LP
+figure lhs_all_models_gallery_8, panel (h): Supercritical Hopf: stable | oscillation  (22/100) | #7  LP+HB_super
+figure lhs_all_models_gallery_8, panel (i): Subcritical Hopf with fold of | cycles  (2/100) | #37  HB_sub+LPC
+figure lhs_all_models_gallery_8, panel (j): SNIPER (infinite-period onset)  | (1/100) | #90  LP+HB_super+SNIPER
+figure lhs_all_models_gallery_8, panel (k): No stable steady state | (oscillation only)  (16/100) | #8  LP+HB_super
+figure lhs_all_models_gallery_8: Model H2: classes of bifurcation diagram across 100 LHS samples (rate constants 0.1-10x)
+figure lhs_all_models_gallery_9, panel (a): Published-like: reversible | S-switch  (8/100) | #15  LP
+figure lhs_all_models_gallery_9, panel (b): Irreversible switch (autophagy on | at baseline coexists)  (3/100) | #26  LP
+figure lhs_all_models_gallery_9, panel (c): Graded, monostable ATG induction  | (11/100) | #1  non-singular
+figure lhs_all_models_gallery_9, panel (d): Survival only: autophagy never | induced  (27/100) | #8  LP
+figure lhs_all_models_gallery_9, panel (e): Tristability  (3/100) | #23  LP
+figure lhs_all_models_gallery_9, panel (f): Two ATG-low states  (23/100) | #3  LP
+figure lhs_all_models_gallery_9, panel (g): Supercritical Hopf: stable | oscillation  (10/100) | #4  LP+HB_super+PD
+figure lhs_all_models_gallery_9, panel (h): Subcritical Hopf with fold of | cycles  (12/100) | #6  LP+HB_sub+LPC+SNIPER
+figure lhs_all_models_gallery_9, panel (i): Subcritical Hopf (hard onset)  | (5/100) | #25  LP+HB_sub
+figure lhs_all_models_gallery_9, panel (j): Homoclinic end of cycles  (2/100) | #63  LP+HB_super+PD+HOM
+figure lhs_all_models_gallery_9, panel (k): SNIPER (infinite-period onset)  | (6/100) | #43  LP+HB_sub+LPC+SNIPER
+figure lhs_all_models_gallery_9, panel (l): Period doubling  (5/100) | #83  LP+HB_sub+LPC+PD
+figure lhs_all_models_gallery_9, panel (m): No stable steady state | (oscillation only)  (28/100) | #11  HB_sub+LPC
+figure lhs_all_models_gallery_9: Model H3: classes of bifurcation diagram across 100 LHS samples (rate constants 0.1-10x)
+Model A sample #30, stress 0.05:
+  NRF2   min 0.9847  max 0.9847  peaks    2  period      NaN  distinct peak heights 1
+  mRNA   min 0.0256  max 0.0256  peaks    0  period      NaN  distinct peak heights 0
+  AMPK   min 0.0277  max 0.0277  peaks    1  period      NaN  distinct peak heights 1
+  mTOR   min 0.0040  max 0.0040  peaks    0  period      NaN  distinct peak heights 0
+  AUTA   min 0.0012  max 0.0012  peaks    0  period      NaN  distinct peak heights 0
+  DEATH  min 0.9885  max 0.9885  peaks    3  period 1407.223  distinct peak heights 1
+Model A sample #30, stress 20:
+  NRF2   min 1.0000  max 1.0000  peaks    1  period      NaN  distinct peak heights 1
+  mRNA   min 0.2955  max 0.2955  peaks    1  period      NaN  distinct peak heights 1
+  AMPK   min 0.8189  max 0.8189  peaks    2  period      NaN  distinct peak heights 1
+  mTOR   min 0.0048  max 0.0048  peaks    0  period      NaN  distinct peak heights 0
+  AUTA   min 0.0382  max 0.0382  peaks    1  period      NaN  distinct peak heights 1
+  DEATH  min 0.9445  max 0.9445  peaks    1  period      NaN  distinct peak heights 1
+Model A sample #35, stress 0.02:
+  NRF2   min 0.0013  max 0.1052  peaks  138  period   10.821  distinct peak heights 1
+  mRNA   min 0.0924  max 0.2364  peaks  138  period   10.821  distinct peak heights 1
+  AMPK   min 0.0622  max 0.1681  peaks  138  period   10.821  distinct peak heights 1
+  mTOR   min 0.0974  max 0.1749  peaks  138  period   10.821  distinct peak heights 1
+  AUTA   min 0.0074  max 0.0111  peaks  138  period   10.821  distinct peak heights 1
+  DEATH  min 0.0000  max 0.0003  peaks  139  period   10.821  distinct peak heights 1
+Model A sample #35, stress 0.04:
+  NRF2   min 0.0011  max 0.2916  peaks  145  period   10.382  distinct peak heights 2
+  mRNA   min 0.0257  max 0.2332  peaks  144  period   10.390  distinct peak heights 2
+  AMPK   min 0.0135  max 0.1583  peaks  145  period   10.382  distinct peak heights 2
+  mTOR   min 0.0260  max 0.1587  peaks  144  period   10.391  distinct peak heights 2
+  AUTA   min 0.0080  max 0.0143  peaks  145  period   10.382  distinct peak heights 2
+  DEATH  min 0.0000  max 0.0007  peaks  145  period   10.382  distinct peak heights 2
+Model C sample #62, stress 0.03:
+  Bcl2   min 1.7152  max 2.1943  peaks  107  period    0.093  distinct peak heights 1
+  Bax    min 0.1237  max 0.1456  peaks  107  period    0.093  distinct peak heights 1
+  APOA   min 0.0165  max 0.1948  peaks  107  period    0.093  distinct peak heights 1
+  AUTA   min 0.0178  max 0.0525  peaks  107  period    0.093  distinct peak heights 1
+  AUTI   min 0.0695  max 0.2073  peaks  107  period    0.093  distinct peak heights 1
+  AUTAC  min 0.3514  max 0.3907  peaks  107  period    0.093  distinct peak heights 1
+figure lhs_all_models_simulation_1: Model A sample #30, stress = 0.05
+figure lhs_all_models_simulation_2: Model A sample #30, stress = 20
+figure lhs_all_models_simulation_3: Model A sample #35, stress = 0.02
+figure lhs_all_models_simulation_4: Model A sample #35, stress = 0.04
+figure lhs_all_models_simulation_5: Model C sample #62, stress = 0.03
+[cost] lhs_all_models_run_lhs_figures: 144.6 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, MATLAB 2026a), serial; 0.04017 core-hours
+OK   examples/autophagy/run_lhs_figures.m                          144.9 s
+
+8 of 8 runs completed in 43 min
+next: check_outputs

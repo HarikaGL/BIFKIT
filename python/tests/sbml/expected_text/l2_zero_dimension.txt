@@ -1,0 +1,4 @@
+# BIFKIT model translated from SBML Level 2 file l2_zero_dimension.xml (model id 'm')
+v_R = S
+S' = -v_R
+init S=4.0

@@ -1,0 +1,16 @@
+{
+  "title": "BIFKIT: automated, exhaustive bifurcation analysis of ODE models and their classification across parameter space",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "description": "BIFKIT computes complete one-parameter bifurcation diagrams of ordinary differential equation models without a starting point (including isolas, mushrooms and detached branches), locates folds, Hopf and branch points, continues limit cycles and identifies how they end, names the diagram, and repeats the analysis over Latin-hypercube samples of parameter space in parallel. Two implementations with the same methods and options: MATLAB and Python. Includes tests, examples, tutorials (MATLAB and Python editions), the package guide, Jupyter notebooks and the console logs of the reference run.",
+  "creators": [
+    {"name": "Singh, Alka", "affiliation": "Department of Computational Biology, Center for Computational Biology, IIIT-Delhi, New Delhi, India"},
+    {"name": "Harika, Guturu L.", "affiliation": "Department of Computational Biology, Center for Computational Biology, IIIT-Delhi, New Delhi, India"},
+    {"name": "Sriram, Krishnamachari", "affiliation": "Department of Computational Biology, Center for Computational Biology and Center for Artificial Intelligence (CAI), IIIT-Delhi, New Delhi, India", "orcid": "0000-0002-0362-0956"}
+  ],
+  "license": "MIT",
+  "keywords": ["bifurcation", "continuation", "systems biology", "ODE", "isola", "homotopy", "Latin hypercube", "bistability", "Hopf", "MATLAB", "Python"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/HarikaGL/BIFKIT", "relation": "isSupplementTo", "resource_type": "software"}
+  ]
+}

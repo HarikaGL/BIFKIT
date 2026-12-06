@@ -1,0 +1,6 @@
+# BIFKIT model translated from SBML Level 3 file unused_species_no_value.xml (model id 'm')
+# WARNING: no value and not used in any equation, so left out: W
+v_R = (k*S)
+S' = (-v_R)/c
+par c=1.0, k=2.0
+init S=1.0

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version2" level="2" version="2">
+<model id="m">
+<listOfUnitDefinitions><unitDefinition id="ml"><listOfUnits><unit kind="litre" scale="-3"/></listOfUnits></unitDefinition></listOfUnitDefinitions><listOfCompartments><compartment id="c" size="1"/></listOfCompartments><listOfSpecies><species id="S" compartment="c" initialConcentration="1" spatialSizeUnits="ml"/></listOfSpecies><listOfReactions><reaction id="R" reversible="false"><listOfReactants><speciesReference species="S"/></listOfReactants><kineticLaw><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>S</ci></math></kineticLaw></reaction></listOfReactions>
+</model>
+</sbml>

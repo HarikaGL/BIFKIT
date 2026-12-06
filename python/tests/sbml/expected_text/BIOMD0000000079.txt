@@ -1,0 +1,17 @@
+# BIFKIT model translated from SBML Level 2 file BIOMD0000000079.xml (model id 'Model_0')
+# species P: P
+# species Q: Q
+# species R: R
+v_reaction_0 = (body*(((reaction_0_a)*(Q))))
+v_reaction_1 = ((((reaction_1_V)*(P))/((reaction_1_Km) + (P))))
+v_reaction_2 = ((((reaction_2_V1)*((1.0) - (Q)))/((reaction_2_K1) + ((1.0) - (Q)))))
+v_reaction_3 = ((((reaction_3_V2)*(R)*(Q))/((reaction_3_K2) + (Q))))
+v_reaction_4 = ((((P)*(reaction_4_V3)*((1.0) - (R)))/((reaction_4_k3) + ((1.0) - (R)))))
+v_reaction_5 = ((((reaction_5_V)*(R))/((reaction_5_Km) + (R))))
+P' = +v_reaction_0 -v_reaction_1
+Q' = +v_reaction_2 -v_reaction_3
+R' = +v_reaction_4 -v_reaction_5
+par body=1.0, reaction_0_a=0.1, reaction_1_V=0.1, reaction_1_Km=0.2, reaction_2_V1=1.0
+par reaction_2_K1=0.01, reaction_3_V2=1.5, reaction_3_K2=0.01, reaction_4_V3=6.0, reaction_4_k3=0.01
+par reaction_5_V=2.5, reaction_5_Km=0.01
+init P=0.43, Q=0.8, R=0.55

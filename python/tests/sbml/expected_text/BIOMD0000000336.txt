@@ -1,0 +1,69 @@
+# BIFKIT model translated from SBML Level 2 file BIOMD0000000336.xml (model id 'Model_1')
+# WARNING: set by a rate rule, can become negative: I; bifkit looks only for states with all values >= 0 when all initial values are >= 0, so use positive=False (Python) or 'positive', false (MATLAB) in the bifurcation call if these can be negative
+# species IX: IX
+# species IX_TF_VIIa: IX_TF_VIIa
+# species TF_VIIa: TF_VIIa
+# species IXa: IXa
+# species X: X
+# species X_TF_VIIa: X_TF_VIIa
+# species Xa: Xa
+# species VIIIa_IXa: VIIIa_IXa
+# species X_VIIIa_IXa: X_VIIIa_IXa
+# species V: V
+# species Va: Va
+# species VIII: VIII
+# species VIIIa: VIIIa
+# species IIa: IIa
+# species II: II
+# species II_Va_Xa: II_Va_Xa
+# species Va_Xa: Va_Xa
+# species mIIa: mIIa
+v_R1 = (compartment_1*((k6*IX*TF_VIIa) - (k16*IX_TF_VIIa)))
+v_R1b = (compartment_1*k11*IX_TF_VIIa)
+v_R2 = (compartment_1*((k6*X*TF_VIIa) - (k17*X_TF_VIIa)))
+v_R2b = (compartment_1*k12*X_TF_VIIa)
+v_R3 = (compartment_1*((k6*X*VIIIa_IXa) - (k18*X_VIIIa_IXa)))
+v_R3b = (compartment_1*k13*X_VIIIa_IXa)
+v_R4 = (compartment_1*k15*IX*Xa)
+v_R5 = (compartment_1*k1*V*Xa)
+v_R6 = (compartment_1*k3*VIII*Xa)
+v_R7 = (compartment_1*k2*V*IIa)
+v_R8 = (compartment_1*k4*VIII*IIa)
+v_R9 = (compartment_1*((k6*II*Va_Xa) - (k19*II_Va_Xa)))
+v_R9b = (compartment_1*k14*II_Va_Xa)
+v_R10 = (compartment_1*k5*mIIa*Va_Xa)
+v_R11 = (compartment_1*((k7*VIIIa*IXa) - (k9*VIIIa_IXa)))
+v_R12 = (compartment_1*((k6*Va*Xa) - (k10*Va_Xa)))
+v_R7_atn = (compartment_1*k2*V*mIIa)
+v_R8_atn = (compartment_1*k4*VIII*mIIa)
+v_R4_atn = (compartment_1*k15*IX*Va_Xa)
+v_VIIIa_IXa_degradation = (compartment_1*(((((compartment_1)*abs(((I) - (VIIIa_IXa)))) + ((I) - (VIIIa_IXa)))/(compartment_1))))
+IIa_plus_1_2mIIa = (IIa + ((1.2)*mIIa))
+IX' = (-v_R1 -v_R4 -v_R4_atn)/compartment_1
+IX_TF_VIIa' = (+v_R1 -v_R1b)/compartment_1
+TF_VIIa' = (-v_R1 +v_R1b -v_R2 +v_R2b)/compartment_1
+IXa' = (+v_R1b +v_R4 -v_R11 +v_R4_atn)/compartment_1
+X' = (-v_R2 -v_R3)/compartment_1
+X_TF_VIIa' = (+v_R2 -v_R2b)/compartment_1
+Xa' = (+v_R2b +v_R3b -v_R4 +v_R4 -v_R5 +v_R5 -v_R6 +v_R6 -v_R12)/compartment_1
+VIIIa_IXa' = (-v_R3 +v_R3b +v_R11 -v_VIIIa_IXa_degradation)/compartment_1
+X_VIIIa_IXa' = (+v_R3 -v_R3b)/compartment_1
+V' = (-v_R5 -v_R7 -v_R7_atn)/compartment_1
+Va' = (+v_R5 +v_R7 -v_R12 +v_R7_atn)/compartment_1
+VIII' = (-v_R6 -v_R8 -v_R8_atn)/compartment_1
+VIIIa' = (+v_R6 +v_R8 -v_R11 +v_R8_atn)/compartment_1
+IIa' = (-v_R7 +v_R7 -v_R8 +v_R8 +v_R10)/compartment_1
+II' = (-v_R9)/compartment_1
+II_Va_Xa' = (+v_R9 -v_R9b)/compartment_1
+Va_Xa' = (-v_R9 +v_R9b -v_R10 +v_R10 +v_R12 -v_R4_atn +v_R4_atn)/compartment_1
+mIIa' = (+v_R9b -v_R10 -v_R7_atn +v_R7_atn -v_R8_atn +v_R8_atn)/compartment_1
+I' = (((-abs((I - VIIIa_IXa))) + (I - VIIIa_IXa))*k20)
+par compartment_1=1.0, k1=20000000.0, k2=20000000.0, k3=10000000.0, k4=20000000.0
+par k5=10000000.0, k6=100000000.0, k7=10000000.0, k8=400000000.0, k9=0.005
+par k10=0.4, k11=0.3, k12=1.15, k13=8.2, k14=32.0
+par k15=100000.0, k16=24.0, k17=44.0, k18=0.001, k19=70.0
+par k20=0.02
+init IX=9e-08, IX_TF_VIIa=0.0, TF_VIIa=5e-09, IXa=0.0, X=1.7e-07
+init X_TF_VIIa=0.0, Xa=0.0, VIIIa_IXa=0.0, X_VIIIa_IXa=0.0, V=2e-08
+init Va=0.0, VIII=7e-10, VIIIa=0.0, IIa=0.0, II=1.4e-06
+init II_Va_Xa=0.0, Va_Xa=0.0, mIIa=0.0, I=0.0

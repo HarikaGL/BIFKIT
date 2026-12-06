@@ -1,0 +1,6 @@
+# Genetic toggle switch with an inducer s acting on u
+u' = s + a1/(1 + v^n1) - u
+v' = a2/(1 + u^n2) - v
+par s=0, a1=4, a2=4, n1=3, n2=3
+init u=0.1, v=3
+done

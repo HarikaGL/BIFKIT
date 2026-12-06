@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bifkit"
+dynamic = ["version"]
+description = "Automated, exhaustive one-parameter bifurcation analysis of ODE models and Latin-hypercube classification of their dynamics"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Alka Singh" }, { name = "Guturu L. Harika" }, { name = "Krishnamachari Sriram", email = "sriramk@iiitd.ac.in" }]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.11",               # older SciPy misses the HSP90 isola (Fig 11)
+    "sympy>=1.10",
+    "matplotlib>=3.5",
+    "threadpoolctl>=3.0",        # keeps the linear algebra on one thread (small systems: more threads give no speed)
+    "openpyxl>=3.0",             # the Excel table of the autophagy LHS study (examples/autophagy/lhs/build_xlsx.py)
+]
+keywords = ["bifurcation", "continuation", "ODE", "systems biology", "isola", "homotopy",
+            "Latin hypercube", "bistability", "Hopf"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "ipykernel", "ipympl"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/HarikaGL/BIFKIT"
+Issues = "https://github.com/HarikaGL/BIFKIT/issues"
+
+[project.scripts]
+bifkit = "bifkit.bifkit:main"
+
+[tool.setuptools]
+packages = ["bifkit"]
+
+[tool.setuptools.dynamic]
+version = { attr = "bifkit.bifkit.__version__" }

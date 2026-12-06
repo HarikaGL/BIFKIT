@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+<model id="ascii_file_latin1_declared">
+<listOfFunctionDefinitions><functionDefinition id="pos"><math xmlns="http://www.w3.org/1998/Math/MathML"><lambda><bvar><ci>x</ci></bvar><apply><gt/><ci>x</ci><cn>0</cn></apply></lambda></math></functionDefinition></listOfFunctionDefinitions>
+<listOfCompartments><compartment id="c" size="1"/></listOfCompartments>
+<listOfSpecies><species id="S" compartment="c" initialConcentration="1"/></listOfSpecies>
+<listOfParameters><parameter id="k" value="2"/><parameter id="s0" value="1.5"/></listOfParameters>
+<listOfReactions><reaction id="R" reversible="false"><listOfReactants><speciesReference species="S"/></listOfReactants><kineticLaw><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>k</ci><piecewise><piece><ci>S</ci><apply><ci>pos</ci><apply><minus/><ci>S</ci><ci>s0</ci></apply></apply></piece><otherwise><cn>0.5</cn></otherwise></piecewise></apply></math></kineticLaw></reaction></listOfReactions>
+</model>
+</sbml>

@@ -1,0 +1,11 @@
+# BIFKIT model translated from SBML Level 2 file BIOMD0000000006.xml (model id 'BIOMD0000000006')
+v_Reaction1 = kappa
+v_Reaction2 = (k6*u)
+v_Reaction3 = (k4*z*((k4prime/k4) + (u^(2.0))))
+z = (v - u)
+alpha = (k4prime/k4)
+u' = ((k4*(v - u)*(alpha + (u^(2.0)))) - (k6*u))
+v' = (kappa - (k6*u))
+par cell=1.0, kappa=0.015, k6=1.0, k4=180.0, k4prime=0.018
+par EmptySet=1.0
+init u=0.0, v=0.0

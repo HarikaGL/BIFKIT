@@ -1,0 +1,31 @@
+# BIFKIT model translated from SBML Level 2 file BIOMD0000000005.xml (model id 'BIOMD0000000005')
+# species C2: cdc2k
+# species CP: cdc2k-P
+# species M: p-cyclin_cdc2
+# species pM: p-cyclin_cdc2-p
+# species Y: cyclin
+# species YP: p-cyclin
+# species YT: total_cyclin
+# species CT: total_cdc2
+v_Reaction1 = (cell*Reaction1_k6*M)
+v_Reaction2 = (cell*C2*Reaction2_k8notP)
+v_Reaction3 = (cell*CP*Reaction3_k9)
+v_Reaction4 = (cell*CP*Reaction4_k3*Y)
+v_Reaction5 = (cell*Reaction5_k5notP*M)
+v_Reaction6 = (cell*Reaction6_k1aa)
+v_Reaction7 = (cell*Reaction7_k2*Y)
+v_Reaction8 = (cell*Reaction8_k7*YP)
+v_Reaction9 = (cell*pM*(Reaction9_k4prime + (Reaction9_k4*((M/CT)^(2.0)))))
+YT = (Y + YP + M + pM)
+CT = (C2 + CP + M + pM)
+C2' = (+v_Reaction1 -v_Reaction2 +v_Reaction3)/cell
+CP' = (+v_Reaction2 -v_Reaction3 -v_Reaction4)/cell
+M' = (-v_Reaction1 -v_Reaction5 +v_Reaction9)/cell
+pM' = (+v_Reaction4 +v_Reaction5 -v_Reaction9)/cell
+Y' = (-v_Reaction4 +v_Reaction6 -v_Reaction7)/cell
+YP' = (+v_Reaction1 -v_Reaction8)/cell
+par cell=1.0, Reaction1_k6=1.0, Reaction2_k8notP=1000000.0, Reaction3_k9=1000.0, Reaction4_k3=200.0
+par Reaction5_k5notP=0.0, Reaction6_k1aa=0.015, Reaction7_k2=0.0, Reaction8_k7=0.6, Reaction9_k4=180.0
+par Reaction9_k4prime=0.018, EmptySet=0.0
+init C2=0.0, CP=0.75, M=0.0, pM=0.25, Y=0.0
+init YP=0.0

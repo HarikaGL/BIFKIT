@@ -1,0 +1,6 @@
+# BIFKIT model translated from SBML Level 3 file refuse_events.xml (model id 'refuse_events')
+# WARNING: 1 event(s) dropped: the results describe the model without events
+v_R = (k*S)
+S' = (-v_R)/c
+par c=1.0, k=1.0
+init S=1.0

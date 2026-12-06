@@ -1,0 +1,43 @@
+# BIFKIT model translated from SBML Level 2 file BIOMD0000000320.xml (model id 'BIOMD0000000320')
+# WARNING: computed once from initial assignments (they do not follow later parameter changes): A_bens_tot
+# species C_OMD: C_3-OMD
+v_l_dopa_absorption = (ka_c*A_dopa*F_c)
+v_l_dopa_blood_hepa_clearance = (ka_c*A_dopa*((1.0) - F_c))
+v_ro_04_5127_absorption = (ka_M*A_M)
+v_benserazide_absorption = (ka_B*A_B*F_B)
+v_benserazide_gut_clearance = (ka_B*A_B*((1.0) - F_B))
+v_AADC_clearance = (CL_AADC*C_dopa)
+v_COMT_clearance = (CL_COMT*C_dopa)
+v_rest_clearance = (CL_rest*C_dopa)
+v__3_OMD_clearance = (CL_OMD*C_OMD)
+v_bens_clearance = (CL_B*C1_B)
+v_bens_metabolism = ((fm/((1.0) - fm))*CL_B*C1_B)
+v_ro_clearance = (CL_M*C1_M)
+v_bens_distribution = (CL_dB*(C1_B - C2_B))
+v_ro_distribution = (CL_dM*(C1_M - C2_M))
+F_c = (F_H*F_G)
+F_H = ((1.0) - (CL_H/Q))
+CL_H = (f_H*CL_dopa)
+CL_dopa = (CL_AADC + CL_rest + CL_COMT)
+f_rest = ((1.0) - (f_AADC + f_COMT))
+CL_AADC = (CL_AADC0/((1.0) + (C1_M/ki)))
+CL_rest = (CL_dopa0*f_rest)
+CL_COMT = (CL_dopa0*f_COMT)
+CL_AADC0 = (CL_dopa0*f_AADC)
+A_dopa' = -v_l_dopa_absorption -v_l_dopa_blood_hepa_clearance
+A_B' = -v_benserazide_absorption -v_benserazide_gut_clearance
+A_M' = -v_ro_04_5127_absorption
+C_dopa' = (+v_l_dopa_absorption -v_AADC_clearance -v_COMT_clearance -v_rest_clearance)/Vdopa
+C_OMD' = (+v_COMT_clearance -v__3_OMD_clearance)/V_3_OMD
+C1_M' = (+v_ro_04_5127_absorption +v_bens_metabolism -v_ro_clearance -v_ro_distribution)/V1_M
+C2_M' = (+v_ro_distribution)/V2_M
+C1_B' = (+v_benserazide_absorption -v_bens_clearance -v_bens_metabolism -v_bens_distribution)/V1_B
+C2_B' = (+v_bens_distribution)/V2_B
+par gut=1.0, Vdopa=0.496, V_3_OMD=0.128, V1_B=0.202, V2_B=0.127
+par V1_M=0.0691, V2_M=3.2, F_G=1.0, Q=0.828, f_H=0.13
+par f_AADC=0.69, f_COMT=0.1, ki=0.00246, CL_dopa0=0.823, ka_c=1.29
+par ka_M=2.47, ka_B=0.94, F_B=0.022, CL_OMD=0.00895, CL_B=1.67
+par fm=0.15, CL_M=4.29, CL_dB=0.072, CL_dM=1.06, L_Dopa_per_kg_rat=404.0
+par Benserazide_per_kg_rat=78.0, rat_body_mass=0.25, A_bens_tot=19.5, B_M_frac=0.07
+init A_dopa=101.0, A_B=18.134999999999998, A_M=1.3650000000000002, C_dopa=0.0, C_OMD=0.0
+init C1_M=0.0, C2_M=0.0, C1_B=0.0, C2_B=0.0

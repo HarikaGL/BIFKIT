@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="feature_l3" name="BIFKIT SBML feature test (Level 3)" conversionFactor="cf">
+    <listOfCompartments>
+      <compartment id="c1" spatialDimensions="3" size="1.5" constant="true"/>
+      <compartment id="c2" spatialDimensions="3" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="S1" compartment="c1" initialConcentration="1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="S2" compartment="c2" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="S3" compartment="c2" initialAmount="0.6" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" conversionFactor="cf3"/>
+      <species id="S4" compartment="c1" initialAmount="2" hasOnlySubstanceUnits="true" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="cf" value="0.5" constant="true"/>
+      <parameter id="cf3" value="2" constant="true"/>
+      <parameter id="k" value="0.8" constant="true"/>
+      <parameter id="vtot" constant="false"/>
+    </listOfParameters>
+    <listOfInitialAssignments>
+      <initialAssignment symbol="c2">
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn> 4 </cn><ci> cf </ci></apply></math>
+      </initialAssignment>
+      <initialAssignment symbol="S2">
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn> 3 </cn><ci> S1 </ci></apply></math>
+      </initialAssignment>
+    </listOfInitialAssignments>
+    <listOfRules>
+      <assignmentRule variable="vtot">
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci> R1 </ci><ci> R2 </ci></apply></math>
+      </assignmentRule>
+    </listOfRules>
+    <listOfReactions>
+      <reaction id="R1" reversible="false">
+        <listOfReactants><speciesReference species="S1" stoichiometry="1" constant="true"/></listOfReactants>
+        <listOfProducts><speciesReference species="S2" stoichiometry="1" constant="true"/></listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply><times/><ci> c1 </ci><ci> k </ci><apply><max/><ci> S1 </ci><cn> 0.3 </cn><apply><times/><cn> 0.1 </cn><ci> S2 </ci></apply></apply></apply>
+          </math>
+          <listOfLocalParameters><localParameter id="k" value="1.1"/></listOfLocalParameters>
+        </kineticLaw>
+      </reaction>
+      <reaction id="R2" reversible="true">
+        <listOfReactants><speciesReference species="S2" stoichiometry="1" constant="true"/></listOfReactants>
+        <listOfProducts><speciesReference species="S3" stoichiometry="1" constant="true"/></listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply><times/><ci> c2 </ci><apply><minus/><apply><times/><ci> k </ci><ci> S2 </ci></apply><apply><times/><cn> 0.2 </cn><apply><min/><ci> S3 </ci><cn> 5 </cn></apply></apply></apply></apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="R3" reversible="false">
+        <listOfReactants><speciesReference species="S3" stoichiometry="1" constant="true"/></listOfReactants>
+        <listOfProducts><speciesReference species="S4" stoichiometry="1" constant="true"/><speciesReference species="S1" stoichiometry="1" constant="true"/></listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:sbml="http://www.sbml.org/sbml/level3/version2/core">
+            <apply><times/><cn sbml:units="dimensionless" type="e-notation"> 1 <sep/> -24 </cn><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/avogadro"> NA </csymbol>
+              <ci> S3 </ci><apply><divide/><ci> vtot </ci><apply><plus/><cn> 1 </cn><apply><abs/><ci> vtot </ci></apply></apply></apply></apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

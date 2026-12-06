@@ -1,0 +1,72 @@
+nohup: ignoring input
+
+=== 1. tests
+OK   tests/test_bifkit.py                                              360.4 s  59/59 checks passed in 360 s
+OK   tests/test_sbml.py                                                 21.5 s  251/251 checks passed in 21 s
+OK   tests/quick_tutorial_check.py                                      19.0 s  35/35 checks passed
+OK   tests/results_table.py                                             79.0 s  
+
+=== 2. tutorial
+OK   examples/tutorial/step01_fold_switch.py                            29.8 s  
+OK   examples/tutorial/step02_pitchfork.py                               5.4 s  
+OK   examples/tutorial/step03_hopf_cycles.py                            17.5 s  
+OK   examples/tutorial/step04_conservation_totals.py                     5.6 s  
+OK   examples/tutorial/step05_symmetry.py                                8.6 s  
+OK   examples/tutorial/step06_xpp_import.py                             41.7 s  
+OK   examples/tutorial/step07_sniper_homoclinic.py                      38.1 s  
+OK   examples/tutorial/step08_lhs_classification.py                     39.9 s  
+OK   examples/tutorial/step09_potential_vs_inverse.py                   28.4 s  
+OK   examples/tutorial/step10_detached_lhs_parallel.py                  16.4 s  
+OK   examples/tutorial/step10_full1000.py                              176.2 s  
+OK   examples/tutorial/step11_mapk_detached_lhs.py                      14.3 s  
+OK   examples/tutorial/step12_auto07p.py                                94.4 s  
+OK   examples/tutorial/step14_cycles_beyond_hopf.py                    103.4 s  
+OK   examples/tutorial/make_pipeline_figure.py                           1.0 s  
+
+=== 3. gallery
+OK   examples/gallery/plot_all_diagrams.py                              37.7 s  
+
+=== 4. lhs_tutorial
+OK   examples/lhs_tutorial/lhs01_fold_switch.py                          3.7 s  
+OK   examples/lhs_tutorial/lhs02_pitchfork.py                           13.0 s  
+OK   examples/lhs_tutorial/lhs03_hopf_cycles.py                         12.6 s  
+OK   examples/lhs_tutorial/lhs04_conservation_totals.py                  4.1 s  
+OK   examples/lhs_tutorial/lhs05_symmetry.py                            10.7 s  
+OK   examples/lhs_tutorial/lhs06_xpp_hsp90.py                           76.1 s  
+OK   examples/lhs_tutorial/lhs07_cycle_end.py                           18.4 s  
+OK   examples/lhs_tutorial/lhs09_published_robustness.py                29.5 s  
+OK   examples/lhs_tutorial/lhs12_auto_export.py                         11.7 s  
+
+=== 5. detached
+OK   examples/detached/run_all_detached.py                              44.3 s  
+OK   examples/detached/jce_lhs.py                                       37.7 s  
+
+=== 6. autophagy
+OK   examples/autophagy/run_autophagy_diagrams.py                      124.6 s  
+OK   examples/autophagy/run_bifkit_modelA.py                           158.9 s  
+OK   examples/autophagy/run_bifkit_modelB.py                           380.7 s  
+OK   examples/autophagy/run_bifkit_modelC.py                           123.7 s  
+OK   examples/autophagy/run_bifkit_modelD.py                           294.6 s  
+OK   examples/autophagy/run_bifkit_modelE.py                            18.6 s  
+OK   examples/autophagy/run_bifkit_modelF.py                            44.6 s  
+OK   examples/autophagy/run_bifkit_modelH.py                           348.7 s  
+OK   examples/autophagy/lhs/gen_param_table.py                           0.6 s  
+OK   examples/autophagy/models/netH.py                                   1.2 s  
+
+=== 7. dual_phosphorylation
+OK   examples/dual_phosphorylation/dual_phosphorylation.py --cycles    453.1 s  
+OK   examples/dual_phosphorylation/appendix1_symbolic.py                 1.8 s  
+
+=== 8. p53_isolas
+OK   examples/p53_isolas/isola_variety.py                               21.4 s  
+OK   examples/p53_isolas/run_all.py                                   1641.0 s  
+
+=== 9. benchmarks
+OK   benchmarks/mapk/gen_exact.py                                        2.1 s  
+OK   benchmarks/mapk/run_bifkit.py                                     115.6 s  
+OK   benchmarks/mapk/compare.py                                          0.6 s  
+
+48 of 48 runs completed in 86 min
+next: python check_outputs.py
+[cost] run_all: 5132.1 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, Python 3.9.25), serial; 1.426 core-hours
+console output of run_all saved in /D-drive/alka/BIFKIT_1.0.0_final_5_run/BIFKIT/python/logs/run_all/run_all/run_all.txt

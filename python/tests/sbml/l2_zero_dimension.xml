@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+<model id="m">
+<listOfCompartments><compartment id="c" spatialDimensions="0"/></listOfCompartments><listOfSpecies><species id="S" compartment="c" initialAmount="4"/></listOfSpecies><listOfReactions><reaction id="R" reversible="false"><listOfReactants><speciesReference species="S"/></listOfReactants><kineticLaw><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>S</ci></math></kineticLaw></reaction></listOfReactions>
+</model>
+</sbml>

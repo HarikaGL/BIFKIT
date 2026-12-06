@@ -1,0 +1,5 @@
+# BIFKIT model translated from SBML Level 3 file comment_with_doctype.xml (model id 'm')
+v_R = S
+S' = (-v_R)/c
+par c=2.0
+init S=1.0

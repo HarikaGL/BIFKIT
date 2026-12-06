@@ -1,0 +1,13 @@
+# BIFKIT model translated from SBML Level 3 file feature_l3.xml (model id 'feature_l3')
+# WARNING: computed once from initial assignments (they do not follow later parameter changes): c2
+v_R1 = (c1*R1_k*max(max(S1, (0.3)), ((0.1)*S2)))
+v_R2 = (c2*((k*S2) - ((0.2)*min(S3, (5.0)))))
+v_R3 = ((1e-24)*(6.02214179e+23)*S3*(vtot/((1.0) + abs(vtot))))
+vtot = (v_R1 + v_R2)
+S1' = (cf*(-v_R1 +v_R3))/c1
+S2' = (cf*(+v_R1 -v_R2))/c2
+S3' = (cf3*(+v_R2 -v_R3))/c2
+S4' = cf*(+v_R3)
+par c1=1.5, c2=2.0, cf=0.5, cf3=2.0, k=0.8
+par R1_k=1.1
+init S1=1.0, S2=3.0, S3=0.3, S4=2.0

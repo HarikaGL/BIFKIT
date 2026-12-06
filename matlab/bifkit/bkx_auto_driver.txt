@@ -1,0 +1,71 @@
+"""AUTO-07P driver written by bifkit (to_auto / bk_to_auto) for model '@MODEL@'.
+
+Run inside AUTO's Python environment (AUTO_DIR set, $AUTO_DIR/python on PYTHONPATH), e.g.
+    python3 @NAME@_auto.py            or, in AUTO's shell:  auto @NAME@_auto.py
+Every branch bifkit found is continued from its starting point, including isolas and detached
+branches that a single AUTO run started from STPNT would not reach. Then, if a second parameter was
+exported, the first fold is continued in two parameters, and limit cycles are continued from the
+first Hopf point. Results: b./s./d.@NAME@ (branches), @NAME@_LP2 (fold curve), @NAME@_LC (cycles).
+"""
+import json
+import auto
+
+NAME = "@NAME@"
+S = json.load(open(NAME + "_starts.json"))
+P1, P2 = S["parameter"], S.get("second")
+
+
+def branch(k, **kw):
+    """Continue branch k of the bifkit diagram; returns an AUTO bifurcation diagram. An open branch
+    is continued in both directions to the ends of the range. A closed branch (isola) is continued
+    once around: in one direction until it has passed all its folds and reached the next one again
+    (STOP at fold number n_lp + 1), so the curve is not traversed repeatedly."""
+    s = S["starts"][k]
+    U = {int(i): v for i, v in s["U"].items()}
+    PAR = {int(i): v for i, v in s["PAR"].items()}
+    kw.setdefault("DS", s["ds"])
+    if s["closed"] and s["n_lp"] > 0:
+        return auto.run(e=NAME, c=NAME, U=U, PAR=PAR, STOP=["LP%d" % (s["n_lp"] + 1)], **kw)
+    fw = auto.run(e=NAME, c=NAME, U=U, PAR=PAR, **kw)
+    kw["DS"] = -kw["DS"]
+    bw = auto.run(e=NAME, c=NAME, U=U, PAR=PAR, **kw)
+    return fw + bw
+
+
+def fold_curve(lp, nmx=2000):
+    """Continue a fold (an 'LP' solution of a diagram) in (P1, P2), both directions. Stops where P2
+    reaches 0 or 100 times its value at the fold, or after nmx steps (closed fold curves)."""
+    stop = {P2: [0.0, 100 * abs(lp[P2])]}
+    c = auto.run(lp, ICP=[P1, P2], ISW=2, ILP=0, ISP=0, NMX=nmx, UZSTOP=stop)
+    return c + auto.run(lp, ICP=[P1, P2], ISW=2, ILP=0, ISP=0, NMX=nmx, UZSTOP=stop, DS="-")
+
+
+def hopf_curve(hb, nmx=2000):
+    """Continue a Hopf point (an 'HB' solution) in (P1, P2), both directions."""
+    stop = {P2: [0.0, 100 * abs(hb[P2])]}
+    c = auto.run(hb, ICP=[P1, P2], ISW=2, ILP=0, ISP=0, NMX=nmx, UZSTOP=stop)
+    return c + auto.run(hb, ICP=[P1, P2], ISW=2, ILP=0, ISP=0, NMX=nmx, UZSTOP=stop, DS="-")
+
+
+def cycles(hb, nmx=200):
+    """Continue the limit cycles born at a Hopf point (an 'HB' solution); the period is PAR(11)."""
+    return auto.run(hb, IPS=2, ICP=[P1, 11], ISW=1, NMX=nmx, UZSTOP={})
+
+
+if __name__ == "__main__":
+    diagram = None
+    for k in range(len(S["starts"])):
+        b = branch(k)
+        diagram = b if diagram is None else diagram + b
+    diagram = auto.relabel(diagram)
+    auto.save(diagram, NAME)
+    seen = set()
+    for lab in diagram("LP") + diagram("HB"):
+        key = (lab["TY name"], round(lab[P1], 8))
+        if key not in seen:
+            seen.add(key)
+            print(lab["TY name"], P1, "=", lab[P1])
+    if P2 and diagram("LP"):
+        auto.save(fold_curve(diagram("LP")[0]), NAME + "_LP2")
+    if diagram("HB"):
+        auto.save(cycles(diagram("HB")[0]), NAME + "_LC")

@@ -1,0 +1,5 @@
+# BIFKIT model translated from SBML Level 3 file l3v2_boolean_as_number.xml (model id 'm')
+v_R = (S*((sign((S - k)) + sign((S - k))^2)/2))
+S' = (-v_R)/c
+par c=1.0, k=0.5
+init S=1.0

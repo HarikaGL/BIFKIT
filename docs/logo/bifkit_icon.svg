@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="512" height="512" role="img" aria-label="BIFKIT icon">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#122749"/>
+      <stop offset="100%" stop-color="#091426"/>
+    </linearGradient>
+    <linearGradient id="borderSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="128" height="128" rx="30" fill="url(#bgGrad)"/>
+  <rect x="7" y="7" width="126" height="126" rx="29" fill="none" stroke="url(#borderSheen)" stroke-width="1.6"/>
+  <rect x="35" y="34" width="11.5" height="72" fill="#38BDF8"/>
+  <rect x="57.90" y="67.90" width="4.2" height="4.2" fill="#FB7185"/>
+  <rect x="65.10" y="67.90" width="4.2" height="4.2" fill="#FB7185"/>
+  <rect x="72.30" y="67.90" width="4.2" height="4.2" fill="#FB7185"/>
+  <rect x="79.50" y="67.90" width="4.2" height="4.2" fill="#FB7185"/>
+  <rect x="86.70" y="67.90" width="4.2" height="4.2" fill="#FB7185"/>
+  <rect x="93.90" y="67.90" width="4.2" height="4.2" fill="#FB7185"/>
+  <path d="M 44.5,70 C 52.5,50 73,41 102,38.5" fill="none" stroke="#38BDF8" stroke-width="8.6" stroke-linecap="round"/>
+  <path d="M 44.5,70 C 52.5,90 73,99 102,101.5" fill="none" stroke="#38BDF8" stroke-width="8.6" stroke-linecap="round"/>
+  <circle cx="44.5" cy="70" r="7.0" fill="#0F1F3D" stroke="#FFFFFF" stroke-width="3.2"/>
+</svg>

@@ -1,0 +1,5 @@
+# BIFKIT model translated from SBML Level 2 file ascii_file_latin1_declared.xml (model id 'ascii_file_latin1_declared')
+v_R = (k*((((sign((((S - s0)) - (0.0))) + sign((((S - s0)) - (0.0)))^2)/2))*S + (1 - (((sign((((S - s0)) - (0.0))) + sign((((S - s0)) - (0.0)))^2)/2)))*(0.5)))
+S' = (-v_R)/c
+par c=1.0, k=2.0, s0=1.5
+init S=1.0

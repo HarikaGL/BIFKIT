@@ -1,0 +1,6 @@
+# BIFKIT model translated from SBML Level 3 file id_internal_name.xml (model id 'm')
+# renamed identifiers: __lam__ -> __lam___
+v_R = ((k*__lam___)/(2.0))
+__lam___' = (-v_R)/c
+par c=1.0, k=3.0
+init __lam___=2.0

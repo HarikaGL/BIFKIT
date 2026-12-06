@@ -1,0 +1,38 @@
+# BIFKIT model translated from SBML Level 2 file BIOMD0000000012.xml (model id 'BIOMD0000000012')
+# species PX: LacI protein
+# species PY: TetR protein
+# species PZ: cI protein
+# species X: LacI mRNA
+# species Y: TetR mRNA
+# species Z: cI mRNA
+v_Reaction1 = (kd_mRNA*X)
+v_Reaction2 = (kd_mRNA*Y)
+v_Reaction3 = (kd_mRNA*Z)
+v_Reaction4 = (k_tl*X)
+v_Reaction5 = (k_tl*Y)
+v_Reaction6 = (k_tl*Z)
+v_Reaction7 = (kd_prot*PX)
+v_Reaction8 = (kd_prot*PY)
+v_Reaction9 = (kd_prot*PZ)
+v_Reaction10 = (a0_tr + ((a_tr*(KM^n))/((KM^n) + (PZ^n))))
+v_Reaction11 = (a0_tr + ((a_tr*(KM^n))/((KM^n) + (PX^n))))
+v_Reaction12 = (a0_tr + ((a_tr*(KM^n))/((KM^n) + (PY^n))))
+t_ave = (tau_mRNA/log((2.0)))
+beta = (tau_mRNA/tau_prot)
+k_tl = (eff/t_ave)
+a_tr = ((ps_a - ps_0)*(60.0))
+a0_tr = (ps_0*(60.0))
+kd_prot = (log((2.0))/tau_prot)
+kd_mRNA = (log((2.0))/tau_mRNA)
+alpha = ((a_tr*eff*tau_prot)/(log((2.0))*KM))
+alpha0 = ((a0_tr*eff*tau_prot)/(log((2.0))*KM))
+PX' = +v_Reaction4 -v_Reaction7
+PY' = +v_Reaction5 -v_Reaction8
+PZ' = +v_Reaction6 -v_Reaction9
+X' = -v_Reaction1 +v_Reaction10
+Y' = -v_Reaction2 +v_Reaction11
+Z' = -v_Reaction3 +v_Reaction12
+par cell=1.0, eff=20.0, n=2.0, KM=40.0, tau_mRNA=2.0
+par tau_prot=10.0, ps_a=0.5, ps_0=0.0005
+init PX=0.0, PY=0.0, PZ=0.0, X=0.0, Y=20.0
+init Z=0.0

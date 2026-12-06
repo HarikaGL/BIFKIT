@@ -1,0 +1,25 @@
+# BIFKIT model translated from SBML Level 2 file feature_l2.xml (model id 'feature_l2')
+# WARNING: computed once from initial assignments (they do not follow later parameter changes): K3
+# WARNING: set by a rate rule, can become negative: z; bifkit looks only for states with all values >= 0 when all initial values are >= 0, so use positive=False (Python) or 'positive', false (MATLAB) in the bifurcation call if these can be negative
+# renamed identifiers: lambda -> lambda_, p -> p_, d -> d_, exp -> exp_
+# species A: species A (amount given)
+# species B: species B
+# species C: species C (amount units)
+# species Xb: boundary species
+# species P: species in no reaction
+v_R1 = (cell*R1_k1*A*((((B)^((2.0)))/(((Km)^((2.0))) + ((B)^((2.0)))))))
+v_R2 = (cell*(d_ + (lambda_*Bsq))*B)
+v_R3 = ((ext*p_*Xb)/((1.0) + A))
+v_R4 = (cell*(((2 + sign((sw - thr)) - sign((sw - thr))^2)/2)*(k2*B) + (1 - ((2 + sign((sw - thr)) - sign((sw - thr))^2)/2))*((0.1)*B)))
+v_R5 = ((exp_*C*(((2.0)*(((((B))^((2.0)))/((((1.0))^((2.0))) + (((B))^((2.0))))))))*K3)/((1.0) + K3))
+v_R6 = (cell*(0.01)*(1.5)*(B^(1/(3.0)))*(log(((2.0) + A))/log((2.0)))*(1/cos(((0.1)*A)))*log(B + sqrt(B^2 + 1))*sqrt(A)*log10(((10.0) + B))*exp((-(exp(1)*(0.01)))))
+v_R7 = (cell*((((sign((A - (0.5))) + sign((A - (0.5)))^2)/2)*((sign(((10.0) - B)) + sign(((10.0) - B))^2)/2))*((0.2)*A) + (1 - (((sign((A - (0.5))) + sign((A - (0.5)))^2)/2)*((sign(((10.0) - B)) + sign(((10.0) - B))^2)/2)))*((1 - (1 - (1 - ((sign((A - (0.0))) + sign((A - (0.0)))^2)/2)))*(1 - (((0) + (1) - 2*(0)*(1)) + ((sign((B - (100.0))) + sign((B - (100.0)))^2)/2) - 2*((0) + (1) - 2*(0)*(1))*((sign((B - (100.0))) + sign((B - (100.0)))^2)/2))))*((0.05)*A) + (1 - (1 - (1 - (1 - ((sign((A - (0.0))) + sign((A - (0.0)))^2)/2)))*(1 - (((0) + (1) - 2*(0)*(1)) + ((sign((B - (100.0))) + sign((B - (100.0)))^2)/2) - 2*((0) + (1) - 2*(0)*(1))*((sign((B - (100.0))) + sign((B - (100.0)))^2)/2)))))*((0.01)*A))))
+Bsq = (B^(2.0))
+A' = (-v_R1 +2.0*v_R3 +v_R6 -v_R7)/cell
+B' = (+v_R1 -v_R2 -v_R4 -2.0*v_R6 +v_R7)/cell
+C' = +v_R4 -v_R5
+z' = (k2*(B - z))
+par cell=2.0, ext=0.5, k1=1.2, k2=0.7, Km=0.5
+par lambda_=0.3, p_=2.0, d_=0.05, exp_=1.5, sw=1.0
+par thr=1.0, K3=2.4, R1_k1=0.9, Xb=4.0, P=0.1
+init A=1.5, B=0.2, C=1.0, z=0.4

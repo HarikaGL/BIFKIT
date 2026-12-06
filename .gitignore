@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+build/
+*.egg-info/
+*.pkl
+manual/*.aux
+manual/*.log
+manual/*.out
+manual/*.toc
+manual/*.bbl
+manual/*.blg
+manual/*.fls
+manual/*.fdb_latexmk
+
+runtime_logs/
+
+# macOS and run outputs
+.DS_Store
+matlab/data/
+matlab/figures/
+matlab/logs/
+python/data/
+python/figures/
+python/logs/
+python/Jupyter_Notebooks/outputs/
+python/Jupyter_Notebooks/executed/
+venv/

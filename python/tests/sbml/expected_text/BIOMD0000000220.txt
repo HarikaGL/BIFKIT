@@ -1,0 +1,192 @@
+# BIFKIT model translated from SBML Level 2 file BIOMD0000000220.xml (model id 'untitled')
+# species L: L
+# species R: R
+# species flip: flip
+# species pC8: proC8
+# species C8: casp8
+# species C6: casp6
+# species BAR: BAR
+# species pC3: proC3
+# species C3: casp3
+# species Bid: Bid
+# species tBid: tBid
+# species pC6: proC6
+# species XIAP: XIAP
+# species C3_Ub: Ub C3
+# species PARP: PARP
+# species CPARP: cPARP
+# species Smac: Smac
+# species Bcl2c: cytosolic Bcl-2
+# species Bax: Bax
+# species Bax_hash: Bax#
+# species Bcl2: Bcl-2
+# species L_R: L:R
+# species R_hash: R#
+# species flip_R_hash: flip:R#
+# species R_hash_pC8: R#:pC8
+# species C6_pC8: C6:pC8
+# species BAR_C8: BAR:C8
+# species C8_pC3: C8:pC3
+# species pC3_Apop: pC3:Apop
+# species Apop: Apop
+# species C8_Bid: C8:Bid
+# species C3_pC6: C3:pC6
+# species XIAP_C3: XIAP:C3
+# species PARP_C3: PARP:C3
+# species Apop_XIAP: Apop:XIAP
+# species Smac_XIAP: Smac:XIAP
+# species Bcl2c_tBid: Bcl2c:tBid
+# species Bax_tBid: Bax:tBid
+# species Baxm_Bcl2: Baxm:Bcl2
+# species Bax4: Bax4
+# species Bax2_Bcl2: Bax2:Bcl2
+# species Bax4_Bcl2: Bax4:Bcl2
+# species M: M
+# species Bax4_M: Bax4:M
+# species M_hash: M#
+# species Smacm: Smac_m
+# species M_hash_Smacm: M#:Smac_m
+# species Smacr: Smac released
+# species CytoCm: CytoC_m
+# species M_hash_CytoCm: M#:CytoC_m
+# species CytoCr: CytoC released
+# species CytoC: CytoC
+# species Apaf: Apaf
+# species CytoC_Apaf: CytoC:Apaf
+# species Apaf_hash: Apaf#
+# species pC9: proC9
+# species Baxm: Baxm
+# species Bax2: Bax2
+v_re1 = (cell*((L*R*k1) - (L_R*k_1)))
+v_re2 = (cell*L_R*kc1)
+v_re3 = (cell*((R_hash*flip*k2) - (flip_R_hash*k_2)))
+v_re4 = (cell*((R_hash*pC8*k3) - (R_hash_pC8*k_3)))
+v_re5 = (cell*R_hash_pC8*kc3)
+v_re6 = (cell*((C6*pC8*k7) - (C6_pC8*k_7)))
+v_re7 = (cell*C6_pC8*kc7)
+v_re8 = (cell*((C8*BAR*k4) - (BAR_C8*k_4)))
+v_re9 = (cell*((pC3*C8*k5) - (C8_pC3*k_5)))
+v_re10 = (cell*C8_pC3*kc5)
+v_re11 = (cell*((C8*Bid*k10) - (C8_Bid*k_10)))
+v_re12 = (cell*C8_Bid*kc10)
+v_re13 = (cell*((pC3*Apop*k25) - (pC3_Apop*k_25)))
+v_re14 = (cell*pC3_Apop*kc25)
+v_re15 = (cell*((C3*pC6*k6) - (C3_pC6*k_6)))
+v_re16 = (cell*C3_pC6*kc6)
+v_re17 = (cell*((C3*XIAP*k8) - (XIAP_C3*k_8)))
+v_re18 = (cell*XIAP_C3*kc8)
+v_re19 = (cell*((PARP*C3*k9) - (PARP_C3*k_9)))
+v_re20 = (cell*PARP_C3*kc9)
+v_re21 = (cell*((XIAP*Apop*k27) - (Apop_XIAP*k_27)))
+v_re22 = (cell*((XIAP*Smac*k28) - (Smac_XIAP*k_28)))
+v_re23 = (cell*((tBid*Bcl2c*k11) - (Bcl2c_tBid*k_11)))
+v_re24 = (cell*((tBid*Bax*k12) - (Bax_tBid*k_12)))
+v_re25 = (cell*Bax_tBid*kc12)
+v_re26 = (cell*((Bax_hash*k13) - (Baxm*k_13)))
+v_re27 = (mitochondrion*(((Baxm*Bcl2*k14)/v) - (Baxm_Bcl2*k_14)))
+v_re29 = (mitochondrion*(((Baxm*Baxm*k15)/v) - (Bax2*k_15)))
+v_re30 = (mitochondrion*(((Bax2*Bax2*k17)/v) - (Bax4*k_17)))
+v_re31 = (mitochondrion*(((Bcl2*Bax2*k16)/v) - (Bax2_Bcl2*k_16)))
+v_re32 = (mitochondrion*(((Bcl2*Bax4*k18)/v) - (Bax4_Bcl2*k_18)))
+v_re33 = (mitochondrion*(((Bax4*M*k19)/v) - (Bax4_M*k_19)))
+v_re34 = (mitochondrion*Bax4_M*kc19)
+v_re35 = (mitochondrion*(((M_hash*Smacm*k21)/v) - (M_hash_Smacm*k_21)))
+v_re36 = (mitochondrion*M_hash_Smacm*kc21)
+v_re37 = (cell*((Smacr*k26) - (Smac*k_26)))
+v_re38 = (mitochondrion*(((M_hash*CytoCm*k20)/v) - (M_hash_CytoCm*k_20)))
+v_re39 = (mitochondrion*M_hash_CytoCm*kc20)
+v_re40 = (cell*((CytoCr*k22) - (CytoC*k_22)))
+v_re41 = (cell*((CytoC*Apaf*k23) - (CytoC_Apaf*k_23)))
+v_re42 = (cell*CytoC_Apaf*kc23)
+v_re43 = (cell*((Apaf_hash*pC9*k24) - (Apop*k_24)))
+C3_tot = (pC3 + C8_pC3 + pC3_Apop + C3 + C3_pC6 + XIAP_C3 + PARP_C3 + C3_Ub)
+C3_frac = ((C3 + C3_pC6 + XIAP_C3 + PARP_C3)/C3_tot)
+C3_UB_frac = (C3_Ub/C3_tot)
+pC3_frac = ((pC3 + C8_pC3 + pC3_Apop)/C3_tot)
+fC3_fract = (C3/C3_tot)
+cPARP_frac = (CPARP/(CPARP + PARP + PARP_C3))
+L' = (-v_re1)/cell
+R' = (-v_re1)/cell
+flip' = (-v_re3)/cell
+pC8' = (-v_re4 -v_re6)/cell
+C8' = (+v_re5 +v_re7 -v_re8 -v_re9 +v_re10 -v_re11 +v_re12)/cell
+C6' = (-v_re6 +v_re7 +v_re16)/cell
+BAR' = (-v_re8)/cell
+pC3' = (-v_re9 -v_re13)/cell
+C3' = (+v_re10 +v_re14 -v_re15 +v_re16 -v_re17 -v_re19 +v_re20)/cell
+Bid' = (-v_re11)/cell
+tBid' = (+v_re12 -v_re23 -v_re24 +v_re25)/cell
+pC6' = (-v_re15)/cell
+XIAP' = (-v_re17 +v_re18 -v_re21 -v_re22)/cell
+C3_Ub' = (+v_re18)/cell
+PARP' = (-v_re19)/cell
+CPARP' = (+v_re20)/cell
+Smac' = (-v_re22 +v_re37)/cell
+Bcl2c' = (-v_re23)/cell
+Bax' = (-v_re24)/cell
+Bax_hash' = (+v_re25 -v_re26)/cell
+Bcl2' = (-v_re27 -v_re31 -v_re32)/mitochondrion
+L_R' = (+v_re1 -v_re2)/cell
+R_hash' = (+v_re2 -v_re3 -v_re4 +v_re5)/cell
+flip_R_hash' = (+v_re3)/cell
+R_hash_pC8' = (+v_re4 -v_re5)/cell
+C6_pC8' = (+v_re6 -v_re7)/cell
+BAR_C8' = (+v_re8)/cell
+C8_pC3' = (+v_re9 -v_re10)/cell
+pC3_Apop' = (+v_re13 -v_re14)/cell
+Apop' = (-v_re13 +v_re14 -v_re21 +v_re43)/cell
+C8_Bid' = (+v_re11 -v_re12)/cell
+C3_pC6' = (+v_re15 -v_re16)/cell
+XIAP_C3' = (+v_re17 -v_re18)/cell
+PARP_C3' = (+v_re19 -v_re20)/cell
+Apop_XIAP' = (+v_re21)/cell
+Smac_XIAP' = (+v_re22)/cell
+Bcl2c_tBid' = (+v_re23)/cell
+Bax_tBid' = (+v_re24 -v_re25)/cell
+Baxm_Bcl2' = (+v_re27)/mitochondrion
+Bax4' = (+v_re30 -v_re32 -v_re33)/mitochondrion
+Bax2_Bcl2' = (+v_re31)/mitochondrion
+Bax4_Bcl2' = (+v_re32)/mitochondrion
+M' = (-v_re33)/mitochondrion
+Bax4_M' = (+v_re33 -v_re34)/mitochondrion
+M_hash' = (+v_re34 -v_re35 +v_re36 -v_re38 +v_re39)/mitochondrion
+Smacm' = (-v_re35)/mitochondrion
+M_hash_Smacm' = (+v_re35 -v_re36)/mitochondrion
+Smacr' = (+v_re36 -v_re37)/mitochondrion
+CytoCm' = (-v_re38)/mitochondrion
+M_hash_CytoCm' = (+v_re38 -v_re39)/mitochondrion
+CytoCr' = (+v_re39 -v_re40)/mitochondrion
+CytoC' = (+v_re40 -v_re41 +v_re42)/cell
+Apaf' = (-v_re41)/cell
+CytoC_Apaf' = (+v_re41 -v_re42)/cell
+Apaf_hash' = (+v_re42 -v_re43)/cell
+pC9' = (-v_re43)/cell
+Baxm' = (+v_re26 -v_re27 -v_re29 -v_re29)/mitochondrion
+Bax2' = (+v_re29 -v_re30 -v_re30 -v_re31)/mitochondrion
+par cell=1.0, mitochondrion=1.0, k1=4e-07, k_1=0.001, kc1=1e-05
+par k2=1e-06, k_2=0.001, k3=1e-06, k_3=0.001, kc3=1.0
+par k4=1e-06, k_4=0.001, k5=1e-07, k_5=0.001, kc5=1.0
+par k6=1e-06, k_6=0.001, kc6=1.0, k7=3e-08, k_7=0.001
+par k8=2e-06, k_8=0.001, kc8=0.1, k9=1e-06, k_9=0.01
+par kc9=1.0, k10=1e-07, k_10=0.001, kc10=1.0, k11=1e-06
+par k_11=0.001, k12=1e-07, k_12=0.001, kc12=1.0, k13=0.01
+par k_13=0.01, k14=1e-06, k_14=0.001, k15=1e-06, k_15=0.001
+par k16=1e-06, k_16=0.001, k17=1e-06, k_17=0.001, k18=1e-06
+par k_18=0.001, k19=1e-06, k_19=0.001, kc19=1.0, k20=2e-06
+par k_20=0.001, kc20=10.0, k21=2e-06, k_21=0.001, kc21=10.0
+par k22=0.01, k_22=0.01, k23=5e-07, k_23=0.001, kc23=1.0
+par k24=5e-08, k_24=0.001, k25=5e-09, k_25=0.001, kc25=1.0
+par k26=0.01, k_26=0.01, k27=2e-06, k_27=0.001, k28=7e-06
+par k_28=0.001, kc7=1.0, v=0.07
+init L=3000.0, R=200.0, flip=100.0, pC8=20000.0, C8=0.0
+init C6=0.0, BAR=1000.0, pC3=10000.0, C3=0.0, Bid=40000.0
+init tBid=0.0, pC6=10000.0, XIAP=100000.0, C3_Ub=0.0, PARP=1000000.0
+init CPARP=0.0, Smac=0.0, Bcl2c=20000.0, Bax=100000.0, Bax_hash=0.0
+init Bcl2=20000.0, L_R=0.0, R_hash=0.0, flip_R_hash=0.0, R_hash_pC8=0.0
+init C6_pC8=0.0, BAR_C8=0.0, C8_pC3=0.0, pC3_Apop=0.0, Apop=0.0
+init C8_Bid=0.0, C3_pC6=0.0, XIAP_C3=0.0, PARP_C3=0.0, Apop_XIAP=0.0
+init Smac_XIAP=0.0, Bcl2c_tBid=0.0, Bax_tBid=0.0, Baxm_Bcl2=0.0, Bax4=0.0
+init Bax2_Bcl2=0.0, Bax4_Bcl2=0.0, M=500000.0, Bax4_M=0.0, M_hash=0.0
+init Smacm=100000.0, M_hash_Smacm=0.0, Smacr=0.0, CytoCm=500000.0, M_hash_CytoCm=0.0
+init CytoCr=0.0, CytoC=0.0, Apaf=100000.0, CytoC_Apaf=0.0, Apaf_hash=0.0
+init pC9=100000.0, Baxm=0.0, Bax2=0.0

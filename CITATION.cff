@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use BIFKIT, please cite it as below."
+title: "BIFKIT: automated, exhaustive bifurcation analysis of ODE models and their classification across parameter space"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/HarikaGL/BIFKIT"
+doi: "10.5281/zenodo.24908431"
+date-released: "2026-12-07"
+authors:
+  - family-names: Singh
+    given-names: Alka
+    affiliation: "Department of Computational Biology, Center for Computational Biology, Indraprastha Institute of Information Technology Delhi (IIIT-Delhi)"
+  - family-names: Harika
+    given-names: Guturu L.
+    affiliation: "Department of Computational Biology, Center for Computational Biology, Indraprastha Institute of Information Technology Delhi (IIIT-Delhi)"
+  - family-names: Sriram
+    given-names: Krishnamachari
+    affiliation: "Department of Computational Biology, Center for Computational Biology and Center for Artificial Intelligence (CAI), Indraprastha Institute of Information Technology Delhi (IIIT-Delhi)"
+    email: sriramk@iiitd.ac.in
+    orcid: "https://orcid.org/0000-0002-0362-0956"
+keywords: [bifurcation, continuation, systems biology, ODE, isola, homotopy, Latin hypercube]

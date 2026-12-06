@@ -1,0 +1,6 @@
+# BIFKIT model translated from SBML Level 3 file name_with_line_break.xml (model id 'm')
+# species S: foo k = 999
+v_R = (k*S)
+S' = (-v_R)/c
+par c=1.0, k=2.0
+init S=1.0

@@ -1,0 +1,13 @@
+
+=== 10. autophagy LHS study (long)
+OK   examples/autophagy/run_lhs_modelA.m                           619.7 s
+OK   examples/autophagy/run_lhs_modelB.m                           382.4 s
+OK   examples/autophagy/run_lhs_modelC.m                           107.1 s
+OK   examples/autophagy/run_lhs_modelD.m                           102.1 s
+OK   examples/autophagy/run_lhs_modelE.m                           362.8 s
+OK   examples/autophagy/run_lhs_modelF.m                           326.3 s
+OK   examples/autophagy/run_lhs_modelH.m                           554.2 s
+OK   examples/autophagy/run_lhs_figures.m                          144.9 s
+
+8 of 8 runs completed in 43 min
+next: check_outputs

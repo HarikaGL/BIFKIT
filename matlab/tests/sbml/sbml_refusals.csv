@@ -1,0 +1,50 @@
+file,reason
+BIOMD0000000001.xml,SBML: the model has 1 event(s); use
+BIOMD0000000040.xml,SBML: stoichiometryMath in reaction
+refuse_algebraic.xml,SBML: the model has an algebraic rule
+refuse_delay.xml,SBML: the equations use delay()
+refuse_events.xml,SBML: the model has 1 event(s); use
+refuse_fast.xml,SBML: reaction 'R' is marked fast
+refuse_time.xml,SBML: the equations use time t (the model is
+refuse_assignment_rule_reacting.xml,SBML: species 'P' is set by an assignment
+refuse_bad_id.xml,SBML: a parameter id 'print(12345)' is not a
+refuse_cdata.xml,SBML: CDATA sections outside
+refuse_circular_initial_values.xml,SBML: no value at t = 0 for: k
+refuse_cn_integer_real.xml,SBML: cannot read the number <cn
+refuse_comma_number.xml,SBML: cannot read the number value='1
+refuse_compartment_rule.xml,SBML: compartment 'c' is set by a rule (not
+refuse_compartment_size_0.xml,SBML: compartment 'c' has size 0;
+refuse_doctype.xml,SBML: the file has a DOCTYPE (DTD); SBML
+refuse_ia_stoichiometry.xml,SBML: a rule or initial assignment sets the
+refuse_inf_value.xml,SBML: value='INF' is not a finite number
+refuse_l2v1_kinetic_units.xml,SBML: the rate law of reaction 'R' has
+refuse_l3_no_stoichiometry.xml,SBML: a species reference of reaction 'R'
+refuse_l3v1_boolean_as_number.xml,SBML: a condition (<gt/>) is used as a
+refuse_level1.xml,SBML: Level 1 is not supported (convert the
+refuse_level4.xml,SBML: Level 4 Version 1 is not supported
+refuse_malformed.xml,SBML: the file is not well-formed XML
+refuse_nan_value.xml,SBML: initialConcentration='NaN' is not a finite
+refuse_no_size.xml,SBML: species 'S' is a concentration
+refuse_parameter_no_value.xml,SBML: no value at t = 0 for: k
+refuse_piecewise_no_otherwise.xml,SBML: piecewise() without <otherwise> (it has no value
+refuse_rate_rule_reacting.xml,SBML: species 'S' is set by a rate rule and
+refuse_rateof.xml,SBML: the equations use rateOf()
+refuse_required_1.xml,SBML: the model needs the SBML package
+refuse_required_package.xml,SBML: the model needs the SBML package
+refuse_spatial_size_units.xml,SBML: species 'S' has spatialSizeUnits='ml'
+refuse_utf16.xml,SBML: the file is UTF-16; SBML files must be
+refuse_wrong_namespace.xml,SBML: the namespace of <sbml> is
+refuse_floor.xml,SBML: MathML operator <floor/> with 1 argument(s) is not supported
+refuse_initial_value_nan.xml,SBML: an initial value evaluates to NaN
+refuse_latin1.xml,SBML: the file declares the encoding 'ISO-8859-1'; SBML files must be UTF-8
+refuse_piecewise_undefined_branch.xml,SBML: piecewise with a branch that divides
+refuse_initial_amount_overflow.xml,SBML: initialAmount='1e309' is too large
+refuse_conversion_overflow.xml,SBML: species 'S': the initial value converted with the compartment size is too large
+refuse_large_exponent.xml,SBML: infinite or NaN number in the equations (or a number too large
+refuse_initial_value_complex.xml,SBML: an initial value evaluates to 0+1
+refuse_duplicate_attribute.xml,SBML: the file is not well-formed XML (attribute 'size' given twice
+refuse_empty_otherwise.xml,SBML: <otherwise> must hold exactly one expression
+refuse_neq_three_arguments.xml,SBML: <neq/> needs two arguments (exactly two)
+refuse_piecewise_undefined_definition.xml,SBML: a piecewise branch uses 'w'
+refuse_piecewise_exp_branch.xml,SBML: piecewise with a branch that divides
+refuse_piecewise_divide_by_zero.xml,SBML: piecewise with a branch that divides

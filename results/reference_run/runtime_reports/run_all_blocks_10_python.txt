@@ -1,0 +1,19 @@
+
+=== 10. autophagy LHS study (long)
+OK   examples/autophagy/lhs/run_lhs_model.py A 20                      734.6 s  
+OK   examples/autophagy/lhs/run_lhs_model.py B 20                      316.8 s  
+OK   examples/autophagy/lhs/run_lhs_model.py C 20                      159.4 s  
+OK   examples/autophagy/lhs/run_lhs_model.py D 20                      208.7 s  
+OK   examples/autophagy/lhs/run_lhs_model.py E 20                      435.6 s  
+OK   examples/autophagy/lhs/run_lhs_model.py F 20                      483.2 s  
+OK   examples/autophagy/lhs/run_lhs_model.py H1 20                     111.7 s  
+OK   examples/autophagy/lhs/run_lhs_model.py H2 20                     141.0 s  
+OK   examples/autophagy/lhs/run_lhs_model.py H3 20                     295.7 s  
+OK   examples/autophagy/lhs/run_lhs_model.py H2m 20                     82.3 s  
+OK   examples/autophagy/lhs/run_lhs_model.py H3m 20                    172.7 s  
+OK   examples/autophagy/lhs/figs_lhs.py                                 86.6 s  
+OK   examples/autophagy/lhs/build_xlsx.py                                2.2 s  
+
+13 of 13 runs completed in 54 min
+next: python check_outputs.py
+[cost] run_all_blocks_10: 3230.5 s wall clock on AMD EPYC 9334 32-Core Processor (64 cores, 251 GB RAM, Python 3.9.25), serial; 0.8974 core-hours

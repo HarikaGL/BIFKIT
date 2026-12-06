@@ -1,0 +1,5 @@
+# BIFKIT model translated from SBML Level 3 file rate_rule_parameter_sign.xml (model id 'm')
+# WARNING: set by a rate rule, can become negative: q; bifkit looks only for states with all values >= 0 when all initial values are >= 0, so use positive=False (Python) or 'positive', false (MATLAB) in the bifurcation call if these can be negative
+q' = (-(q + k))
+par c=1.0, k=1.0
+init q=0.0

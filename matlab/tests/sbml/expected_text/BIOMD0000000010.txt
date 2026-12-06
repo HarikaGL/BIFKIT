@@ -1,0 +1,34 @@
+# BIFKIT model translated from SBML Level 2 file BIOMD0000000010.xml (model id 'BIOMD0000000010')
+# species MKKK: Mos
+# species MKKK_P: Mos-P
+# species MKK: Mek1
+# species MKK_P: Mek1-P
+# species MKK_PP: Mek1-PP
+# species MAPK: Erk2
+# species MAPK_P: Erk2-P
+# species MAPK_PP: Erk2-PP
+v_J0 = ((uVol*J0_V1*MKKK)/(((1.0) + ((MAPK_PP/J0_Ki)^J0_n))*(J0_K1 + MKKK)))
+v_J1 = ((uVol*J1_V2*MKKK_P)/(J1_KK2 + MKKK_P))
+v_J2 = ((uVol*J2_k3*MKKK_P*MKK)/(J2_KK3 + MKK))
+v_J3 = ((uVol*J3_k4*MKKK_P*MKK_P)/(J3_KK4 + MKK_P))
+v_J4 = ((uVol*J4_V5*MKK_PP)/(J4_KK5 + MKK_PP))
+v_J5 = ((uVol*J5_V6*MKK_P)/(J5_KK6 + MKK_P))
+v_J6 = ((uVol*J6_k7*MKK_PP*MAPK)/(J6_KK7 + MAPK))
+v_J7 = ((uVol*J7_k8*MKK_PP*MAPK_P)/(J7_KK8 + MAPK_P))
+v_J8 = ((uVol*J8_V9*MAPK_PP)/(J8_KK9 + MAPK_PP))
+v_J9 = ((uVol*J9_V10*MAPK_P)/(J9_KK10 + MAPK_P))
+MKKK' = (-v_J0 +v_J1)/uVol
+MKKK_P' = (+v_J0 -v_J1)/uVol
+MKK' = (-v_J2 +v_J5)/uVol
+MKK_P' = (+v_J2 -v_J3 +v_J4 -v_J5)/uVol
+MKK_PP' = (+v_J3 -v_J4)/uVol
+MAPK' = (-v_J6 +v_J9)/uVol
+MAPK_P' = (+v_J6 -v_J7 +v_J8 -v_J9)/uVol
+MAPK_PP' = (+v_J7 -v_J8)/uVol
+par uVol=1.0, J0_V1=2.5, J0_Ki=9.0, J0_n=1.0, J0_K1=10.0
+par J1_V2=0.25, J1_KK2=8.0, J2_k3=0.025, J2_KK3=15.0, J3_k4=0.025
+par J3_KK4=15.0, J4_V5=0.75, J4_KK5=15.0, J5_V6=0.75, J5_KK6=15.0
+par J6_k7=0.025, J6_KK7=15.0, J7_k8=0.025, J7_KK8=15.0, J8_V9=0.5
+par J8_KK9=15.0, J9_V10=0.5, J9_KK10=15.0
+init MKKK=90.0, MKKK_P=10.0, MKK=280.0, MKK_P=10.0, MKK_PP=10.0
+init MAPK=280.0, MAPK_P=10.0, MAPK_PP=10.0

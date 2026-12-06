@@ -1,0 +1,67 @@
+
+=== 1. tests
+OK   tests/test_bifkit_matlab.m                                    176.2 s
+OK   tests/test_bifkit_sbml.m                                       55.5 s
+OK   tests/quick_tutorial_check.m                                   14.0 s
+OK   tests/check_hopf_ns_fix.m                                      10.4 s
+OK   tests/results_table.m                                          23.3 s
+
+=== 2. tutorial
+OK   examples/tutorial/step01_fold_switch.m                         22.7 s
+OK   examples/tutorial/step02_pitchfork.m                            8.5 s
+OK   examples/tutorial/step03_hopf_cycles.m                         14.3 s
+OK   examples/tutorial/step04_conservation_totals.m                  4.0 s
+OK   examples/tutorial/step05_symmetry.m                            16.3 s
+OK   examples/tutorial/step06_xpp_import.m                          11.4 s
+OK   examples/tutorial/step07_sniper_homoclinic.m                   35.0 s
+OK   examples/tutorial/step08_lhs_classification.m                  69.4 s
+OK   examples/tutorial/step09_potential_vs_inverse.m                81.5 s
+OK   examples/tutorial/step10_detached_lhs_parallel.m               24.1 s
+OK   examples/tutorial/step10_full1000.m                           181.9 s
+OK   examples/tutorial/step11_mapk_detached_lhs.m                   13.2 s
+OK   examples/tutorial/step12_auto07p.m                             67.9 s
+OK   examples/tutorial/step14_cycles_beyond_hopf.m                  85.5 s
+
+=== 3. gallery
+OK   examples/gallery/plot_all_diagrams.m                          116.2 s
+
+=== 4. LHS tutorial
+OK   examples/lhs_tutorial/lhs01_fold_switch.m                       6.2 s
+OK   examples/lhs_tutorial/lhs02_pitchfork.m                         6.4 s
+OK   examples/lhs_tutorial/lhs03_hopf_cycles.m                      11.2 s
+OK   examples/lhs_tutorial/lhs04_conservation_totals.m               4.7 s
+OK   examples/lhs_tutorial/lhs05_symmetry.m                         21.0 s
+OK   examples/lhs_tutorial/lhs06_xpp_hsp90.m                        18.6 s
+OK   examples/lhs_tutorial/lhs07_cycle_end.m                        29.6 s
+OK   examples/lhs_tutorial/lhs09_published_robustness.m             55.9 s
+OK   examples/lhs_tutorial/lhs12_auto_export.m                       6.9 s
+
+=== 5. detached branches
+OK   examples/detached/run_all_detached.m                           20.3 s
+OK   examples/detached/jce_lhs.m                                     7.9 s
+
+=== 6. autophagy models
+OK   examples/autophagy/run_autophagy_diagrams.m                    92.0 s
+OK   examples/autophagy/run_bifkit_modelA.m                        116.8 s
+OK   examples/autophagy/run_bifkit_modelB.m                        206.0 s
+OK   examples/autophagy/run_bifkit_modelC.m                         84.7 s
+OK   examples/autophagy/run_bifkit_modelD.m                        125.9 s
+OK   examples/autophagy/run_bifkit_modelE.m                         14.3 s
+OK   examples/autophagy/run_bifkit_modelF.m                         29.7 s
+OK   examples/autophagy/run_bifkit_modelH.m                        200.6 s
+
+=== 7. dual phosphorylation
+OK   examples/dual_phosphorylation/dual_phosphorylation.m          508.1 s
+OK   examples/dual_phosphorylation/appendix1_symbolic.m              2.8 s
+
+=== 8. p53 isolas
+OK   examples/p53_isolas/isola_variety.m                             5.4 s
+OK   examples/p53_isolas/run_all.m                                 921.2 s
+
+=== 9. benchmarks
+OK   benchmarks/mapk/gen_exact.m                                     1.4 s
+OK   benchmarks/mapk/run_bifkit.m                                  112.0 s
+OK   benchmarks/mapk/compare.m                                       0.4 s
+
+46 of 46 runs completed in 61 min
+next: check_outputs
