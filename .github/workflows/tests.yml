@@ -23,6 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: matlab-actions/setup-matlab@v2        # MATLAB for public repositories (no toolbox needed)
+        with:
+          release: R2026a                           # the release BIFKIT was tested with
       - uses: matlab-actions/run-command@v2         # both tests end with error() if any check fails
         with:
           command: addpath(fullfile(pwd, 'matlab', 'bifkit')); cd matlab/tests; test_bifkit_sbml; test_bifkit_matlab
