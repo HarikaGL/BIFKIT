@@ -203,6 +203,7 @@ The theory, the numerical methods and the validation are described in the Supple
 
 Each letter of the logo carries a bifurcation in the style of BIFKIT's diagrams (stable solid, unstable dotted):
 the **B** a fold (LP), the two **I**s a Hopf point, the **K** a pitchfork and the **T** an isola.
+Logo designed by Guturu L. Harika.
 
 ---
 
@@ -287,5 +288,9 @@ BIFKIT is free software under the [MIT licence](LICENSE).
 
 Authors: Alka Singh, Guturu L. Harika and Krishnamachari Sriram, Department of Computational Biology,
 Indraprastha Institute of Information Technology Delhi (IIIT-Delhi), New Delhi, India.
+
+**Contributions.** Krishnamachari Sriram conceived the study, wrote the manuscript and supervised the work.
+Alka Singh (Python) and Guturu L. Harika (MATLAB) wrote, reviewed and tested the two implementations, ran the
+computations and checked the results against each other. Guturu L. Harika designed the BIFKIT logo.
 
 Contact: Krishnamachari Sriram, <sriramk@iiitd.ac.in>. Questions and bug reports: [GitHub issues](https://github.com/HarikaGL/BIFKIT/issues).
