@@ -33,7 +33,7 @@ EX = bk.example("my_models", "my_first_model")      # EX.data, EX.figures, EX.lo
 ## Installation and first run
 ```
 pip install .                                # installs bifkit and its requirements (numpy, scipy, sympy, matplotlib, threadpoolctl, openpyxl)
-pip install jupyter ipykernel ipympl                       # for the notebooks in Jupyter_Notebooks/ (or: pip install -e ".[notebooks]")
+pip install jupyter ipykernel ipympl         # Jupyter_Notebooks/ (or: pip install -e ".[notebooks]")
 python tests/test_bifkit.py                  # 59 checks against known answers (6 min on the 64-core test server; longer on a laptop)
 python run_all.py --list                     # the blocks and their scripts
 python run_all.py 2 3                        # tutorial steps and the gallery of diagrams
