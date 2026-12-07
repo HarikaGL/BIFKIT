@@ -78,6 +78,7 @@ BIFKIT/
 │   ├── BIFKIT_Tutorial_MATLAB.pdf     Quick tutorial and all examples, MATLAB edition
 │   ├── BIFKIT_Tutorial_Python.pdf     Quick tutorial and all examples, Python edition
 │   ├── BIFKIT_Package_Guide.pdf       folders, examples in tutorial order, every function MATLAB | Python
+│   ├── BIFKIT_Supplementary_Material.pdf  theory, numerical methods, validation, MATLAB vs Python
 │   └── logo/                          the BIFKIT logo: light, dark and labelled versions and the icon (SVG and PNG)
 │
 ├── matlab/              the MATLAB implementation
@@ -188,6 +189,7 @@ For your own scripts: `addpath('/path/to/BIFKIT/matlab/bifkit')`, or start from 
 |---|---|
 | [`docs/BIFKIT_Tutorial_Python.pdf`](docs/BIFKIT_Tutorial_Python.pdf) | Quick tutorial (installation, first diagram, the four ways to give a model) and every example step by step, Python edition |
 | [`docs/BIFKIT_Tutorial_MATLAB.pdf`](docs/BIFKIT_Tutorial_MATLAB.pdf) | the same, MATLAB edition |
+| [`docs/BIFKIT_Supplementary_Material.pdf`](docs/BIFKIT_Supplementary_Material.pdf) | the theory, the numerical methods, the validation against exact and published results, and the comparison of the MATLAB and Python implementations (Supplementary data of the article) |
 | [`docs/BIFKIT_Package_Guide.pdf`](docs/BIFKIT_Package_Guide.pdf) | the folder structure, which folders a run creates, the examples in tutorial order, and every function in a table MATLAB function \| Python function \| what it does |
 | [`RUN_STEPS.md`](RUN_STEPS.md) | the commands that reproduce every result |
 | [`SETTINGS.md`](SETTINGS.md) | every default setting, MATLAB next to Python |
@@ -195,7 +197,7 @@ For your own scripts: `addpath('/path/to/BIFKIT/matlab/bifkit')`, or start from 
 | [`python/Jupyter_Notebooks/`](python/Jupyter_Notebooks/) | 28 notebooks that run the examples interactively |
 | [`matlab/README.md`](matlab/README.md), [`python/README.md`](python/README.md) | notes on each implementation |
 
-The theory, the numerical methods and the validation are described in the Supplementary data of the article.
+The theory, the numerical methods and the validation are described in the Supplementary material (`docs/BIFKIT_Supplementary_Material.pdf`).
 
 ### The logo
 
